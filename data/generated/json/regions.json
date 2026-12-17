@@ -1,0 +1,381 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-17",
+  "prefecture": {
+    "jis_code": "08",
+    "name": "茨城県"
+  },
+  "schemes": [
+    {
+      "scheme_id": "pref_5region",
+      "name": "茨城県5地域区分",
+      "issuer": "茨城県（政策企画部統計課・総務部広報広聴課）",
+      "source_id": "SRC-IBK-PREF-5REGION",
+      "applicable_years": "FY2022–FY2026（現行44市町村体制・行政区画変更なし）",
+      "categories": [
+        "県北地域",
+        "県央地域",
+        "鹿行地域",
+        "県南地域",
+        "県西地域"
+      ],
+      "notes": "v1地域集計の主軸候補。常陸大宮市・大子町を「県北地域」に含む。"
+    },
+    {
+      "scheme_id": "board_search_area",
+      "name": "茨城県教育委員会 県立高校検索5地区",
+      "issuer": "茨城県教育委員会",
+      "source_id": "SRC-IBK-EDU-SEARCH-AREA",
+      "applicable_years": "2026-12-17取得時点（公式ページ対象年度未記載）",
+      "categories": [
+        "県北",
+        "水戸",
+        "鹿行",
+        "県南",
+        "県西"
+      ],
+      "notes": "全100件実校照合の結果、地理境界は県庁5地域区分と完全一致するが「県央地域」が「水戸」と表記される。法的通学区域とは確認できず。"
+    },
+    {
+      "scheme_id": "edu_office_jurisdiction",
+      "name": "茨城県教育事務所管轄区域",
+      "issuer": "茨城県教育委員会",
+      "source_id": "SRC-IBK-EDU-OFFICE",
+      "applicable_years": "2026-12-17確認時点",
+      "categories": [
+        "県北教育事務所",
+        "水戸教育事務所",
+        "鹿行教育事務所",
+        "県南教育事務所",
+        "県西教育事務所"
+      ],
+      "notes": "主に市町村立学校の行政管轄。常陸大宮市・大子町を「水戸教育事務所」に含む点がpref_5regionおよびboard_search_areaと異なるため、機械的統一を禁止する。"
+    }
+  ],
+  "boundary_differences": [
+    {
+      "municipalities": [
+        "常陸大宮市",
+        "大子町"
+      ],
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "水戸教育事務所",
+      "affected_prefectural_high_schools": [
+        "茨城県立常陸大宮高等学校",
+        "茨城県立小瀬高等学校",
+        "茨城県立大子清流高等学校"
+      ]
+    }
+  ],
+  "municipalities": [
+    {
+      "jis_code": "08201",
+      "name": "水戸市",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08202",
+      "name": "日立市",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "県北教育事務所"
+    },
+    {
+      "jis_code": "08203",
+      "name": "土浦市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08204",
+      "name": "古河市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08205",
+      "name": "石岡市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08207",
+      "name": "結城市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08208",
+      "name": "龍ケ崎市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08210",
+      "name": "下妻市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08211",
+      "name": "常総市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08212",
+      "name": "常陸太田市",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "県北教育事務所"
+    },
+    {
+      "jis_code": "08214",
+      "name": "高萩市",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "県北教育事務所"
+    },
+    {
+      "jis_code": "08215",
+      "name": "北茨城市",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "県北教育事務所"
+    },
+    {
+      "jis_code": "08216",
+      "name": "笠間市",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08217",
+      "name": "取手市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08219",
+      "name": "牛久市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08220",
+      "name": "つくば市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08221",
+      "name": "ひたちなか市",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08222",
+      "name": "鹿嶋市",
+      "pref_5region": "鹿行地域",
+      "board_search_area": "鹿行",
+      "edu_office_jurisdiction": "鹿行教育事務所"
+    },
+    {
+      "jis_code": "08223",
+      "name": "潮来市",
+      "pref_5region": "鹿行地域",
+      "board_search_area": "鹿行",
+      "edu_office_jurisdiction": "鹿行教育事務所"
+    },
+    {
+      "jis_code": "08224",
+      "name": "守谷市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08225",
+      "name": "常陸大宮市",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08226",
+      "name": "那珂市",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08227",
+      "name": "筑西市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08228",
+      "name": "坂東市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08229",
+      "name": "稲敷市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08230",
+      "name": "かすみがうら市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08231",
+      "name": "桜川市",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08232",
+      "name": "神栖市",
+      "pref_5region": "鹿行地域",
+      "board_search_area": "鹿行",
+      "edu_office_jurisdiction": "鹿行教育事務所"
+    },
+    {
+      "jis_code": "08233",
+      "name": "行方市",
+      "pref_5region": "鹿行地域",
+      "board_search_area": "鹿行",
+      "edu_office_jurisdiction": "鹿行教育事務所"
+    },
+    {
+      "jis_code": "08234",
+      "name": "鉾田市",
+      "pref_5region": "鹿行地域",
+      "board_search_area": "鹿行",
+      "edu_office_jurisdiction": "鹿行教育事務所"
+    },
+    {
+      "jis_code": "08235",
+      "name": "つくばみらい市",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08236",
+      "name": "小美玉市",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08302",
+      "name": "茨城町",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08309",
+      "name": "大洗町",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08310",
+      "name": "城里町",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08341",
+      "name": "東海村",
+      "pref_5region": "県央地域",
+      "board_search_area": "水戸",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08364",
+      "name": "大子町",
+      "pref_5region": "県北地域",
+      "board_search_area": "県北",
+      "edu_office_jurisdiction": "水戸教育事務所"
+    },
+    {
+      "jis_code": "08442",
+      "name": "美浦村",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08443",
+      "name": "阿見町",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08447",
+      "name": "河内町",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    },
+    {
+      "jis_code": "08521",
+      "name": "八千代町",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08542",
+      "name": "五霞町",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08546",
+      "name": "境町",
+      "pref_5region": "県西地域",
+      "board_search_area": "県西",
+      "edu_office_jurisdiction": "県西教育事務所"
+    },
+    {
+      "jis_code": "08564",
+      "name": "利根町",
+      "pref_5region": "県南地域",
+      "board_search_area": "県南",
+      "edu_office_jurisdiction": "県南教育事務所"
+    }
+  ]
+}

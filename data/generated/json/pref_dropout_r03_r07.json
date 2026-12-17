@@ -1,0 +1,702 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-17",
+  "license_note": "e-Stat利用規約（CC BY 4.0互換）により出典・加工明記で再利用・再配布可能。",
+  "records": [
+    {
+      "fiscal_year": 2021,
+      "japanese_era_year": "令和3年度",
+      "entity_level": "prefecture_total",
+      "entity_id": "08",
+      "entity_name": "茨城県（国公私立高等学校計：全日制・定時制・通信制・中等教育学校後期課程含む）",
+      "denominator_reference_date": "2021-04-01",
+      "observation_period": "2021-04-01〜2022-03-31",
+      "enrolled_apr1_total": {
+        "value": 91465,
+        "value_status": "observed",
+        "raw_value": "91465"
+      },
+      "dropouts_total": {
+        "value": 1169,
+        "value_status": "observed",
+        "raw_value": "1169"
+      },
+      "dropout_rate_pct": {
+        "value": 1.3,
+        "value_status": "observed",
+        "raw_value": "1.3"
+      },
+      "reason_table_total_check": {
+        "value": 1169,
+        "value_status": "observed",
+        "raw_value": "1169"
+      },
+      "reasons": {
+        "academic_difficulty": {
+          "label_ja": "学業不振",
+          "count": {
+            "value": 157,
+            "value_status": "observed",
+            "raw_value": "157"
+          },
+          "share_pct": {
+            "value": 13.4,
+            "value_status": "observed",
+            "raw_value": "13.4"
+          }
+        },
+        "school_life_maladjustment": {
+          "label_ja": "学校生活・学業不適応",
+          "count": {
+            "value": 472,
+            "value_status": "observed",
+            "raw_value": "472"
+          },
+          "share_pct": {
+            "value": 40.4,
+            "value_status": "observed",
+            "raw_value": "40.4"
+          }
+        },
+        "career_path_change": {
+          "label_ja": "進路変更",
+          "count": {
+            "value": 223,
+            "value_status": "observed",
+            "raw_value": "223"
+          },
+          "share_pct": {
+            "value": 19.1,
+            "value_status": "observed",
+            "raw_value": "19.1"
+          }
+        },
+        "illness_injury_death": {
+          "label_ja": "病気・けが・死亡",
+          "count": {
+            "value": 97,
+            "value_status": "observed",
+            "raw_value": "97"
+          },
+          "share_pct": {
+            "value": 8.3,
+            "value_status": "observed",
+            "raw_value": "8.3"
+          }
+        },
+        "economic_reason": {
+          "label_ja": "経済的理由",
+          "count": {
+            "value": 74,
+            "value_status": "observed",
+            "raw_value": "74"
+          },
+          "share_pct": {
+            "value": 6.3,
+            "value_status": "observed",
+            "raw_value": "6.3"
+          }
+        },
+        "family_circumstances": {
+          "label_ja": "家庭の事情",
+          "count": {
+            "value": 101,
+            "value_status": "observed",
+            "raw_value": "101"
+          },
+          "share_pct": {
+            "value": 8.6,
+            "value_status": "observed",
+            "raw_value": "8.6"
+          }
+        },
+        "problem_behavior_etc": {
+          "label_ja": "問題行動等",
+          "count": {
+            "value": 26,
+            "value_status": "observed",
+            "raw_value": "26"
+          },
+          "share_pct": {
+            "value": 2.2,
+            "value_status": "observed",
+            "raw_value": "2.2"
+          }
+        },
+        "other_reasons": {
+          "label_ja": "その他の理由",
+          "count": {
+            "value": 19,
+            "value_status": "observed",
+            "raw_value": "19"
+          },
+          "share_pct": {
+            "value": 1.6,
+            "value_status": "observed",
+            "raw_value": "1.6"
+          }
+        }
+      },
+      "source_id": "SRC-ESTAT-DROPOUT-R03",
+      "source_locator": "表6-8 row 12 / 表6-9 row 13",
+      "retrieved_at": "2026-12-17",
+      "scope_warning": "広域通信制高校（私立等）を含むため4月1日在籍者数が9〜10.6万人規模。県立全日制・定時制のみの中退数・中退率とは同一視不可。"
+    },
+    {
+      "fiscal_year": 2022,
+      "japanese_era_year": "令和4年度",
+      "entity_level": "prefecture_total",
+      "entity_id": "08",
+      "entity_name": "茨城県（国公私立高等学校計：全日制・定時制・通信制・中等教育学校後期課程含む）",
+      "denominator_reference_date": "2022-04-01",
+      "observation_period": "2022-04-01〜2023-03-31",
+      "enrolled_apr1_total": {
+        "value": 95010,
+        "value_status": "observed",
+        "raw_value": "95010"
+      },
+      "dropouts_total": {
+        "value": 1679,
+        "value_status": "observed",
+        "raw_value": "1679"
+      },
+      "dropout_rate_pct": {
+        "value": 1.8,
+        "value_status": "observed",
+        "raw_value": "1.8"
+      },
+      "reason_table_total_check": {
+        "value": 1679,
+        "value_status": "observed",
+        "raw_value": "1679"
+      },
+      "reasons": {
+        "academic_difficulty": {
+          "label_ja": "学業不振",
+          "count": {
+            "value": 50,
+            "value_status": "observed",
+            "raw_value": "50"
+          },
+          "share_pct": {
+            "value": 3,
+            "value_status": "observed",
+            "raw_value": "3"
+          }
+        },
+        "school_life_maladjustment": {
+          "label_ja": "学校生活・学業不適応",
+          "count": {
+            "value": 716,
+            "value_status": "observed",
+            "raw_value": "716"
+          },
+          "share_pct": {
+            "value": 42.6,
+            "value_status": "observed",
+            "raw_value": "42.6"
+          }
+        },
+        "career_path_change": {
+          "label_ja": "進路変更",
+          "count": {
+            "value": 455,
+            "value_status": "observed",
+            "raw_value": "455"
+          },
+          "share_pct": {
+            "value": 27.1,
+            "value_status": "observed",
+            "raw_value": "27.1"
+          }
+        },
+        "illness_injury_death": {
+          "label_ja": "病気・けが・死亡",
+          "count": {
+            "value": 150,
+            "value_status": "observed",
+            "raw_value": "150"
+          },
+          "share_pct": {
+            "value": 8.9,
+            "value_status": "observed",
+            "raw_value": "8.9"
+          }
+        },
+        "economic_reason": {
+          "label_ja": "経済的理由",
+          "count": {
+            "value": 135,
+            "value_status": "observed",
+            "raw_value": "135"
+          },
+          "share_pct": {
+            "value": 8,
+            "value_status": "observed",
+            "raw_value": "8"
+          }
+        },
+        "family_circumstances": {
+          "label_ja": "家庭の事情",
+          "count": {
+            "value": 105,
+            "value_status": "observed",
+            "raw_value": "105"
+          },
+          "share_pct": {
+            "value": 6.3,
+            "value_status": "observed",
+            "raw_value": "6.3"
+          }
+        },
+        "problem_behavior_etc": {
+          "label_ja": "問題行動等",
+          "count": {
+            "value": 31,
+            "value_status": "observed",
+            "raw_value": "31"
+          },
+          "share_pct": {
+            "value": 1.8,
+            "value_status": "observed",
+            "raw_value": "1.8"
+          }
+        },
+        "other_reasons": {
+          "label_ja": "その他の理由",
+          "count": {
+            "value": 37,
+            "value_status": "observed",
+            "raw_value": "37"
+          },
+          "share_pct": {
+            "value": 2.2,
+            "value_status": "observed",
+            "raw_value": "2.2"
+          }
+        }
+      },
+      "source_id": "SRC-ESTAT-DROPOUT-R04",
+      "source_locator": "表6-8 row 12 / 表6-9 row 13",
+      "retrieved_at": "2026-12-17",
+      "scope_warning": "広域通信制高校（私立等）を含むため4月1日在籍者数が9〜10.6万人規模。県立全日制・定時制のみの中退数・中退率とは同一視不可。"
+    },
+    {
+      "fiscal_year": 2023,
+      "japanese_era_year": "令和5年度",
+      "entity_level": "prefecture_total",
+      "entity_id": "08",
+      "entity_name": "茨城県（国公私立高等学校計：全日制・定時制・通信制・中等教育学校後期課程含む）",
+      "denominator_reference_date": "2023-04-01",
+      "observation_period": "2023-04-01〜2024-03-31",
+      "enrolled_apr1_total": {
+        "value": 99727,
+        "value_status": "observed",
+        "raw_value": "99727"
+      },
+      "dropouts_total": {
+        "value": 1836,
+        "value_status": "observed",
+        "raw_value": "1836"
+      },
+      "dropout_rate_pct": {
+        "value": 1.8,
+        "value_status": "observed",
+        "raw_value": "1.8"
+      },
+      "reason_table_total_check": {
+        "value": 1836,
+        "value_status": "observed",
+        "raw_value": "1836"
+      },
+      "reasons": {
+        "academic_difficulty": {
+          "label_ja": "学業不振",
+          "count": {
+            "value": 117,
+            "value_status": "observed",
+            "raw_value": "117"
+          },
+          "share_pct": {
+            "value": 6.4,
+            "value_status": "observed",
+            "raw_value": "6.4"
+          }
+        },
+        "school_life_maladjustment": {
+          "label_ja": "学校生活・学業不適応",
+          "count": {
+            "value": 712,
+            "value_status": "observed",
+            "raw_value": "712"
+          },
+          "share_pct": {
+            "value": 38.8,
+            "value_status": "observed",
+            "raw_value": "38.8"
+          }
+        },
+        "career_path_change": {
+          "label_ja": "進路変更",
+          "count": {
+            "value": 448,
+            "value_status": "observed",
+            "raw_value": "448"
+          },
+          "share_pct": {
+            "value": 24.4,
+            "value_status": "observed",
+            "raw_value": "24.4"
+          }
+        },
+        "illness_injury_death": {
+          "label_ja": "病気・けが・死亡",
+          "count": {
+            "value": 180,
+            "value_status": "observed",
+            "raw_value": "180"
+          },
+          "share_pct": {
+            "value": 9.8,
+            "value_status": "observed",
+            "raw_value": "9.8"
+          }
+        },
+        "economic_reason": {
+          "label_ja": "経済的理由",
+          "count": {
+            "value": 91,
+            "value_status": "observed",
+            "raw_value": "91"
+          },
+          "share_pct": {
+            "value": 5,
+            "value_status": "observed",
+            "raw_value": "5"
+          }
+        },
+        "family_circumstances": {
+          "label_ja": "家庭の事情",
+          "count": {
+            "value": 54,
+            "value_status": "observed",
+            "raw_value": "54"
+          },
+          "share_pct": {
+            "value": 2.9,
+            "value_status": "observed",
+            "raw_value": "2.9"
+          }
+        },
+        "problem_behavior_etc": {
+          "label_ja": "問題行動等",
+          "count": {
+            "value": 55,
+            "value_status": "observed",
+            "raw_value": "55"
+          },
+          "share_pct": {
+            "value": 3,
+            "value_status": "observed",
+            "raw_value": "3"
+          }
+        },
+        "other_reasons": {
+          "label_ja": "その他の理由",
+          "count": {
+            "value": 179,
+            "value_status": "observed",
+            "raw_value": "179"
+          },
+          "share_pct": {
+            "value": 9.7,
+            "value_status": "observed",
+            "raw_value": "9.7"
+          }
+        }
+      },
+      "source_id": "SRC-ESTAT-DROPOUT-R05",
+      "source_locator": "表6-8 row 12 / 表6-9 row 13",
+      "retrieved_at": "2026-12-17",
+      "scope_warning": "広域通信制高校（私立等）を含むため4月1日在籍者数が9〜10.6万人規模。県立全日制・定時制のみの中退数・中退率とは同一視不可。"
+    },
+    {
+      "fiscal_year": 2024,
+      "japanese_era_year": "令和6年度",
+      "entity_level": "prefecture_total",
+      "entity_id": "08",
+      "entity_name": "茨城県（国公私立高等学校計：全日制・定時制・通信制・中等教育学校後期課程含む）",
+      "denominator_reference_date": "2024-04-01",
+      "observation_period": "2024-04-01〜2025-03-31",
+      "enrolled_apr1_total": {
+        "value": 104630,
+        "value_status": "observed",
+        "raw_value": "104630"
+      },
+      "dropouts_total": {
+        "value": 1849,
+        "value_status": "observed",
+        "raw_value": "1849"
+      },
+      "dropout_rate_pct": {
+        "value": 1.8,
+        "value_status": "observed",
+        "raw_value": "1.8"
+      },
+      "reason_table_total_check": {
+        "value": 1849,
+        "value_status": "observed",
+        "raw_value": "1849"
+      },
+      "reasons": {
+        "academic_difficulty": {
+          "label_ja": "学業不振",
+          "count": {
+            "value": 119,
+            "value_status": "observed",
+            "raw_value": "119"
+          },
+          "share_pct": {
+            "value": 6.4,
+            "value_status": "observed",
+            "raw_value": "6.4"
+          }
+        },
+        "school_life_maladjustment": {
+          "label_ja": "学校生活・学業不適応",
+          "count": {
+            "value": 573,
+            "value_status": "observed",
+            "raw_value": "573"
+          },
+          "share_pct": {
+            "value": 31,
+            "value_status": "observed",
+            "raw_value": "31"
+          }
+        },
+        "career_path_change": {
+          "label_ja": "進路変更",
+          "count": {
+            "value": 589,
+            "value_status": "observed",
+            "raw_value": "589"
+          },
+          "share_pct": {
+            "value": 31.9,
+            "value_status": "observed",
+            "raw_value": "31.9"
+          }
+        },
+        "illness_injury_death": {
+          "label_ja": "病気・けが・死亡",
+          "count": {
+            "value": 182,
+            "value_status": "observed",
+            "raw_value": "182"
+          },
+          "share_pct": {
+            "value": 9.8,
+            "value_status": "observed",
+            "raw_value": "9.8"
+          }
+        },
+        "economic_reason": {
+          "label_ja": "経済的理由",
+          "count": {
+            "value": 114,
+            "value_status": "observed",
+            "raw_value": "114"
+          },
+          "share_pct": {
+            "value": 6.2,
+            "value_status": "observed",
+            "raw_value": "6.2"
+          }
+        },
+        "family_circumstances": {
+          "label_ja": "家庭の事情",
+          "count": {
+            "value": 68,
+            "value_status": "observed",
+            "raw_value": "68"
+          },
+          "share_pct": {
+            "value": 3.7,
+            "value_status": "observed",
+            "raw_value": "3.7"
+          }
+        },
+        "problem_behavior_etc": {
+          "label_ja": "問題行動等",
+          "count": {
+            "value": 36,
+            "value_status": "observed",
+            "raw_value": "36"
+          },
+          "share_pct": {
+            "value": 1.9,
+            "value_status": "observed",
+            "raw_value": "1.9"
+          }
+        },
+        "other_reasons": {
+          "label_ja": "その他の理由",
+          "count": {
+            "value": 168,
+            "value_status": "observed",
+            "raw_value": "168"
+          },
+          "share_pct": {
+            "value": 9.1,
+            "value_status": "observed",
+            "raw_value": "9.1"
+          }
+        }
+      },
+      "source_id": "SRC-ESTAT-DROPOUT-R06",
+      "source_locator": "表6-8 row 12 / 表6-9 row 13",
+      "retrieved_at": "2026-12-17",
+      "scope_warning": "広域通信制高校（私立等）を含むため4月1日在籍者数が9〜10.6万人規模。県立全日制・定時制のみの中退数・中退率とは同一視不可。"
+    },
+    {
+      "fiscal_year": 2025,
+      "japanese_era_year": "令和7年度",
+      "entity_level": "prefecture_total",
+      "entity_id": "08",
+      "entity_name": "茨城県（国公私立高等学校計：全日制・定時制・通信制・中等教育学校後期課程含む）",
+      "denominator_reference_date": "2025-04-01",
+      "observation_period": "2025-04-01〜2026-03-31",
+      "enrolled_apr1_total": {
+        "value": 105850,
+        "value_status": "observed",
+        "raw_value": "105850"
+      },
+      "dropouts_total": {
+        "value": 1911,
+        "value_status": "observed",
+        "raw_value": "1911"
+      },
+      "dropout_rate_pct": {
+        "value": 1.8,
+        "value_status": "observed",
+        "raw_value": "1.8"
+      },
+      "reason_table_total_check": {
+        "value": 1911,
+        "value_status": "observed",
+        "raw_value": "1911"
+      },
+      "reasons": {
+        "academic_difficulty": {
+          "label_ja": "学業不振",
+          "count": {
+            "value": 143,
+            "value_status": "observed",
+            "raw_value": "143"
+          },
+          "share_pct": {
+            "value": 7.5,
+            "value_status": "observed",
+            "raw_value": "7.5"
+          }
+        },
+        "school_life_maladjustment": {
+          "label_ja": "学校生活・学業不適応",
+          "count": {
+            "value": 747,
+            "value_status": "observed",
+            "raw_value": "747"
+          },
+          "share_pct": {
+            "value": 39.1,
+            "value_status": "observed",
+            "raw_value": "39.1"
+          }
+        },
+        "career_path_change": {
+          "label_ja": "進路変更",
+          "count": {
+            "value": 524,
+            "value_status": "observed",
+            "raw_value": "524"
+          },
+          "share_pct": {
+            "value": 27.4,
+            "value_status": "observed",
+            "raw_value": "27.4"
+          }
+        },
+        "illness_injury_death": {
+          "label_ja": "病気・けが・死亡",
+          "count": {
+            "value": 169,
+            "value_status": "observed",
+            "raw_value": "169"
+          },
+          "share_pct": {
+            "value": 8.8,
+            "value_status": "observed",
+            "raw_value": "8.8"
+          }
+        },
+        "economic_reason": {
+          "label_ja": "経済的理由",
+          "count": {
+            "value": 123,
+            "value_status": "observed",
+            "raw_value": "123"
+          },
+          "share_pct": {
+            "value": 6.4,
+            "value_status": "observed",
+            "raw_value": "6.4"
+          }
+        },
+        "family_circumstances": {
+          "label_ja": "家庭の事情",
+          "count": {
+            "value": 79,
+            "value_status": "observed",
+            "raw_value": "79"
+          },
+          "share_pct": {
+            "value": 4.1,
+            "value_status": "observed",
+            "raw_value": "4.1"
+          }
+        },
+        "problem_behavior_etc": {
+          "label_ja": "問題行動等",
+          "count": {
+            "value": 40,
+            "value_status": "observed",
+            "raw_value": "40"
+          },
+          "share_pct": {
+            "value": 2.1,
+            "value_status": "observed",
+            "raw_value": "2.1"
+          }
+        },
+        "other_reasons": {
+          "label_ja": "その他の理由",
+          "count": {
+            "value": 86,
+            "value_status": "observed",
+            "raw_value": "86"
+          },
+          "share_pct": {
+            "value": 4.5,
+            "value_status": "observed",
+            "raw_value": "4.5"
+          }
+        }
+      },
+      "source_id": "SRC-ESTAT-DROPOUT-R07",
+      "source_locator": "表6-8 row 13 / 表6-9 row 12",
+      "retrieved_at": "2026-12-17",
+      "scope_warning": "広域通信制高校（私立等）を含むため4月1日在籍者数が9〜10.6万人規模。県立全日制・定時制のみの中退数・中退率とは同一視不可。"
+    }
+  ]
+}

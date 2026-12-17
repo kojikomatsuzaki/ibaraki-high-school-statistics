@@ -1,0 +1,82 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-17",
+  "recommended_v1_window": "令和4〜8年度（FY2022–FY2026、5年間）。ただし中途退学は令和3〜7年度（FY2021–FY2025、最新公表済5年間）。",
+  "part_time_recommendation": "定時制課程は県教委入学者選抜報告書・令和8年度学校一覧・県学校基本調査第30表のすべてに独立表として完備されており、全日制と厳密分離した上でv1.0へ収録する。",
+  "layers": [
+    {
+      "layer_id": "L1_SCHOOL_MASTER",
+      "name": "学校マスタ・改廃履歴・地域区分3系統",
+      "granularity": "学校別（文科省13桁学校コード）",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "coverage_status": "complete_100pct_prefectural",
+      "missing_or_caveat": "2026年学校コードは暫定版。changes2024/2025ページは県教委サイト上404だが、学校コード年次差分および改革プランⅡ期で異動を補完検証済み。"
+    },
+    {
+      "layer_id": "L2_SCHOOL_ADMISSIONS",
+      "name": "県立高校別 募集定員・志願者・合格者・実入学者",
+      "granularity": "県立高校別 × 課程（全日制・定時制） × 学科・募集単位別",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "coverage_status": "complete_100pct_5years",
+      "missing_or_caveat": "令和5年度定時制合格者計の原PDF内1名相違（500 vs 499）を記録保持。実入学者数は完全一致。"
+    },
+    {
+      "layer_id": "L3_SCHOOL_ENROLLMENT",
+      "name": "県立高校別 在籍者数・学級数・教職員数（5月1日）",
+      "granularity": "県立高校別 × 課程 × 学科別（学年別列なし）",
+      "years_covered": [
+        "2026"
+      ],
+      "coverage_status": "partial_latest_year_only",
+      "missing_or_caveat": "令和4〜7年度の県教委「公立学校等一覧」過年度ファイルは公式サイト上で確認できず（欠測・未公開）。全校共通の1〜3学年別列もなし。"
+    },
+    {
+      "layer_id": "L4_PREF_MUNI_ENROLLMENT_AND_GRAD",
+      "name": "学校基本調査 県計・公私別・市町村別 入学・学年別在籍・卒業後進路",
+      "granularity": "県計・公立・私立・44市町村別 × 課程（全日制・定時制） × 学年／進路区分",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026(確報県計のみ)"
+      ],
+      "coverage_status": "complete_r04_r07_plus_r08_pref_total",
+      "missing_or_caveat": "令和8年度詳細報告書（公私別・市町村別・学年別Excel）は令和9年2月目途公表予定のため現時点未収録。学校名別行は原資料に存在せず。"
+    },
+    {
+      "layer_id": "L5_PREF_DROPOUT",
+      "name": "高等学校中途退学者数・中退率・事由別内訳（e-Stat）",
+      "granularity": "県計（国公私立・全日/定時/通信/中等後期計）",
+      "years_covered": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "coverage_status": "complete_5years_pref_total_only",
+      "missing_or_caveat": "県立のみ・課程別・学校別の県公開一次表は確認できず。広域通信制高校を含むため分母（4月1日在籍約9〜10.6万人）の解釈に注意必須。"
+    },
+    {
+      "layer_id": "L6_SCHOOL_LEVEL_GRAD_DEST_AND_DROPOUT",
+      "name": "個別県立高校別の学年別在籍・卒業者数・実進学者数・中退数",
+      "granularity": "学校別",
+      "years_covered": [],
+      "coverage_status": "not_collected_in_v1_no_uniform_primary_source",
+      "missing_or_caveat": "全県立高校を統一基準で網羅する県集約一次資料は確認できず。8校サンプル調査の結果、合格延べ人数と実進学者数の混在、既卒包含、基準日不統一（3/21・3/31・4/1・未記載）、一部学科限定、著作権制約を確認。v1では推測や異質結合を行わず対象外（未収録理由明記）とする。"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-17",
+  "status": "v0.2_pre_publication_audit_ready",
+  "note": "本ファイルは正本YAML層における疑似コホートの観測グリッド・定義・禁止事項の基準仕様である。導出統計（純増減・水準率等）は scripts/build_statistics.py により data/derived/ へ分離生成し、外部公開は第二次監査・オーナー最終承認後に実施する。",
+  "definition": {
+    "principle_reference_date": "毎年5月1日現在（学校基本調査 第29表・第30表）",
+    "formula_alignment": "入学年度 t のコホートを、t年度1学年（5月1日） → t+1年度2学年（5月1日） → t+2年度3学年（5月1日）［定時制は t+3年度4学年］として対応づける。",
+    "strict_prohibitions": [
+      "個人の実追跡ではない。学年間の純減（net change）を中途退学者数と解釈・表示してはならない。",
+      "転入・転出・休学・復学・原級留置・単位制の便宜的学年区分・学校再編等の未観測要因を必ず付記する。",
+      "4月入学実績（県教委入試報告書）と5月1日第1学年在籍者（学校基本調査）は観測日・定義が異なるため、同一系列の無警告接続を禁止する（差分チェックのみ別指標として扱う）。",
+      "市町村別の疑似コホートでは、勝田高校閉校（ひたちなか市）・つくば工科→つくばサイエンス（つくば市）・友部→IT未来（笠間市）・明野募集停止（筑西市）など学校再編・募集停止が起きた市町村・年度に警告を付し、比較不能な場合は算出を見合わせる。"
+    ]
+  },
+  "verified_public_full_time_cohort_grids_may1": [
+    {
+      "entry_cohort_fy": 2022,
+      "scope": "茨城県・公立（実態：県立全校）・全日制本科（専攻科除く）",
+      "observed_grid": {
+        "fy2022_g1_may1": 16378,
+        "fy2023_g2_may1": 15883,
+        "fy2024_g3_may1": 15423
+      },
+      "completeness": "3_grades_complete",
+      "comparability_status": "comparable_with_standard_pseudo_cohort_caveats"
+    },
+    {
+      "entry_cohort_fy": 2023,
+      "scope": "茨城県・公立（実態：県立全校）・全日制本科（専攻科除く）",
+      "observed_grid": {
+        "fy2023_g1_may1": 15950,
+        "fy2024_g2_may1": 15477,
+        "fy2025_g3_may1": 15053
+      },
+      "completeness": "3_grades_complete",
+      "comparability_status": "comparable_with_standard_pseudo_cohort_caveats"
+    },
+    {
+      "entry_cohort_fy": 2024,
+      "scope": "茨城県・公立（実態：県立全校）・全日制本科（専攻科除く）",
+      "observed_grid": {
+        "fy2024_g1_may1": 15849,
+        "fy2025_g2_may1": 15376,
+        "fy2026_g3_may1": null
+      },
+      "completeness": "2_grades_only_awaiting_fy2026_detail_report_feb2027",
+      "comparability_status": "partial_g1_to_g2_only"
+    }
+  ],
+  "verified_public_part_time_cohort_grids_may1": [
+    {
+      "entry_cohort_fy": 2022,
+      "scope": "茨城県・公立（実態：県立全校）・定時制本科",
+      "observed_grid": {
+        "fy2022_g1_may1": 457,
+        "fy2023_g2_may1": 403,
+        "fy2024_g3_may1": 357,
+        "fy2025_g4_may1": 84
+      },
+      "completeness": "4_grades_complete",
+      "comparability_status": "caution_3yr_graduation_and_credit_system_mix",
+      "warning": "定時制には3年修業（三部制・単位制等）と4年修業が混在するため、3学年→4学年の急減は中退ではなく3年卒業による減少を含む。4学年接続の単純比率算出は原則見合わせる。"
+    }
+  ],
+  "incomparable_or_blocked_cases": [
+    {
+      "case": "個別高校別の学年別疑似コホート（令和4〜8年度）",
+      "decision": "withheld_not_computable",
+      "reason": "全県立高校の過年度学年別在籍者数の一次資料が確認できないため算出不能。"
+    },
+    {
+      "case": "ひたちなか市（勝田高校→勝田中等教育学校移行）の市町村別全日制疑似コホート",
+      "decision": "warn_school_type_transition",
+      "reason": "勝田高校の令和8年3月閉校と勝田中等教育学校（D2・別表集計）への移行により、高校全日制表上の人数減少に学校種移行が含まれる。"
+    },
+    {
+      "case": "定時制 3学年→4学年 連続純減の残留率算出",
+      "decision": "withheld_structural_incomparability",
+      "reason": "3年卒業制度（単位制・多部制）の存在により、4学年在籍者は3年次在籍者の残留者ではない。"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "data_layer": "derived_statistics",
+  "schema_version": "0.2.0",
+  "database_title_ja": "茨城県高等学校在学動態・進路統計データベース",
+  "database_title_en": "Ibaraki High School Enrollment Dynamics and Graduate Destination Database",
+  "status_badge": "公開前完成案（第二次独立監査・オーナー最終承認待ち・非公開）",
+  "last_verified_date": "2026-12-17",
+  "counts": {
+    "primary_sources_registered": 35,
+    "mext_school_codes_total": 102,
+    "active_d1_high_schools_fy2026": 92,
+    "active_d2_secondary_ed_fy2026": 3,
+    "abolished_codes_by_fy2026": 7,
+    "schools_with_reorganization_history": 17,
+    "municipalities": 44,
+    "municipalities_with_detected_private_hs": 12
+  },
+  "headline_kpis": [
+    {
+      "id": "kpi-r8-ft-enrollment",
+      "label": "県立高校 全日制在籍者数（令和8年度）",
+      "value": 44978,
+      "unit": "人",
+      "scope": "県立高校92校・全日制本科（専攻科64人・通信制923人・定時制1,386人は別途管理）",
+      "reference_date": "2026-05-01",
+      "source_id": "SRC-IBK-EDU-LIST-R08"
+    },
+    {
+      "id": "kpi-r8-ft-adm",
+      "label": "県立全日制 実入学者／募集定員（令和8年度）",
+      "value": "14,741 / 17,150",
+      "sub_metric": "充足率 85.95%（定時制：410/960人・42.71%）",
+      "unit": "人",
+      "scope": "県立高校 全日制（附属中進学者含む）",
+      "reference_date": "2026年4月確定",
+      "source_id": "SRC-IBK-EDU-ADM-R08"
+    },
+    {
+      "id": "kpi-cohort-2023",
+      "label": "県立全日制 2023入学疑似コホート（1年→3年水準）",
+      "value": "94.38%",
+      "sub_metric": "1年 15,950人 → 3年 15,053人（純増減 -897人 ※中退者数ではない）",
+      "unit": "%",
+      "scope": "茨城県・公立（県立全校）全日制本科・5月1日基準",
+      "reference_date": "2023-05-01〜2025-05-01",
+      "source_id": "SRC-IBK-STAT-KIHON-R07-HYOU7",
+      "source_ids": [
+        "SRC-IBK-STAT-KIHON-R05-HYOU7",
+        "SRC-IBK-STAT-KIHON-R06-HYOU7",
+        "SRC-IBK-STAT-KIHON-R07-HYOU7"
+      ]
+    },
+    {
+      "id": "kpi-r8-grad",
+      "label": "高校卒業者 大学等進学率／就職者割合（令和8年3月卒・確報）",
+      "value": "57.4% / 17.7%",
+      "sub_metric": "卒業者 21,756人（県計・公私合算）｜令和7年3月卒・公立単体は進学49.6%／就職23.7%",
+      "unit": "%",
+      "scope": "茨城県計（公私合算・全日制＋定時制・国立除く）",
+      "reference_date": "2026-05-01",
+      "source_id": "SRC-IBK-STAT-KIHON-R08-CONFIRMED"
+    },
+    {
+      "id": "kpi-r7-dropout",
+      "label": "茨城県全高校 中途退学者数・中退率（令和7年度）",
+      "value": "1,911人（1.8%）",
+      "sub_metric": "4月1日在籍者 105,850人分母 ※国公私立・通信制含む全高校（県立全日制と非同一）",
+      "unit": "人/%",
+      "scope": "茨城県・国公私立全高校（全日制・定時制・通信制・中等教育学校後期含む）",
+      "reference_date": "2025-04-01〜2026-03-31",
+      "source_id": "SRC-ESTAT-DROPOUT-R07"
+    }
+  ],
+  "coverage_layers": [
+    {
+      "layer_id": "L1_SCHOOL_MASTER",
+      "name": "学校マスタ・改廃履歴・地域区分3系統",
+      "granularity": "学校別（文科省13桁学校コード）",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "coverage_status": "complete_100pct_prefectural",
+      "missing_or_caveat": "2026年学校コードは暫定版。changes2024/2025ページは県教委サイト上404だが、学校コード年次差分および改革プランⅡ期で異動を補完検証済み。"
+    },
+    {
+      "layer_id": "L2_SCHOOL_ADMISSIONS",
+      "name": "県立高校別 募集定員・志願者・合格者・実入学者",
+      "granularity": "県立高校別 × 課程（全日制・定時制） × 学科・募集単位別",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "coverage_status": "complete_100pct_5years",
+      "missing_or_caveat": "令和5年度定時制合格者計の原PDF内1名相違（500 vs 499）を記録保持。実入学者数は完全一致。"
+    },
+    {
+      "layer_id": "L3_SCHOOL_ENROLLMENT",
+      "name": "県立高校別 在籍者数・学級数・教職員数（5月1日）",
+      "granularity": "県立高校別 × 課程 × 学科別（学年別列なし）",
+      "years_covered": [
+        "2026"
+      ],
+      "coverage_status": "partial_latest_year_only",
+      "missing_or_caveat": "令和4〜7年度の県教委「公立学校等一覧」過年度ファイルは公式サイト上で確認できず（欠測・未公開）。全校共通の1〜3学年別列もなし。"
+    },
+    {
+      "layer_id": "L4_PREF_MUNI_ENROLLMENT_AND_GRAD",
+      "name": "学校基本調査 県計・公私別・市町村別 入学・学年別在籍・卒業後進路",
+      "granularity": "県計・公立・私立・44市町村別 × 課程（全日制・定時制） × 学年／進路区分",
+      "years_covered": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026(確報県計のみ)"
+      ],
+      "coverage_status": "complete_r04_r07_plus_r08_pref_total",
+      "missing_or_caveat": "令和8年度詳細報告書（公私別・市町村別・学年別Excel）は令和9年2月目途公表予定のため現時点未収録。学校名別行は原資料に存在せず。"
+    },
+    {
+      "layer_id": "L5_PREF_DROPOUT",
+      "name": "高等学校中途退学者数・中退率・事由別内訳（e-Stat）",
+      "granularity": "県計（国公私立・全日/定時/通信/中等後期計）",
+      "years_covered": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "coverage_status": "complete_5years_pref_total_only",
+      "missing_or_caveat": "県立のみ・課程別・学校別の県公開一次表は確認できず。広域通信制高校を含むため分母（4月1日在籍約9〜10.6万人）の解釈に注意必須。"
+    },
+    {
+      "layer_id": "L6_SCHOOL_LEVEL_GRAD_DEST_AND_DROPOUT",
+      "name": "個別県立高校別の学年別在籍・卒業者数・実進学者数・中退数",
+      "granularity": "学校別",
+      "years_covered": [],
+      "coverage_status": "not_collected_in_v1_no_uniform_primary_source",
+      "missing_or_caveat": "全県立高校を統一基準で網羅する県集約一次資料は確認できず。8校サンプル調査の結果、合格延べ人数と実進学者数の混在、既卒包含、基準日不統一（3/21・3/31・4/1・未記載）、一部学科限定、著作権制約を確認。v1では推測や異質結合を行わず対象外（未収録理由明記）とする。"
+    }
+  ],
+  "known_source_errors": [
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R07-HYOU7",
+      "sheet": "第33表",
+      "error_cells": [
+        "R6C4=#REF!",
+        "R8C4=#REF!",
+        "R10C4=#REF!"
+      ],
+      "total_error_cells": 3,
+      "note": "原Excel第33表にExcel数式エラー（#REF!）が存在。0や欠測と混同しない。"
+    }
+  ],
+  "cross_source_discrepancies": [
+    {
+      "discrepancy_id": "DISC-GRAD-R05-MANUFACTURING",
+      "fiscal_year": 2023,
+      "metric": "産業別就職者（製造業）",
+      "source_a": "SRC-IBK-EDU-GRAD-R05 (kousotsu-r5.pdf 表10)：2,103人",
+      "source_b": "茨城県統計課 令和5年度学校基本調査結果HTML：2,110人",
+      "note": "両資料間で7人の差あり。出典ごとに値を分離保持し、無根拠に統一補正しない。"
+    },
+    {
+      "discrepancy_id": "DISC-GRAD-R05-EMPLOYMENT-RATE-INTERNAL",
+      "fiscal_year": 2023,
+      "metric": "卒業者に占める就職者の割合（令和5年3月卒）",
+      "source_a": "SRC-IBK-EDU-GRAD-R05 本文：17.5%",
+      "source_b": "SRC-IBK-EDU-GRAD-R05 表2・表9：17.6%",
+      "note": "同一PDF内の本文と表の記述に0.1ポイントの相違あり。"
+    },
+    {
+      "discrepancy_id": "DISC-GRAD-R07-ERRATA-NENJI",
+      "fiscal_year": 2025,
+      "metric": "年次統計2 就職者等計（令和7年3月卒）",
+      "source_a": "初回公表報告書p.175誤記：43",
+      "source_b": "SRC-IBK-STAT-KIHON-R07-ERRATA（2026-07-15正誤表）およびhyou15.xlsx第51表実数合算：4,086",
+      "note": "正誤表および第51表実数（69+3,847+18+152=4,086）と整合確認済み。"
+    }
+  ],
+  "v02_confirmation_candidates": [
+    {
+      "id": "CAND-01",
+      "topic": "令和8年度学校基本調査 確報の公表内容と詳細統計表の公開範囲",
+      "verified_at": "2026-12-17",
+      "finding": "茨城県統計課の確報ページ（2026-12-16公表）はHTML概要表のみで、gakucho2026k/hyou.htmlは404 Not Found。44市町村別・設置者別・学年別の詳細報告書『令和8年度茨城の学校統計』は令和9年2月目途の公表予定。一方、文部科学省e-Stat（2026-12-16公開）では令和8年度確報の都道府県別・設置者別の詳細表（高校学校調査110表・卒業後進路39表等）が公開済みだが、市町村別は含まれない。",
+      "action": "文科省e-Stat令和8年度確報（SRC-MEXT-KIHON-R08-ESTAT）を情報源台帳に追加登録し、県詳細表（令和9年2月予定）との公開範囲の差を明記。v1.0正本は市町村別整合を保つ構造を維持し、先行補完するか令和9年2月一括更新するかはオーナー判断事項として提示。"
+    },
+    {
+      "id": "CAND-02",
+      "topic": "令和7年度『茨城の学校統計』正誤表（7月分に加え8月分）の影響確認と台帳記録要否",
+      "verified_at": "2026-12-17",
+      "finding": "2026年8月24日掲載の正誤表PDF（r7seigohyou.pdf、全16ページ、SHA-256 31113e6cf2f9e319...）をテキスト抽出および画像ページ（p11, p12, p49）目視で全件確認した結果、すべての訂正は下妻市の私立幼保連携型認定こども園1園（在園者22人・職員7人等）の修正であり、高等学校の統計表（第28〜36表・第50〜51表等）の数値には一切影響がないことを確認。サーバ上のR7高校関係ExcelのSHA-256も本DB取得済み原資料と100%一致。",
+      "action": "正本数値の変更不要。同一報告書の公式正誤表として監査時の来歴追跡性を担保するため、情報源台帳に SRC-IBK-STAT-KIHON-R07-ERRATA-AUG を登録し、高校統計への影響なし確認済みを明記。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pref_dropout.schema.json",
+  "title": "Ibaraki Prefecture High School Dropouts (MEXT e-Stat R3-R7)",
+  "$defs": {
+    "obs_val": {
+      "type": "object",
+      "required": ["value", "value_status", "raw_value"],
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "value_status": {
+          "enum": [
+            "observed", "zero", "zero_or_not_applicable", "missing",
+            "not_disclosed", "not_applicable", "not_surveyed", "source_error"
+          ]
+        },
+        "raw_value": { "type": ["string", "number", "null"] }
+      }
+    }
+  },
+  "type": "object",
+  "required": ["schema_version", "generated_at", "license_note", "records"],
+  "properties": {
+    "records": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "fiscal_year", "japanese_era_year", "entity_level", "entity_id",
+          "denominator_reference_date", "observation_period",
+          "enrolled_apr1_total", "dropouts_total", "dropout_rate_pct", "reasons",
+          "source_id", "source_locator"
+        ],
+        "properties": {
+          "fiscal_year": { "type": "integer", "minimum": 2021, "maximum": 2025 },
+          "entity_id": { "const": "08" },
+          "enrolled_apr1_total": { "$ref": "#/$defs/obs_val" },
+          "dropouts_total": { "$ref": "#/$defs/obs_val" },
+          "dropout_rate_pct": { "$ref": "#/$defs/obs_val" },
+          "reasons": {
+            "type": "object",
+            "minProperties": 8,
+            "additionalProperties": {
+              "type": "object",
+              "required": ["label_ja", "count"],
+              "properties": {
+                "label_ja": { "type": "string" },
+                "count": { "$ref": "#/$defs/obs_val" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

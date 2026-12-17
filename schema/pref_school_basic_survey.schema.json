@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pref_school_basic_survey.schema.json",
+  "title": "Ibaraki Prefectural School Basic Survey R4-R8",
+  "$defs": {
+    "obs_val": {
+      "type": "object",
+      "required": ["value", "value_status", "raw_value"],
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "value_status": {
+          "enum": [
+            "observed", "zero", "zero_or_not_applicable", "missing",
+            "not_disclosed", "not_applicable", "not_surveyed", "source_error"
+          ]
+        },
+        "raw_value": { "type": ["string", "number", "null"] }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema_version", "generated_at",
+    "admissions_table28_r04_r07",
+    "grade_enrollment_full_time_table29_r04_r07",
+    "grade_enrollment_part_time_table30_r04_r07",
+    "graduate_destinations_r04_r07",
+    "graduate_destinations_r08_confirmed_pref_total",
+    "known_source_errors", "cross_source_discrepancies"
+  ],
+  "properties": {
+    "admissions_table28_r04_r07": {
+      "type": "array",
+      "minItems": 188,
+      "items": {
+        "type": "object",
+        "required": ["fiscal_year", "reference_date", "entity_level", "entity_id", "enrollment_capacity", "entrants_male", "entrants_female", "source_id", "source_locator"],
+        "properties": {
+          "entity_level": { "enum": ["prefecture_total", "setter_public", "setter_private", "municipality"] },
+          "enrollment_capacity": { "$ref": "#/$defs/obs_val" },
+          "entrants_male": { "$ref": "#/$defs/obs_val" },
+          "entrants_female": { "$ref": "#/$defs/obs_val" }
+        }
+      }
+    },
+    "grade_enrollment_full_time_table29_r04_r07": {
+      "type": "array",
+      "minItems": 188,
+      "items": {
+        "type": "object",
+        "required": ["fiscal_year", "reference_date", "course", "entity_level", "entity_id", "total_all", "grade1_male", "grade1_female", "grade2_male", "grade2_female", "grade3_male", "grade3_female", "source_id"],
+        "properties": {
+          "course": { "const": "full_time" },
+          "total_all": { "$ref": "#/$defs/obs_val" }
+        }
+      }
+    },
+    "grade_enrollment_part_time_table30_r04_r07": {
+      "type": "array",
+      "minItems": 188,
+      "items": {
+        "type": "object",
+        "required": ["fiscal_year", "reference_date", "course", "entity_level", "entity_id", "total_all", "grade1_male", "grade4_female", "source_id"],
+        "properties": {
+          "course": { "const": "part_time" },
+          "total_all": { "$ref": "#/$defs/obs_val" }
+        }
+      }
+    },
+    "graduate_destinations_r04_r07": {
+      "type": "array",
+      "minItems": 188,
+      "items": {
+        "type": "object",
+        "required": ["fiscal_year", "graduation_cohort", "reference_date", "entity_level", "entity_id", "graduates_total", "exclusive_destinations", "reposted_non_additive", "official_reported_rates_pct", "source_id"],
+        "properties": {
+          "graduates_total": { "$ref": "#/$defs/obs_val" },
+          "exclusive_destinations": {
+            "type": "object",
+            "minProperties": 20,
+            "additionalProperties": { "$ref": "#/$defs/obs_val" }
+          },
+          "reposted_non_additive": {
+            "type": "object",
+            "minProperties": 4,
+            "additionalProperties": { "$ref": "#/$defs/obs_val" }
+          }
+        }
+      }
+    }
+  }
+}

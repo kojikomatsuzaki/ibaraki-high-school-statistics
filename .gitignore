@@ -1,0 +1,10 @@
+# Raw primary source files are kept locally for verification only
+# and MUST NOT be redistributed before rights/license confirmation.
+sources/raw/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.tmp

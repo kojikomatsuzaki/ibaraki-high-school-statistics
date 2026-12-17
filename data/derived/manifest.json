@@ -1,0 +1,102 @@
+{
+  "schema_version": "0.2.0",
+  "generator": "scripts/build_statistics.py",
+  "data_layer": "derived_statistics",
+  "derived_json": {
+    "data/derived/json/admissions_trends_r04_r08.json": {
+      "sha256": "cc0d5348c43c8c8e443a1d5286983d8116aa60b9b4706d01498a3ced88edfa80",
+      "bytes": 172843
+    },
+    "data/derived/json/dropout_trends_r03_r07.json": {
+      "sha256": "504d834b6518b5c806938944aa77f60e768b43a887742ada435bce5bd547a32d",
+      "bytes": 8877
+    },
+    "data/derived/json/enrollment_trends_r04_r07.json": {
+      "sha256": "c9c53ae510878394dcdc7ee969a7043a1899dc7bb415cad271946e5fa4897488",
+      "bytes": 146304
+    },
+    "data/derived/json/graduate_destinations_r04_r08.json": {
+      "sha256": "fdb7ee4a38e56a805f35ea32da360e4b775d124d39f62ba611a02f2539a5ffc7",
+      "bytes": 316037
+    },
+    "data/derived/json/overview_summary.json": {
+      "sha256": "fb49a65d8ca1b801f1a86c941daa5584a99ec10494715dd472dd1f5e82df886f",
+      "bytes": 10804
+    },
+    "data/derived/json/pseudo_cohorts_r04_r07.json": {
+      "sha256": "93b5a7a30af8608c82313f7251ff8dc1a223da07f2435020be5afb3fb324b5b6",
+      "bytes": 104962
+    },
+    "data/derived/json/school_profiles_r04_r08.json": {
+      "sha256": "b6afa93384166c0b7015677c1f9b30d786c922bdd1d2bd949db59c4125ed0371",
+      "bytes": 1098776
+    }
+  },
+  "derived_csv": {
+    "data/derived/csv/derived_discipline_admissions_r04_r08.csv": {
+      "sha256": "bd0638458eb70b530f85b61358620e25eb7a5904d80a6dce19163e7a3a16868c",
+      "bytes": 11231,
+      "rows": 84
+    },
+    "data/derived/csv/derived_dropout_r03_r07.csv": {
+      "sha256": "f1c4c68ca0a67c2de9f122ea070ddb2246e5a098131531a5372701e7ea5b9766",
+      "bytes": 3042,
+      "rows": 5
+    },
+    "data/derived/csv/derived_grad_municipal_r04_r07.csv": {
+      "sha256": "fca52dd9985389a0361daeda046442755721d29d16d6e07dd9558d7d3b1da8bc",
+      "bytes": 49130,
+      "rows": 176
+    },
+    "data/derived/csv/derived_grad_pref_combined_r04_r08.csv": {
+      "sha256": "eb27e6bc9a60c3b1dedae8364328324ef83ae97ac1649ed76c8973210dc235f6",
+      "bytes": 2076,
+      "rows": 5
+    },
+    "data/derived/csv/derived_grad_setter_r04_r07.csv": {
+      "sha256": "b399577c07743e3aa28c40e7b5462e1d75f12dd6d22cfd5c71cba66cfc6f94a3",
+      "bytes": 2870,
+      "rows": 8
+    },
+    "data/derived/csv/derived_municipal_enrollment_r04_r07.csv": {
+      "sha256": "ef26fde01da41d50da5414d41d91ff8e670d1582376ca462a87c0835558144de",
+      "bytes": 34497,
+      "rows": 176
+    },
+    "data/derived/csv/derived_pref_admissions_r04_r08.csv": {
+      "sha256": "9ad4764eacb3bddff7dc8c3e32168a3a0e6c930187bea29dcde1597da66f3c76",
+      "bytes": 1960,
+      "rows": 10
+    },
+    "data/derived/csv/derived_pref_enrollment_r04_r07.csv": {
+      "sha256": "acbb603c59709704f0511738c30002e80eac2cb7f3a461982c079d3a25f7f292",
+      "bytes": 2418,
+      "rows": 12
+    },
+    "data/derived/csv/derived_pseudo_cohorts_municipal_ft.csv": {
+      "sha256": "078bc1177988ddb3bb03e3c1dfc8cc6d6bb89af5c72a1092af837c703e004c2f",
+      "bytes": 20721,
+      "rows": 88
+    },
+    "data/derived/csv/derived_pseudo_cohorts_pref_ft.csv": {
+      "sha256": "01ba2bb619e270a4f4aff084d73bb8c1de7716267db531dfed0cbbf1728c0f8e",
+      "bytes": 4289,
+      "rows": 9
+    },
+    "data/derived/csv/derived_pseudo_cohorts_pref_pt.csv": {
+      "sha256": "2964ab736558f68cba755d341e9b438c84b6e62a621cf16249656952a43f17bb",
+      "bytes": 1280,
+      "rows": 2
+    },
+    "data/derived/csv/derived_regional_admissions_r04_r08.csv": {
+      "sha256": "432a9dce509f5579e7fb4ecc6e7a97c7547408867c277dee5de978abfd49cc03",
+      "bytes": 29359,
+      "rows": 150
+    },
+    "data/derived/csv/derived_school_summary_r04_r08.csv": {
+      "sha256": "1ce7b2b1238673e96f7907654120bb388d9a68106f681852f1d99430e9170f7e",
+      "bytes": 16776,
+      "rows": 102
+    }
+  }
+}

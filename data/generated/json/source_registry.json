@@ -1,0 +1,878 @@
+{
+  "schema_version": "0.1.0",
+  "database": "茨城県高等学校在学動態・進路統計データベース",
+  "generated_at": "2026-12-17",
+  "total_sources": 35,
+  "redistribution_policy_note": "権利・再配布条件が確認中の原資料（茨城県・茨城県教育委員会・個別高校）はローカル検証専用とし、オーナー承認なしに公開リポジトリへ再配布しない。",
+  "sources": [
+    {
+      "source_id": "SRC-MEXT-CODE-R04",
+      "title": "文部科学省 学校コード一覧（令和4年5月1日時点・確定版・東日本CSV）",
+      "issuer": "文部科学省",
+      "category": "school_master",
+      "target_years": [
+        "2022"
+      ],
+      "reference_date": "2022-05-01",
+      "url": "https://www.mext.go.jp/content/221222-mxt-mxt_chousa01-1000011635_2.csv",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+      "pages_or_tables": "CSV全行のうち都道府県番号08（茨城県）・学校種D1/D2・設置区分2（公立）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "mext_terms_cc_by_4_compatible_check_needed",
+        "summary": "文部科学省ウェブサイト利用規約（CC BY 4.0互換、数値・簡単な表は著作権対象外）がサイト全体に適用されるが、学校コード個別ページに明示的ライセンス表記はなく要オーナー確認。",
+        "terms_url": "https://www.mext.go.jp/b_menu/1351168.htm",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": "sources/raw/school_codes/mext-school-code-2022-east.csv",
+      "notes": "属性情報設定・廃止年月日はコード管理上の日付であり、実開閉校日とは別管理。",
+      "sha256": "4c590b2ead692bdb653e00348523cfccfbeaa0dc3b21cb287e831a29223076ae"
+    },
+    {
+      "source_id": "SRC-MEXT-CODE-R05",
+      "title": "文部科学省 学校コード一覧（令和5年5月1日時点・確定版・東日本CSV）",
+      "issuer": "文部科学省",
+      "category": "school_master",
+      "target_years": [
+        "2023"
+      ],
+      "reference_date": "2023-05-01",
+      "url": "https://www.mext.go.jp/content/20230809-mxt_chousa01-000011635_2.csv",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+      "pages_or_tables": "CSV全行のうち都道府県番号08・学校種D1/D2・設置区分2（公立）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "mext_terms_cc_by_4_compatible_check_needed",
+        "summary": "文部科学省サイト利用規約（CC BY 4.0互換）の適用範囲を確認対象とする。",
+        "terms_url": "https://www.mext.go.jp/b_menu/1351168.htm",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": "sources/raw/school_codes/mext-school-code-2023-east.csv",
+      "notes": "令和5年4月改編のIT未来高校・つくばサイエンス高校のコード設定を確認。",
+      "sha256": "b40ab411dbae207b060f62123d2eab44b5b30676b9f74cced1017a7874636ad5"
+    },
+    {
+      "source_id": "SRC-MEXT-CODE-R06",
+      "title": "文部科学省 学校コード一覧（令和6年5月1日時点・確定版・東日本CSV）",
+      "issuer": "文部科学省",
+      "category": "school_master",
+      "target_years": [
+        "2024"
+      ],
+      "reference_date": "2024-05-01",
+      "url": "https://www.mext.go.jp/content/20241226-mxt_chousa01-000011635_2.csv",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+      "pages_or_tables": "CSV全行のうち都道府県番号08・学校種D1/D2・設置区分2（公立）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "mext_terms_cc_by_4_compatible_check_needed",
+        "summary": "文部科学省サイト利用規約（CC BY 4.0互換）の適用範囲を確認対象とする。",
+        "terms_url": "https://www.mext.go.jp/b_menu/1351168.htm",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": "sources/raw/school_codes/mext-school-code-2024-east.csv",
+      "notes": "友部高校の属性情報廃止年月日（2024/5/1）を確認。",
+      "sha256": "53bd4cc42a4bec535270d9d7c82e0a65012a0a804f9633fccecc9fa843e93e43"
+    },
+    {
+      "source_id": "SRC-MEXT-CODE-R07",
+      "title": "文部科学省 学校コード一覧（令和7年5月1日時点・確定版・東日本CSV）",
+      "issuer": "文部科学省",
+      "category": "school_master",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-05-01",
+      "url": "https://www.mext.go.jp/content/20251226-mxt_chousa01-000011635_2.csv",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+      "pages_or_tables": "CSV全行のうち都道府県番号08・学校種D1/D2・設置区分2（公立）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "mext_terms_cc_by_4_compatible_check_needed",
+        "summary": "文部科学省サイト利用規約（CC BY 4.0互換）の適用範囲を確認対象とする。",
+        "terms_url": "https://www.mext.go.jp/b_menu/1351168.htm",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": "sources/raw/school_codes/mext-school-code-2025-east.csv",
+      "notes": "つくば工科高校の属性情報廃止年月日（2025/5/1）を確認。",
+      "sha256": "0d65288d2ec0afcde7858c21a40735c28467fee930612972cada159cf3dfd3b3"
+    },
+    {
+      "source_id": "SRC-MEXT-CODE-R08",
+      "title": "文部科学省 学校コード一覧（令和8年5月1日時点・暫定版・東日本CSV）",
+      "issuer": "文部科学省",
+      "category": "school_master",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "2026-05-01",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_2-1.csv",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+      "pages_or_tables": "CSV全行のうち都道府県番号08・学校種D1/D2・設置区分2（公立）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "mext_terms_cc_by_4_compatible_check_needed",
+        "summary": "暫定版。確定版公表時に更新・再検証が必要。",
+        "terms_url": "https://www.mext.go.jp/b_menu/1351168.htm",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": "sources/raw/school_codes/mext-school-code-2026-east.csv",
+      "notes": "勝田高校の属性情報廃止年月日（2026-05-01）を確認。暫定版である旨をメタデータに保持。",
+      "sha256": "7818b84619ecbd9697f7fd2cefb1e8083867205249b0e6bd128518f70be86a5a"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-LIST-R08",
+      "title": "市町村教育委員会・公立学校等一覧（令和8年5月1日時点）Excel",
+      "issuer": "茨城県教育委員会（教育庁総務課 法制・教育統計担当）",
+      "category": "school_enrollment",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "2026-05-01",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/10/ibaraki-school-list.xlsx",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/about/survey/school-list/",
+      "pages_or_tables": "シート 2-2-1県立中（R8）, 2-2-2県立中等（R8）, 2-2-3県立高全日制（R8）, 2-2-4県立高定時制（R8）, 2-2-5県立高通信制、専攻科（R8）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "案内ページに「データとしてご活用ください」と記載あるが、具体的オープンライセンス・再配布条件は未明記。サイト末尾に画像の無許可二次利用禁止あり。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/school_list/ibaraki-school-list-r8.xlsx",
+      "notes": "令和4〜7年度の過年度版は県教委サイト上では確認できず（最新年度上書き型）。全校共通の学年別生徒数列はなし。",
+      "sha256": "ca4da16ec8f548c24d424f24e79dcf16b630147c6998d3ff99c6b49d3bcd55ca"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-ADM-R04",
+      "title": "令和4年度 茨城県立高等学校入学者選抜実施状況報告書",
+      "issuer": "茨城県教育委員会",
+      "category": "school_admissions",
+      "target_years": [
+        "2022"
+      ],
+      "reference_date": "2022-04 (入学者選抜・入学実績、統一基準日未記載)",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/02/0610houkoku.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/post-16203/",
+      "pages_or_tables": "PDF p4(本文p1)募集定員, p5(p2)一般入学, p6(p3)連携型・第2次募集・入学者数, p7-11(p4-8)学校別全日制, p12(p9)学校別定時制・課程学科別集計・備考",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "統計表の再配布ライセンス未明記。序文に進路指導等への活用を推奨する記載あり。PDF原本の再配布は不可とし、出典明示による事実数値の構造化可否をオーナー確認対象とする。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/admissions/r04_nyushi_houkoku.pdf",
+      "notes": "表紙は令和4年5月。附属中からの入学者は日立第一80人。",
+      "sha256": "774f5cf78b4a52df7db0fb7096112e0dcf1bacf3bf51d2ae2c2a7a6e5fe71f69"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-ADM-R05",
+      "title": "令和5年度 茨城県立高等学校入学者選抜実施状況報告書",
+      "issuer": "茨城県教育委員会",
+      "category": "school_admissions",
+      "target_years": [
+        "2023"
+      ],
+      "reference_date": "2023-04 (入学者選抜・入学実績、統一基準日未記載)",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/06/262e9e3c78ed6d094605b910ec8145c3.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/post-24691/",
+      "pages_or_tables": "PDF p4(本文p1)募集定員, p5(p2)一般入学, p6(p3)連携型・第2次募集・入学者数, p7-11(p4-8)学校別全日制, p12(p9)学校別定時制・課程学科別集計・備考",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "統計表の再配布ライセンス未明記。序文に進路指導等への活用を推奨する記載あり。PDF原本の再配布は不可とし、出典明示による事実数値の構造化可否をオーナー確認対象とする。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/admissions/r05_nyushi_houkoku.pdf",
+      "notes": "本文p3(PDF p6)定時制合格者計500人と本文p9(PDF p12)学校別定時制計499人に1人の相違あり（入学者計は496人で一致）。",
+      "sha256": "bc71448cb042abf6ef633577d78b5dfb322d4d13247aa31a607740bdbffef3b1"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-ADM-R06",
+      "title": "令和6年度 茨城県立高等学校入学者選抜実施状況報告書",
+      "issuer": "茨城県教育委員会",
+      "category": "school_admissions",
+      "target_years": [
+        "2024"
+      ],
+      "reference_date": "2024-04 (入学者選抜・入学実績、統一基準日未記載)",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/06/ff5d06eb1c111c7f6567ce78056313be.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/post-30882/",
+      "pages_or_tables": "PDF p4(本文p1)募集定員, p5(p2)一般入学, p6(p3)連携型・第2次募集・入学者数, p7-11(p4-8)学校別全日制, p12(p9)学校別定時制・課程学科別集計・備考",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "統計表の再配布ライセンス未明記。序文に進路指導等への活用を推奨する記載あり。PDF原本の再配布は不可とし、出典明示による事実数値の構造化可否をオーナー確認対象とする。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/admissions/r06_nyushi_houkoku.pdf",
+      "notes": "通信制水戸南の別表あり。明野高校・太田第一定時制の最終募集年度。",
+      "sha256": "757bc8f45da099d111e5db8ca4d0f539a5bddd1af1c73835c9bea125d7050b9b"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-ADM-R07",
+      "title": "令和7年度 茨城県立高等学校入学者選抜実施状況報告書",
+      "issuer": "茨城県教育委員会",
+      "category": "school_admissions",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-04 (入学者選抜・入学実績、統一基準日未記載)",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2025/06/pdf20250618defbsdv.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/gakko/nyushi/highschool/",
+      "pages_or_tables": "PDF p4(本文p1)募集定員, p5(p2)一般入学, p6(p3)連携型・第2次募集・入学者数, p7-11(p4-8)学校別全日制, p12(p9)学校別定時制・課程学科別集計・備考",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "統計表の再配布ライセンス未明記。序文に進路指導等への活用を推奨する記載あり。PDF原本の再配布は不可とし、出典明示による事実数値の構造化可否をオーナー確認対象とする。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/admissions/r07_nyushi_houkoku.pdf",
+      "notes": "附属中からの入学予定者507人・実入学505人。定時制は追加入学を含むため入学者数483人が合格者計482人を上回る。",
+      "sha256": "45dd44f18a0f311958b80d2235e3ee1b6a4046390ee9b8ff83c1bdb4dd04642a"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-ADM-R08",
+      "title": "令和8年度 茨城県立高等学校入学者選抜実施状況報告書",
+      "issuer": "茨城県教育委員会",
+      "category": "school_admissions",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "2026-04 (入学者選抜・入学実績、統一基準日未記載)",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/05/0410ad7676a75e78278710e65813054d.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/post-40203/",
+      "pages_or_tables": "PDF p4(本文p1)募集定員, p5(p2)一般入学, p6(p3)連携型・第2次募集・入学者数, p7-11(p4-8)学校別全日制, p12(p9)学校別定時制・課程学科別集計・備考",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "統計表の再配布ライセンス未明記。序文に進路指導等への活用を推奨する記載あり。PDF原本の再配布は不可とし、出典明示による事実数値の構造化可否をオーナー確認対象とする。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/admissions/r08_nyushi_houkoku.pdf",
+      "notes": "公開ページ令和8年5月29日付。明野高校・太田第一定時制・勝田高校は募集なし。",
+      "sha256": "bf896c6db0ccff3ce5eb35c98d4dbd5d252411a07a19a3f220697b48306378c2"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R04-HYOU7",
+      "title": "令和4年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕統計表（hyou7.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2022"
+      ],
+      "reference_date": "2022-05-01",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2022k/documents/hyou7.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2022k/hyou.html",
+      "pages_or_tables": "第28〜32表（入学・学年別・学科別）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシーは著作物の無断転用を禁止。統計データ固有のオープンライセンス表記なし。原Excel再配布は行わない。なお文部科学省e-Stat側（CC BY 4.0互換）にも県計同等表が存在する。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2022-hyou7.xlsx",
+      "notes": "令和4年5月1日現在（卒業後状況は令和4年3月卒・5月1日現在）。国立学校は報告書本文から除外。公立は文科省学校コード5年全件照合により茨城県立高校のみ（市町村立0校）であることを確認済みだが、原分類名「公立」をそのまま保持する。",
+      "sha256": "f988a3c15a863038b27ae49e0e5f17cb7ed0c27b586db44260449e074a0915df"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R04-HYOU15",
+      "title": "令和4年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕卒業後の状況調査（hyou15.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_graduate_destination",
+      "target_years": [
+        "2022"
+      ],
+      "reference_date": "2022-05-01 (対象：2022年3月卒業者)",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2022k/documents/hyou15.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2022k/hyou.html",
+      "pages_or_tables": "第50〜55表（卒業後進路）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。原Excel再配布不可。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2022-hyou15.xlsx",
+      "notes": "令和4年5月1日現在（卒業後状況は令和4年3月卒・5月1日現在）。令和4年度は第50表、令和5〜7年度は第51表に表番号が変更。令和6年度第52表の公私別一般課程等に秘匿/不詳記号「*」あり。",
+      "sha256": "870b5931d94919bcfa4553d4e1b648c8c056450d48aae8a98248f17f0c3bf823"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R05-HYOU7",
+      "title": "令和5年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕統計表（hyou7.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2023"
+      ],
+      "reference_date": "2023-05-01",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2023/documents/hyou7.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2023/hyou.html",
+      "pages_or_tables": "第28〜32表（入学・学年別・学科別）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシーは著作物の無断転用を禁止。統計データ固有のオープンライセンス表記なし。原Excel再配布は行わない。なお文部科学省e-Stat側（CC BY 4.0互換）にも県計同等表が存在する。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2023-hyou7.xlsx",
+      "notes": "令和5年5月1日現在（卒業後状況は令和5年3月卒・5月1日現在）。国立学校は報告書本文から除外。公立は文科省学校コード5年全件照合により茨城県立高校のみ（市町村立0校）であることを確認済みだが、原分類名「公立」をそのまま保持する。",
+      "sha256": "67ee01ab14500fa2df0f91e9396f29e90221c2f1639af863e02ef567afb3d0b1"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R05-HYOU15",
+      "title": "令和5年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕卒業後の状況調査（hyou15.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_graduate_destination",
+      "target_years": [
+        "2023"
+      ],
+      "reference_date": "2023-05-01 (対象：2023年3月卒業者)",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2023/documents/hyou15.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2023/hyou.html",
+      "pages_or_tables": "第51〜56表（卒業後進路）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。原Excel再配布不可。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2023-hyou15.xlsx",
+      "notes": "令和5年5月1日現在（卒業後状況は令和5年3月卒・5月1日現在）。令和4年度は第50表、令和5〜7年度は第51表に表番号が変更。令和6年度第52表の公私別一般課程等に秘匿/不詳記号「*」あり。",
+      "sha256": "8018f6a78683b978373fdd0d4d63362185aff795996f4f49d6062894683a84ca"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R06-HYOU7",
+      "title": "令和6年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕統計表（hyou7.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2024"
+      ],
+      "reference_date": "2024-05-01",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2024/documents/hyou7.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2024/hyou.html",
+      "pages_or_tables": "第28〜32表（入学・学年別・学科別）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシーは著作物の無断転用を禁止。統計データ固有のオープンライセンス表記なし。原Excel再配布は行わない。なお文部科学省e-Stat側（CC BY 4.0互換）にも県計同等表が存在する。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2024-hyou7.xlsx",
+      "notes": "令和6年5月1日現在（卒業後状況は令和6年3月卒・5月1日現在）。国立学校は報告書本文から除外。公立は文科省学校コード5年全件照合により茨城県立高校のみ（市町村立0校）であることを確認済みだが、原分類名「公立」をそのまま保持する。",
+      "sha256": "a085372d0b4e7ae4ac3853baf4989d8980c611d2f0e8b2503006ab60e979965b"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R06-HYOU15",
+      "title": "令和6年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕卒業後の状況調査（hyou15.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_graduate_destination",
+      "target_years": [
+        "2024"
+      ],
+      "reference_date": "2024-05-01 (対象：2024年3月卒業者)",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2024/documents/hyou15.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2024/hyou.html",
+      "pages_or_tables": "第51〜56表（卒業後進路）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。原Excel再配布不可。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2024-hyou15.xlsx",
+      "notes": "令和6年5月1日現在（卒業後状況は令和6年3月卒・5月1日現在）。令和4年度は第50表、令和5〜7年度は第51表に表番号が変更。令和6年度第52表の公私別一般課程等に秘匿/不詳記号「*」あり。",
+      "sha256": "a5de479e72d34dd9bf2ed0ee956f04ba59f94703f2911f0fda79de90e648b722"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R07-HYOU7",
+      "title": "令和7年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕統計表（hyou7.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-05-01",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/hyou7.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/hyou.html",
+      "pages_or_tables": "第28〜32表（入学・学年別・学科別）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシーは著作物の無断転用を禁止。統計データ固有のオープンライセンス表記なし。原Excel再配布は行わない。なお文部科学省e-Stat側（CC BY 4.0互換）にも県計同等表が存在する。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2025-hyou7.xlsx",
+      "notes": "令和7年5月1日現在（卒業後状況は令和7年3月卒・5月1日現在）。国立学校は報告書本文から除外。公立は文科省学校コード5年全件照合により茨城県立高校のみ（市町村立0校）であることを確認済みだが、原分類名「公立」をそのまま保持する。",
+      "sha256": "39381cdf220d527c2bfed2b259eb602924a14b6e43d11345da012123825a3f98"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R07-HYOU15",
+      "title": "令和7年度茨城の学校統計（学校基本調査結果報告書）高等学校〔全日制・定時制〕卒業後の状況調査（hyou15.xlsx）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_graduate_destination",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-05-01 (対象：2025年3月卒業者)",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/hyou15.xlsx",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/hyou.html",
+      "pages_or_tables": "第51〜56表（卒業後進路）。※第33表生徒数に#REF!セルを確認。",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。原Excel再配布不可。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2025-hyou15.xlsx",
+      "notes": "令和7年5月1日現在（卒業後状況は令和7年3月卒・5月1日現在）。令和4年度は第50表、令和5〜7年度は第51表に表番号が変更。令和6年度第52表の公私別一般課程等に秘匿/不詳記号「*」あり。",
+      "sha256": "a866760c39d34294c98553ba66b1b8f90964170ed7b8baf58e8cab27cde4b430"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R07-ERRATA",
+      "title": "令和7年度学校基本調査結果報告書 正誤表（参考・年次統計 2026年7月15日）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "errata",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "未記載（2026-07-15訂正案内）",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/nenji-260715.pdf",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/index.html",
+      "pages_or_tables": "175ページ 参考（年次統計）2 令和7年3月卒 就職者等計 43→4,086",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/r7-nenji-errata-260715.pdf",
+      "notes": "年次統計の誤植訂正記録として保持。hyou15.xlsx第51表の実数（自営69+無期3,847+有期18+臨時152=4,086）とは整合。",
+      "sha256": "19561128bc8172f07581e191064cfa03ba0782457e6efde2ae27799ed8d07f79"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R07-ERRATA-AUG",
+      "title": "令和7年度学校基本調査結果 正誤表（2026年8月24日掲載）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "errata",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "未記載（2026-08-24掲載・PDF作成2026-08-21）",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/r7seigohyou.pdf",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/index.html",
+      "pages_or_tables": "全16ページ（p4, 6, 11, 12, 14, 30表33, 49第1表総括, 55-60第4・5表, 117第45・46表, 147-148年次統計：すべて下妻市の私立幼保連携型認定こども園1園の訂正）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。原PDF再配布不可。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/r7-seigohyou-260824.pdf",
+      "notes": "v0.2確認候補2の精査結果：全16ページ（画像埋め込みp11・p12・p49含む）を確認し、訂正対象はすべて私立幼保連携型認定こども園（下妻市1園減・在園者22人減等）であり、本DB収録対象の高等学校統計（第28〜36表・第50〜51表等）への影響がないことを確認。同一報告書の公式正誤表として来歴追跡のため台帳登録。",
+      "sha256": "31113e6cf2f9e319c3060337cd405d2fa1f320935730145fa73c3f6a071cb3ed"
+    },
+    {
+      "source_id": "SRC-IBK-STAT-KIHON-R08-CONFIRMED",
+      "title": "令和8年度学校基本調査結果（確報）",
+      "issuer": "茨城県政策企画部統計課",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "2026-05-01 (卒業後状況は2026年3月卒・5月1日現在)",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2026k/index.html",
+      "index_url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2026k/index.html",
+      "pages_or_tables": "本文およびHTML表4〜5（高校全日制・定時制卒業後状況）、表6〜7（通信制）、表10〜11（中等教育学校後期課程）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "茨城県サイトポリシー適用。2026年12月16日公表。詳細報告書（公私別・市町村別・学年別Excel）は令和9年2月目途公表予定。",
+        "terms_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/misc/shitepolicy.html",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/pref_kihon/2026k-index.html",
+      "notes": "速報（2026-08-26）を更新した確報値。公私別・市町村別・学年別詳細はこのページでは未公表。",
+      "sha256": "a6c183c2fa501c5b5633ef92e806b3f827c81abc3006afd79208c9526348688d"
+    },
+    {
+      "source_id": "SRC-MEXT-KIHON-R08-ESTAT",
+      "title": "令和8年度学校基本調査（確報）結果の概要およびe-Stat統計表一覧",
+      "issuer": "文部科学省",
+      "category": "pref_school_basic_survey",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "2026-05-01 (卒業後状況は2026年3月卒・5月1日現在)",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400001&tstat=000001011528&cycle=0",
+      "index_url": "https://www.mext.go.jp/b_menu/toukei/chousa01/kihon/kekka/k_detail/2026_00001.htm",
+      "pages_or_tables": "e-Stat令和8年度確報（2026-12-16公開）：学校調査票（高等学校 全日制・定時制）110表、卒業後の状況調査票（高等学校 全日制・定時制）39表等（全国・都道府県別・設置者別粒度。茨城県44市町村別は非収録）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_web_portal",
+      "rights_and_redistribution": {
+        "status": "mext_estat_cc_by_4_compatible_check_needed",
+        "summary": "文部科学省サイト利用規約・e-Stat利用規約（CC BY 4.0互換・出典明記）の適用範囲を確認対象とする。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "do_not_redistribute_raw_without_approval"
+      },
+      "local_raw_path": null,
+      "notes": "v0.2確認候補1の精査結果：茨城県側の詳細報告書（市町村別を含む「令和8年度茨城の学校統計」）は令和9年2月目途公表予定（gakucho2026k/hyou.htmlは404）だが、国（文科省・e-Stat）の令和8年度確報では都道府県別・設置者別の詳細表が2026-12-16時点で公開済みであることを確認。v1.0正本は市町村別整合を優先し県報告書（R4〜R7）＋県確報HTML（R8県計）構造を維持しつつ、R8詳細の補完候補として台帳登録。"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-GRAD-R05",
+      "title": "Ⅱ 高等学校等生徒の卒業後の進路状況調査（令和5年3月卒）",
+      "issuer": "茨城県教育委員会",
+      "category": "pref_graduate_destination",
+      "target_years": [
+        "2023",
+        "2022"
+      ],
+      "reference_date": "2023-05-01",
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/02/kousotsu-r5.pdf",
+      "index_url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/02/kousotsu-r5.pdf",
+      "pages_or_tables": "表1〜17（県立・私立別、全日制・定時制別、学部系統別、産業別等）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "再配布条件未明記。原PDF再配布不可。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/graduate_board/kousotsu-r5.pdf",
+      "notes": "学校基本調査と併せて実施。本文17.5%と表2・9の17.6%の表記揺れ、および製造業就職者2,103人（県統計課HTMLは2,110人）の資料間不一致を保持。",
+      "sha256": "e0e8e9e136fa895f303b003a34be86c841f11834e9334aae482d1888a6f956e9"
+    },
+    {
+      "source_id": "SRC-ESTAT-DROPOUT-R03",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和3年度）表6-8・表6-9 都道府県別中途退学者数・事由別（国公私立高等学校）",
+      "issuer": "文部科学省（掲載：政府統計の総合窓口 e-Stat）",
+      "category": "pref_dropout",
+      "target_years": [
+        "2021"
+      ],
+      "reference_date": "2021-04-01 在籍者数分母／2021年度間（2021-04-01〜2022-03-31）中途退学者数",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000032250627",
+      "secondary_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000032250628",
+      "index_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304&tstat=000001112655",
+      "pages_or_tables": "表6-8 (statInfId=000032250627) および 表6-9 (statInfId=000032250628)、茨城県行（コード08）",
+      "retrieved_at": "2026-12-17",
+      "published_or_updated_at": "2022-10-27",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "e-Stat利用規約により、出典・加工明記で複製・公衆送信・商用利用・再配布可能（CC BY 4.0互換）。数値データ・簡単な表は著作権対象外。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": "sources/raw/estat_dropout/r03_6-8_dropout.xlsx",
+      "local_raw_path_secondary": "sources/raw/estat_dropout/r03_6-9_reason.xlsx",
+      "notes": "対象は国公私立高等学校（全日制・定時制・通信制および中等教育学校後期課程を含む）。広域通信制高校を含むため在籍者数分母が約9〜10.6万人となる。令和7年度表6-8は特別支援学校高等部を併記するが高等学校列のみ分離収録。",
+      "sha256": "18be2f3acb0e4f67202ae02274030e6bf62a0162ec58c5c008b983d32b608041",
+      "sha256_secondary": "047f572322dda4903446f79e58afda10c324443a110cff2853ef2532f0fadaf9"
+    },
+    {
+      "source_id": "SRC-ESTAT-DROPOUT-R04",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和4年度）表6-8・表6-9 都道府県別中途退学者数・事由別（国公私立高等学校）",
+      "issuer": "文部科学省（掲載：政府統計の総合窓口 e-Stat）",
+      "category": "pref_dropout",
+      "target_years": [
+        "2022"
+      ],
+      "reference_date": "2022-04-01 在籍者数分母／2022年度間（2022-04-01〜2023-03-31）中途退学者数",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040108404",
+      "secondary_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040108405",
+      "index_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304&tstat=000001112655",
+      "pages_or_tables": "表6-8 (statInfId=000040108404) および 表6-9 (statInfId=000040108405)、茨城県行（コード08）",
+      "retrieved_at": "2026-12-17",
+      "published_or_updated_at": "2023-10-06",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "e-Stat利用規約により、出典・加工明記で複製・公衆送信・商用利用・再配布可能（CC BY 4.0互換）。数値データ・簡単な表は著作権対象外。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": "sources/raw/estat_dropout/r04_6-8_dropout.xlsx",
+      "local_raw_path_secondary": "sources/raw/estat_dropout/r04_6-9_reason.xlsx",
+      "notes": "対象は国公私立高等学校（全日制・定時制・通信制および中等教育学校後期課程を含む）。広域通信制高校を含むため在籍者数分母が約9〜10.6万人となる。令和7年度表6-8は特別支援学校高等部を併記するが高等学校列のみ分離収録。",
+      "sha256": "f588cbc3f5f7b2acd4f9dec2aefb32a193d14bda4b7b8e90f4e5194b1f23a5b7",
+      "sha256_secondary": "e7d57a93c73d4740e2a7becf9ec8c65a96db144cc93cd07ec076bdf76f139e71"
+    },
+    {
+      "source_id": "SRC-ESTAT-DROPOUT-R05",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和5年度）表6-8・表6-9 都道府県別中途退学者数・事由別（国公私立高等学校）",
+      "issuer": "文部科学省（掲載：政府統計の総合窓口 e-Stat）",
+      "category": "pref_dropout",
+      "target_years": [
+        "2023"
+      ],
+      "reference_date": "2023-04-01 在籍者数分母／2023年度間（2023-04-01〜2024-03-31）中途退学者数",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040221447",
+      "secondary_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040221448",
+      "index_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304&tstat=000001112655",
+      "pages_or_tables": "表6-8 (statInfId=000040221447) および 表6-9 (statInfId=000040221448)、茨城県行（コード08）",
+      "retrieved_at": "2026-12-17",
+      "published_or_updated_at": "2024-10-31",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "e-Stat利用規約により、出典・加工明記で複製・公衆送信・商用利用・再配布可能（CC BY 4.0互換）。数値データ・簡単な表は著作権対象外。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": "sources/raw/estat_dropout/r05_6-8_dropout.xlsx",
+      "local_raw_path_secondary": "sources/raw/estat_dropout/r05_6-9_reason.xlsx",
+      "notes": "対象は国公私立高等学校（全日制・定時制・通信制および中等教育学校後期課程を含む）。広域通信制高校を含むため在籍者数分母が約9〜10.6万人となる。令和7年度表6-8は特別支援学校高等部を併記するが高等学校列のみ分離収録。",
+      "sha256": "0afc575f232df5cfd76cc8efd4808c3bc4b982fab72d5c301634cbf4553b3540",
+      "sha256_secondary": "50a6fad420cd07be6292df5d4c2c391352476e88b3f4e4a6ea4c694378b05e9b"
+    },
+    {
+      "source_id": "SRC-ESTAT-DROPOUT-R06",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和6年度）表6-8・表6-9 都道府県別中途退学者数・事由別（国公私立高等学校）",
+      "issuer": "文部科学省（掲載：政府統計の総合窓口 e-Stat）",
+      "category": "pref_dropout",
+      "target_years": [
+        "2024"
+      ],
+      "reference_date": "2024-04-01 在籍者数分母／2024年度間（2024-04-01〜2025-03-31）中途退学者数",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040366395",
+      "secondary_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040366396",
+      "index_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304&tstat=000001112655",
+      "pages_or_tables": "表6-8 (statInfId=000040366395) および 表6-9 (statInfId=000040366396)、茨城県行（コード08）",
+      "retrieved_at": "2026-12-17",
+      "published_or_updated_at": "2025-10-31",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "e-Stat利用規約により、出典・加工明記で複製・公衆送信・商用利用・再配布可能（CC BY 4.0互換）。数値データ・簡単な表は著作権対象外。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": "sources/raw/estat_dropout/r06_6-8_dropout.xlsx",
+      "local_raw_path_secondary": "sources/raw/estat_dropout/r06_6-9_reason.xlsx",
+      "notes": "対象は国公私立高等学校（全日制・定時制・通信制および中等教育学校後期課程を含む）。広域通信制高校を含むため在籍者数分母が約9〜10.6万人となる。令和7年度表6-8は特別支援学校高等部を併記するが高等学校列のみ分離収録。",
+      "sha256": "fe09c13a851def3579c23e9831af5dd8ab04ecd596ee2fb616761e4cd13f0b43",
+      "sha256_secondary": "ab4b2df19e17575f90334eec82539c99b9a457ccb0444ede84e7f3ab84e1b8ed"
+    },
+    {
+      "source_id": "SRC-ESTAT-DROPOUT-R07",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和7年度）表6-8・表6-9 都道府県別中途退学者数・事由別（国公私立高等学校）",
+      "issuer": "文部科学省（掲載：政府統計の総合窓口 e-Stat）",
+      "category": "pref_dropout",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-04-01 在籍者数分母／2025年度間（2025-04-01〜2026-03-31）中途退学者数",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040534308",
+      "secondary_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040534310",
+      "index_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304&tstat=000001112655",
+      "pages_or_tables": "表6-8 (statInfId=000040534308) および 表6-9 (statInfId=000040534310)、茨城県行（コード08）",
+      "retrieved_at": "2026-12-17",
+      "published_or_updated_at": "2026-12-16",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "e-Stat利用規約により、出典・加工明記で複製・公衆送信・商用利用・再配布可能（CC BY 4.0互換）。数値データ・簡単な表は著作権対象外。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": "sources/raw/estat_dropout/r07_6-8_dropout.xlsx",
+      "local_raw_path_secondary": "sources/raw/estat_dropout/r07_6-9_reason_hs.xlsx",
+      "notes": "対象は国公私立高等学校（全日制・定時制・通信制および中等教育学校後期課程を含む）。広域通信制高校を含むため在籍者数分母が約9〜10.6万人となる。令和7年度表6-8は特別支援学校高等部を併記するが高等学校列のみ分離収録。",
+      "sha256": "f0d9558f0bf2ea4c916f3abca40a75765afa76970d22c46639c1713c030666fd",
+      "sha256_secondary": "4be71acb14b968fc85f054bfae0de688bd9563ace9409eda9fe79990c8b907a8"
+    },
+    {
+      "source_id": "SRC-IBK-PREF-5REGION",
+      "title": "茨城県 5地域区分（県北・県央・鹿行・県南・県西）市町村対応表（茨城県景気ウォッチャー調査概要／県内の市町村）",
+      "issuer": "茨城県政策企画部統計課・総務部知事公室広報広聴課",
+      "category": "regional_classification",
+      "target_years": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "reference_date": "2015-04-01（現行44市町村体制と整合確認済：2026-12-17）",
+      "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/bukka/watch/chogai.html",
+      "secondary_url": "https://www.pref.ibaraki.jp/towns/",
+      "pages_or_tables": "本文「地域・市町村対応表」全44市町村",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "pref_site_policy_restricted_check_needed",
+        "summary": "行政上の地域対応事実（44市町村区分）。原HTML再配布は不可。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/regions/chogai.html",
+      "notes": "県北6（常陸大宮市・大子町含む）・県央9・鹿行5・県南14・県西10＝計44市町村。",
+      "sha256": "083d9b12702066444b9a60ebc9b4e92ae72c2bea07dc8f351c5e5421b7388d7e"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-SEARCH-AREA",
+      "title": "茨城県教育委員会 県立高校検索（5地区別検索結果：県北・鹿行・水戸・県南・県西）",
+      "issuer": "茨城県教育委員会",
+      "category": "regional_classification",
+      "target_years": [
+        "2026"
+      ],
+      "reference_date": "未記載（2026-12-17時点取得）",
+      "url": "https://kyoiku.pref.ibaraki.jp/gakko/highschool/high-school-guide/search-highschool/",
+      "pages_or_tables": "検索結果全100件（県北16・鹿行10・水戸23・県南28・県西23、課程別延べ掲載）",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "テキスト・区分名の再配布条件未明記。画像は無許可二次利用禁止。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": "sources/raw/regions/kenritsu_search_areas_parsed.json",
+      "notes": "全100件実校照合の結果、常陸大宮市・大子町は「県北」に属し、「水戸」地区は県庁「県央」地域と地理境界が一致。法的通学区域の定義とは確認できず。",
+      "sha256": "18c11eed3e6dc5c55ad35fd5bf36e7d3eb9a63d4df71b47dc26bb658f31136bd"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-OFFICE",
+      "title": "教育事務所―県内教育事務所と管轄市町村",
+      "issuer": "茨城県教育委員会",
+      "category": "regional_classification",
+      "target_years": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "reference_date": "未記載（2026-12-17時点確認）",
+      "url": "https://kyoiku.pref.ibaraki.jp/about/iinkai/organization/kyoiku-jimusho/",
+      "pages_or_tables": "県内5教育事務所と管轄44市町村一覧",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "行政管轄の事実。テキスト再配布条件未明記。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": null,
+      "notes": "主に市町村立学校の行政管轄。常陸大宮市・大子町を「水戸教育事務所」に含める点が県庁5地域区分・県立高校検索と異なる。"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-CHANGES",
+      "title": "学校の新設・廃止等の情報（令和2年度末〜令和7年度末・令和8年度当初）",
+      "issuer": "茨城県教育委員会",
+      "category": "school_reorganization",
+      "target_years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "reference_date": "各学校の異動年月日を個別記載",
+      "url": "https://kyoiku.pref.ibaraki.jp/about/survey/changes/",
+      "secondary_urls": [
+        "https://kyoiku.pref.ibaraki.jp/about/survey/changes/changes2023/",
+        "https://kyoiku.pref.ibaraki.jp/about/survey/changes/changes2022/",
+        "https://kyoiku.pref.ibaraki.jp/about/survey/changes/changes2021/"
+      ],
+      "pages_or_tables": "新設・廃止・変更・休止の各表",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "学校設置廃止の公的事実。サイト共通で画像二次利用禁止。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": null,
+      "notes": "changes2024/およびchanges2025/は404（非掲載）。勝田閉校(R8.3.31)、つくば工科→つくばサイエンス・友部→IT未来(R5.4.1)、岩井・坂東総合→坂東清風(R4.3.31)、太田第二・佐竹→太田西山(R3.3.31)を確認。"
+    },
+    {
+      "source_id": "SRC-IBK-EDU-REFORM-II",
+      "title": "県立高等学校改革プラン 実施プランⅡ期（令和6年1月）",
+      "issuer": "茨城県教育委員会（高校教育課 高校教育改革推進室）",
+      "category": "school_reorganization",
+      "target_years": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "reference_date": "2024-01",
+      "url": "https://kyoiku.pref.ibaraki.jp/gakko/highschool/restructure/kaikaku-plan/",
+      "secondary_urls": [
+        "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/01/7cb30805cf519abb3791470a9134476b.pdf",
+        "https://kyoiku.pref.ibaraki.jp/kaiken/kaiken-32448/"
+      ],
+      "pages_or_tables": "概要版PDF p.1「2 再編の定義」（改編統合と機能統合の区分）、p.2「3 実施内容（1）統合（機能統合：明野→真壁）・（2）閉課程（太田第一定時制）・（3）学校連携型キャンパス制（結城第一・鬼怒商業）」、公式ページ「県立高等学校改革プラン 実施プランⅡ期」、令和6年10月3日教育長定例記者会見要旨",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_html",
+      "rights_and_redistribution": {
+        "status": "unknown_needs_owner_decision",
+        "summary": "計画公表事実。原ページ・PDF再配布不可。",
+        "raw_file_redistribution": "do_not_redistribute_raw"
+      },
+      "local_raw_path": null,
+      "notes": "「機能統合」は対象校の特色ある取組を統合先へ継承・発展させるもので原則課程・学科改編を伴わない（2校統合で新校設置する「改編統合」とは別定義）。明野高校（筑西市）は令和7年度より真壁高校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）。太田第一定時制は令和6年度入学者選抜まで募集・令和7年度募集停止・令和9年度末（2028年3月）閉課程予定。"
+    },
+    {
+      "source_id": "SRC-MEXT-KIHON-MANUAL-R07",
+      "title": "令和7年度 学校基本調査の手引（高等学校）および e-Stat都道府県別統計表（参考・照合源）",
+      "issuer": "文部科学省",
+      "category": "methodology_and_reference",
+      "target_years": [
+        "2025"
+      ],
+      "reference_date": "2025-05-01",
+      "url": "https://www.mext.go.jp/content/20250305-mxt_chousa01-000040750_05.pdf",
+      "secondary_urls": [
+        "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040393794",
+        "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040393253",
+        "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040393374",
+        "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040393814"
+      ],
+      "pages_or_tables": "手引p10-11(入学・在籍定義), p17-18(通信制), p19-23(卒業後状況排他区分A-Gと再掲), e-Stat表141/ey-168/ey-289/表161",
+      "retrieved_at": "2026-12-17",
+      "availability": "public_direct_download",
+      "rights_and_redistribution": {
+        "status": "cc_by_4_compatible_estat",
+        "summary": "文部科学省・e-Stat利用規約（CC BY 4.0互換）。",
+        "terms_url": "https://www.e-stat.go.jp/terms-of-use",
+        "raw_file_redistribution": "allowed_with_attribution"
+      },
+      "local_raw_path": null,
+      "notes": "公式統計定義・統計符号（「－」「…」「0.0」）の一次根拠。県統計課公表値との照合にも使用。"
+    }
+  ]
+}

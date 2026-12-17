@@ -1,0 +1,11 @@
+fiscal_year,japanese_era_year,course,course_ja,recruiting_schools,department_records,recruitment_capacity,affiliated_jhs_planned_included,external_recruitment_capacity,general_applicants,second_round_capacity,second_round_applicants,passers_general,passers_second_round,passers_total,affiliated_jhs_entrants_included,actual_entrants,general_applicant_to_ext_cap_ratio,fulfillment_rate_pct,passer_yield_rate_pct,shortfall_vs_capacity,underfilled_department_records,underfilled_department_share_pct,source_id
+2022,令和4年度,full_time,全日制,87,154,17750,80,17670,17953,1642,229,16068,219,16367,80,16359,1.02,92.16,99.95,-1391,79,51.3,SRC-IBK-EDU-ADM-R04
+2022,令和4年度,part_time,定時制,12,20,920,0,920,453,488,24,432,23,455,0,453,0.49,49.24,99.56,-467,19,95.0,SRC-IBK-EDU-ADM-R04
+2023,令和5年度,full_time,全日制,87,150,17710,267,17443,17246,2068,308,15388,296,15951,267,15945,0.99,90.03,99.96,-1765,80,53.33,SRC-IBK-EDU-ADM-R05
+2023,令和5年度,part_time,定時制,13,22,1000,0,1000,513,528,28,472,27,499,0,496,0.51,49.6,99.4,-504,19,86.36,SRC-IBK-EDU-ADM-R05
+2024,令和6年度,full_time,全日制,86,149,17470,430,17040,16742,1965,341,15089,332,15851,430,15838,0.98,90.66,99.92,-1632,73,48.99,SRC-IBK-EDU-ADM-R06
+2024,令和6年度,part_time,定時制,13,22,1000,0,1000,524,491,33,509,31,540,0,536,0.52,53.6,99.26,-464,22,100.0,SRC-IBK-EDU-ADM-R06
+2025,令和7年度,full_time,全日制,85,149,17230,507,16723,16548,1899,395,14832,371,15708,505,15701,0.99,91.13,99.96,-1529,71,47.65,SRC-IBK-EDU-ADM-R07
+2025,令和7年度,part_time,定時制,12,21,960,0,960,470,503,26,457,25,482,0,483,0.49,50.31,100.21,-477,19,90.48,SRC-IBK-EDU-ADM-R07
+2026,令和8年度,full_time,全日制,85,149,17150,503,16647,15211,2633,230,14020,230,14753,503,14741,0.91,85.95,99.92,-2409,97,65.1,SRC-IBK-EDU-ADM-R08
+2026,令和8年度,part_time,定時制,12,21,960,0,960,417,562,15,398,15,413,0,410,0.43,42.71,99.27,-550,19,90.48,SRC-IBK-EDU-ADM-R08

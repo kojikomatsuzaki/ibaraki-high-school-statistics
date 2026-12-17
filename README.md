@@ -109,4 +109,3 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site
 - 要求仕様・PM：高橋さやか
 - 調査・設計・構築：草場まな
 - 独立監査：結城つむぎ
-

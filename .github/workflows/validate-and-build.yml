@@ -1,0 +1,74 @@
+# Draft GitHub Actions workflow prepared for post-audit / post-approval handover (v0.2).
+# Validates YAML masters, regenerates generated/derived/site bundles strictly from YAML,
+# runs all 29 automated self-check assertions, guards against raw source files, and checks drift.
+# GitHub Pages deploy job remains disabled until Phase 2 audit resolution and owner final approval.
+
+name: Validate YAML Masters and Build Pre-Publication Site
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Guard against raw primary source files in repository
+        run: |
+          if [ -n "$(git ls-files sources/raw/)" ]; then
+            echo "ERROR: sources/raw/ files must not be committed!"
+            exit 1
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyyaml jsonschema
+
+      - name: Regenerate JSON, CSV, derived statistics, and site bundle strictly from YAML masters
+        run: |
+          python3 scripts/generate_outputs.py
+          python3 scripts/build_statistics.py
+          python3 scripts/build_site.py
+
+      - name: Run exhaustive self-check (29 assertions)
+        run: python3 scripts/self_check.py
+
+      - name: Verify generated outputs match committed YAML masters (no drift)
+        run: |
+          git diff --exit-code data/generated/ data/derived/ site/data/
+
+# NOTE (Hard Stop Policy - Spec v0.2):
+# Uncomment the job below ONLY after Phase 2 independent audit resolution
+# and explicit final publication approval by the Project Owner.
+#
+#   deploy-pages:
+#     needs: validate
+#     if: github.ref == 'refs/heads/main'
+#     permissions:
+#       contents: read
+#       pages: write
+#       id-token: write
+#     environment:
+#       name: github-pages
+#       url: ${{ steps.deployment.outputs.page_url }}
+#     runs-on: ubuntu-latest
+#     steps:
+#       - uses: actions/checkout@v4
+#       - uses: actions/configure-pages@v5
+#       - uses: actions/upload-pages-artifact@v3
+#         with:
+#           path: site
+#       - id: deployment
+#         uses: actions/deploy-pages@v4

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "school_admissions.schema.json",
+  "title": "Ibaraki Prefectural High School Admissions R4-R8",
+  "$defs": {
+    "obs_val": {
+      "type": "object",
+      "required": ["value", "value_status", "raw_value"],
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "value_status": {
+          "enum": [
+            "observed", "zero", "zero_or_not_applicable", "missing",
+            "not_disclosed", "not_applicable", "not_surveyed", "source_error"
+          ]
+        },
+        "raw_value": { "type": ["string", "number", "null"] }
+      }
+    }
+  },
+  "type": "object",
+  "required": ["schema_version", "generated_at", "unit", "granularity", "important_caveats", "years"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "years": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["fiscal_year", "japanese_era_year", "source_id", "record_count", "official_summary_totals", "records"],
+        "properties": {
+          "fiscal_year": { "type": "integer", "minimum": 2022, "maximum": 2026 },
+          "source_id": { "type": "string", "pattern": "^SRC-" },
+          "records": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "record_id", "fiscal_year", "course", "school_code",
+                "school_name_raw", "department_raw", "department_unified",
+                "metrics", "source_id", "source_locator", "retrieved_at"
+              ],
+              "properties": {
+                "record_id": { "type": "string" },
+                "course": { "enum": ["full_time", "part_time"] },
+                "school_code": { "type": "string", "pattern": "^D1082\\d{8}$" },
+                "department_unified": {
+                  "enum": [
+                    "general", "general_bundled_science", "general_bundled_international",
+                    "agriculture", "industry", "information", "commerce", "fishery",
+                    "home_economics", "nursing", "welfare", "science_math",
+                    "music", "art", "international", "integrated"
+                  ]
+                },
+                "metrics": {
+                  "type": "object",
+                  "required": [
+                    "recruitment_classes", "recruitment_capacity", "general_applicants",
+                    "passers_general", "passers_total", "actual_entrants"
+                  ],
+                  "additionalProperties": { "$ref": "#/$defs/obs_val" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

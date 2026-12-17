@@ -1,0 +1,138 @@
+executed_at: '2026-12-17T13:47:41+09:00'
+overall_status: ALL_PASS
+summary:
+  total_cases: 13
+  passed: 13
+  failed: 0
+cases:
+- case_id: NEG-BASE-01
+  target_check: CHK-DERIVED-02
+  description: Clean derived pseudo_cohorts_r04_r07.json passes without issues
+  expected: PASS_NO_FALSE_POSITIVE
+  actual: PASSED
+  test_status: PASS
+  issue_count: 0
+  sample_issues: []
+- case_id: NEG-BASE-02
+  target_check: CHK-REORG-01
+  description: Clean schools.yaml / derived / bundle (where 明野 and 下館第二 co-exist as
+    separate schools in the same files) passes with ZERO false positives
+  expected: PASS_NO_FALSE_POSITIVE
+  actual: PASSED
+  test_status: PASS
+  issue_count: 0
+  sample_issues: []
+- case_id: NEG-BASE-03
+  target_check: CHK-SRC-REF-02
+  description: Clean data/ and site/ pass exhaustive source_id reference check
+  expected: PASS_NO_FALSE_POSITIVE
+  actual: PASSED
+  test_status: PASS
+  issue_count: 0
+  sample_issues: []
+- case_id: NEG-AUD03-01
+  target_check: CHK-DERIVED-02
+  description: Missing required key 'net_change_g3_to_g4' must FAIL (no silent .get()
+    pass)
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_missing_required_keys', 2022, ['net_change_g3_to_g4'])
+- case_id: NEG-AUD03-02
+  target_check: CHK-DERIVED-02
+  description: Missing required key 'level_g4_vs_g1_pct' must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_missing_required_keys', 2022, ['level_g4_vs_g1_pct'])
+- case_id: NEG-AUD03-03
+  target_check: CHK-DERIVED-02
+  description: 'Non-null G3->G4 change (''net_change_g3_to_g4'': -273) must FAIL'
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_net_change_g3_to_g4_must_be_null', 2022, -273)
+- case_id: NEG-AUD03-04
+  target_check: CHK-DERIVED-02
+  description: 'Non-null G4/G1 ratio (''level_g4_vs_g1_pct'': 18.38) must FAIL (verified
+    independently from G3->G4)'
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_level_g4_vs_g1_pct_must_be_null', 2022, 18.38)
+- case_id: NEG-AUD03-05
+  target_check: CHK-DERIVED-02
+  description: Unexpected 'g3_to_g4_status' ('comparable') must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_unexpected_g3_to_g4_status', 2022, 'comparable')
+- case_id: NEG-AUD03-06
+  target_check: CHK-DERIVED-02
+  description: Accidental addition of forbidden metric 'level_g4_vs_g3_pct' must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_forbidden_g4_metric_key_present', 2022, 'level_g4_vs_g3_pct', 23.53)
+- case_id: NEG-AUD03-07
+  target_check: CHK-DERIVED-02
+  description: Accidental addition of forbidden metric key 'net_change_rate_g3_to_g4_pct'
+    (even if None) must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 1
+  sample_issues:
+  - ('pt_forbidden_g4_metric_key_present', 2022, 'net_change_rate_g3_to_g4_pct', None)
+- case_id: NEG-AUD01-01
+  target_check: CHK-REORG-01
+  description: Injecting historical misstatement ('明野...下館第二高校への統合予定') into Chikusei
+    note must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 6
+  sample_issues:
+  - ('derived_pseudo_cohorts', 'unrelated_school_mentioned_in_reorg_note', '08227',
+    2022, [('D108222700024', '茨城県立下館第二高等学校')], '筑西市：明野高校の令和7年度募集停止および下館第二高校への統合予定を含む。')
+  - ('derived_pseudo_cohorts', 'missing_functional_integration_term', '08227', 'D108222700042',
+    '筑西市：明野高校の令和7年度募集停止および下館第二高校への統合予定を含む。')
+  - ('derived_pseudo_cohorts', 'missing_master_successor_in_note', '08227', 'D108222700042',
+    'D108223100028', '筑西市：明野高校の令和7年度募集停止および下館第二高校への統合予定を含む。')
+- case_id: NEG-AUD01-02
+  target_check: CHK-REORG-01
+  description: Conflating '機能統合' into plain '統合' in Chikusei note must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 2
+  sample_issues:
+  - ('derived_pseudo_cohorts', 'missing_functional_integration_term', '08227', 'D108222700042',
+    '筑西市：明野高校は真壁高校へ令和7年度統合予定。')
+  - ('derived_pseudo_cohorts', 'missing_functional_integration_term', '08227', 'D108222700042',
+    '筑西市：明野高校は真壁高校へ令和7年度統合予定。')
+- case_id: NEG-AUD02-01
+  target_check: CHK-SRC-REF-02
+  description: Injecting unregistered 'SRC-MEXT-ESTAT-DROPOUT-R07' into derived overview_summary.json
+    must FAIL
+  expected: DETECT_FAILURE
+  actual: DETECTED_FAILURE
+  test_status: PASS
+  issue_count: 2
+  sample_issues:
+  - '{''file'': ''data/derived/json/overview_summary.json'', ''kind'': ''regex_text_ref'',
+    ''unregistered_source_id'': ''SRC-MEXT-ESTAT-DROPOUT-R07''}'
+  - '{''file'': ''data/derived/json/overview_summary.json'', ''kind'': ''structured_key_ref'',
+    ''key_path'': ''headline_kpis[0].source_id'', ''unregistered_source_id'': ''SRC-MEXT-ESTAT-DROPOUT-R07''}'

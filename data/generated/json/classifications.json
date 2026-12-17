@@ -1,0 +1,312 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-17",
+  "value_status_codes": {
+    "observed": "一次資料に実数値として記載された観測値（0以外の数値）",
+    "zero": "一次資料に明示的に数値 0（または 0.0）として記載された値",
+    "zero_or_not_applicable": "一次資料の記号「－」「-」（学校基本調査では「零又は該当なし／計数なし」、入試報告書では未実施・非該当等）を原文意味のまま保持",
+    "missing": "原資料セルが空欄（結合セル由来でない欠損を含む）で数値が確認できない状態",
+    "not_disclosed": "一次資料の秘匿・不詳・未集計記号（「＊」「*」「x」等）",
+    "not_applicable": "構造上該当しない項目（例：閉校後・募集停止後・通信制学級数等）",
+    "not_surveyed": "一次資料の「…」記号（調査せず・計数出現があり得ない・調査対象外）",
+    "source_error": "原資料Excel自体のエラー値（例：令和7年度hyou7.xlsx第33表の#REF!）"
+  },
+  "course_unified": {
+    "full_time": {
+      "ja": "全日制",
+      "scope_v1": "included_primary",
+      "raw_labels": [
+        "全日制",
+        "全日",
+        "高等学校（全日制）"
+      ]
+    },
+    "part_time": {
+      "ja": "定時制",
+      "scope_v1": "included_separated",
+      "raw_labels": [
+        "定時制",
+        "定時",
+        "高等学校（定時制）"
+      ]
+    },
+    "correspondence": {
+      "ja": "通信制",
+      "scope_v1": "reference_boundary_only",
+      "raw_labels": [
+        "通信制",
+        "高等学校（通信制）"
+      ]
+    },
+    "advanced_course": {
+      "ja": "専攻科",
+      "scope_v1": "reference_boundary_only",
+      "raw_labels": [
+        "専攻科"
+      ]
+    },
+    "secondary_upper": {
+      "ja": "中等教育学校後期課程",
+      "scope_v1": "reference_boundary_only",
+      "raw_labels": [
+        "後期課程",
+        "中等教育学校後期課程"
+      ]
+    },
+    "secondary_lower": {
+      "ja": "中等教育学校前期課程",
+      "scope_v1": "out_of_scope_reference",
+      "raw_labels": [
+        "前期課程"
+      ]
+    }
+  },
+  "department_unified_mapping": [
+    {
+      "unified_code": "general",
+      "unified_ja": "普通",
+      "raw_patterns": [
+        "普通",
+        "普通科",
+        "(普)コース系"
+      ]
+    },
+    {
+      "unified_code": "general_bundled_science",
+      "unified_ja": "普通・理数／サイエンス（くくり募集）",
+      "raw_patterns": [
+        "普通、サイエンス",
+        "普通、理数",
+        "普通・サイエンス",
+        "普通・理数",
+        "共通（第１学年）",
+        "共通（第1学年）"
+      ],
+      "note": "入試報告書では普通科集計に算入されるが、学校一覧では共通第1学年と専門学科に分掲されるため、単純結合を禁止する。"
+    },
+    {
+      "unified_code": "general_bundled_international",
+      "unified_ja": "普通・国際（くくり募集）",
+      "raw_patterns": [
+        "普通、国際",
+        "普通・国際"
+      ],
+      "note": "竹園高校のくくり募集。入試報告書では普通科計に算入。"
+    },
+    {
+      "unified_code": "agriculture",
+      "unified_ja": "農業に関する学科",
+      "raw_patterns": [
+        "農業",
+        "園芸",
+        "畜産",
+        "食品化学",
+        "食品技術",
+        "農林科学",
+        "農と食",
+        "造園",
+        "生物",
+        "環境緑地",
+        "森林",
+        "アグリ",
+        "生活科学（水戸農業）"
+      ],
+      "note": "水戸農業高校「生活科学科」は県教委公式学科別集計で「農業」に分類されることを確認済み。"
+    },
+    {
+      "unified_code": "industry",
+      "unified_ja": "工業に関する学科",
+      "raw_patterns": [
+        "工業",
+        "総合工学",
+        "科学技術",
+        "建設工学",
+        "機械",
+        "電気",
+        "電子",
+        "建築",
+        "土木",
+        "デザイン",
+        "材料",
+        "染織",
+        "ロボット",
+        "化学",
+        "システム",
+        "情報技術"
+      ]
+    },
+    {
+      "unified_code": "information",
+      "unified_ja": "情報に関する学科",
+      "raw_patterns": [
+        "ＩＴ",
+        "IT",
+        "情報（定時制）"
+      ],
+      "note": "IT未来高校定時制のIT科は県教委公式学科別集計で「情報」に分類。"
+    },
+    {
+      "unified_code": "commerce",
+      "unified_ja": "商業に関する学科",
+      "raw_patterns": [
+        "商業",
+        "情報処理",
+        "会計",
+        "ビジネス",
+        "国際経済",
+        "流通"
+      ]
+    },
+    {
+      "unified_code": "fishery",
+      "unified_ja": "水産に関する学科",
+      "raw_patterns": [
+        "水産",
+        "海洋",
+        "機関",
+        "食品（海洋）"
+      ]
+    },
+    {
+      "unified_code": "home_economics",
+      "unified_ja": "家庭に関する学科",
+      "raw_patterns": [
+        "家庭",
+        "家政",
+        "生活デザイン",
+        "人間科学",
+        "人間文化",
+        "服飾",
+        "食物",
+        "調理",
+        "ライフデザイン"
+      ]
+    },
+    {
+      "unified_code": "nursing",
+      "unified_ja": "看護に関する学科",
+      "raw_patterns": [
+        "看護",
+        "衛生看護"
+      ]
+    },
+    {
+      "unified_code": "welfare",
+      "unified_ja": "福祉に関する学科",
+      "raw_patterns": [
+        "福祉"
+      ]
+    },
+    {
+      "unified_code": "science_math",
+      "unified_ja": "理数に関する学科",
+      "raw_patterns": [
+        "理数",
+        "サイエンス科"
+      ]
+    },
+    {
+      "unified_code": "music",
+      "unified_ja": "音楽に関する学科",
+      "raw_patterns": [
+        "音楽"
+      ]
+    },
+    {
+      "unified_code": "art",
+      "unified_ja": "美術に関する学科",
+      "raw_patterns": [
+        "美術",
+        "メディア芸術"
+      ]
+    },
+    {
+      "unified_code": "international",
+      "unified_ja": "国際関係に関する学科",
+      "raw_patterns": [
+        "国際"
+      ]
+    },
+    {
+      "unified_code": "integrated",
+      "unified_ja": "総合学科",
+      "raw_patterns": [
+        "総合",
+        "総合学科"
+      ],
+      "note": "勝田工業「総合工学」は工業に関する学科（industry）であり総合学科ではない。"
+    }
+  ],
+  "graduate_destination_mapping": {
+    "exclusive_categories_note": "学校基本調査のA〜Gは排他区分（重複時はA→B→C→D→E優先）。A+B+C+D+E+F+G＝卒業者総数。再掲列（就職進学者等）を排他区分に加算してはならない。",
+    "categories": [
+      {
+        "code": "A_university_etc",
+        "ja": "大学等進学者",
+        "raw": "大学等進学者（Ａ）",
+        "includes": "大学学部・短期大学本科・大学/短大通信教育部・別科・高等学校専攻科等（就職進学者を含む）"
+      },
+      {
+        "code": "B_vocational_specialized",
+        "ja": "専修学校（専門課程）進学者",
+        "raw": "専修学校(専門課程)進学者（Ｂ）",
+        "includes": "就職進学者を含む"
+      },
+      {
+        "code": "C_vocational_general_etc",
+        "ja": "専修学校（一般課程）等入学者",
+        "raw": "専修学校(一般課程)等入学者（Ｃ）",
+        "includes": "専修学校一般課程・各種学校・外国の大学等（就職進学者を含む）"
+      },
+      {
+        "code": "D_public_vocational_training",
+        "ja": "公共職業能力開発施設等入学者",
+        "raw": "公共職業能力開発施設等入学者（Ｄ）",
+        "includes": "就職進学者を含む"
+      },
+      {
+        "code": "E_employment_total",
+        "ja": "就職者等（Ｅ）",
+        "raw": "就職者等（Ｅ）",
+        "subcategories": [
+          "E1_self_employed (自営業主等)",
+          "E2_permanent (無期雇用労働者)",
+          "E3_fixed_term (有期雇用労働者・1か月以上)",
+          "E4_temporary (臨時労働者)"
+        ]
+      },
+      {
+        "code": "F_other",
+        "ja": "左記以外の者（Ｆ）",
+        "raw": "左記以外の者（Ｆ）",
+        "includes": "進学準備中・家事手伝い・進路未定等"
+      },
+      {
+        "code": "G_unknown_or_deceased",
+        "ja": "不詳・死亡の者（Ｇ）",
+        "raw": "不詳・死亡の者（Ｇ）"
+      }
+    ],
+    "reposted_non_additive": [
+      {
+        "code": "R1_employed_among_ABCD",
+        "ja": "左記(A)(B)(C)(D)のうち就職している者（再掲）",
+        "warning": "A〜Dの内数。卒業者総数算出に加算禁止。"
+      },
+      {
+        "code": "R2_fixed_term_1yr_fulltime",
+        "ja": "左記E有期雇用労働者のうち1年以上フルタイム相当（再掲）",
+        "warning": "E3の内数。"
+      }
+    ]
+  },
+  "anti_conflation_rules": [
+    "合格者数（passers）と実入学者数（actual_entrants）を厳密に分離する。",
+    "募集定員（recruitment_capacity／入学定員）と実入学者数（actual_entrants）を混同しない。",
+    "4月入学者実績（入試報告書）と5月1日第1学年在籍者数（学校基本調査）を同一視しない。",
+    "学校基本調査の「公立」原分類は「公立」のまま保持し、令和4〜8年の茨城県で市町村立高校が0校である事実は別フィールドの検証注記として付す。",
+    "現役卒業生と既卒生、単年度と複数年度累計、延べ人数と実人数を混同しない。",
+    "産業分類と職業分類、学校所在地と生徒居住地を混同しない。",
+    "疑似コホートの学年純減を中退者数と解釈しない（転入・転出・原級留置・学校再編等の未観測要因を必ず併記）。"
+  ]
+}

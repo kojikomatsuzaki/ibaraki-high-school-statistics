@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "regions.schema.json",
+  "title": "Ibaraki Official Regional Classifications and 44 Municipalities",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "prefecture", "schemes", "boundary_differences", "municipalities"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "prefecture": {
+      "type": "object",
+      "required": ["jis_code", "name"],
+      "properties": {
+        "jis_code": { "const": "08" },
+        "name": { "const": "茨城県" }
+      }
+    },
+    "schemes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["scheme_id", "name", "issuer", "source_id", "applicable_years", "categories"],
+        "properties": {
+          "scheme_id": { "type": "string" },
+          "name": { "type": "string" },
+          "issuer": { "type": "string" },
+          "source_id": { "type": "string", "pattern": "^SRC-" },
+          "applicable_years": { "type": "string" },
+          "categories": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        }
+      }
+    },
+    "boundary_differences": { "type": "array", "minItems": 1 },
+    "municipalities": {
+      "type": "array",
+      "minItems": 44,
+      "maxItems": 44,
+      "items": {
+        "type": "object",
+        "required": ["jis_code", "name", "pref_5region", "board_search_area", "edu_office_jurisdiction"],
+        "properties": {
+          "jis_code": { "type": "string", "pattern": "^08\\d{3}$" },
+          "name": { "type": "string", "minLength": 2 },
+          "pref_5region": { "enum": ["県北地域", "県央地域", "鹿行地域", "県南地域", "県西地域"] },
+          "board_search_area": { "enum": ["県北", "水戸", "鹿行", "県南", "県西"] },
+          "edu_office_jurisdiction": { "enum": ["県北教育事務所", "水戸教育事務所", "鹿行教育事務所", "県南教育事務所", "県西教育事務所"] }
+        }
+      }
+    }
+  }
+}

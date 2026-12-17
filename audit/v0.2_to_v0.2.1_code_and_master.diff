@@ -1,0 +1,994 @@
+--- v0.2/sources/source_registry.yaml
++++ v0.2.1/sources/source_registry.yaml
+@@ -695,7 +695,10 @@
+   - '2027'
+   reference_date: 2024-01
+   url: https://kyoiku.pref.ibaraki.jp/gakko/highschool/restructure/kaikaku-plan/
+-  pages_or_tables: 統合（明野→真壁機能統合）、閉課程（太田第一定時制）、学校連携型キャンパス制（結城第一・鬼怒商業）
++  secondary_urls:
++  - https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/01/7cb30805cf519abb3791470a9134476b.pdf
++  - https://kyoiku.pref.ibaraki.jp/kaiken/kaiken-32448/
++  pages_or_tables: 概要版PDF p.1「2 再編の定義」（改編統合と機能統合の区分）、p.2「3 実施内容（1）統合（機能統合：明野→真壁）・（2）閉課程（太田第一定時制）・（3）学校連携型キャンパス制（結城第一・鬼怒商業）」、公式ページ「県立高等学校改革プラン 実施プランⅡ期」、令和6年10月3日教育長定例記者会見要旨
+   retrieved_at: '2026-12-17'
+   availability: public_html
+   rights_and_redistribution:
+@@ -703,7 +706,7 @@
+     summary: 計画公表事実。原ページ・PDF再配布不可。
+     raw_file_redistribution: do_not_redistribute_raw
+   local_raw_path: null
+-  notes: 明野高校は令和6年度入試まで募集・令和8年度末閉校予定。太田第一定時制は令和6年度入試まで募集・令和9年度末閉課程予定。
++  notes: 「機能統合」は対象校の特色ある取組を統合先へ継承・発展させるもので原則課程・学科改編を伴わない（2校統合で新校設置する「改編統合」とは別定義）。明野高校（筑西市）は令和7年度より真壁高校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）。太田第一定時制は令和6年度入学者選抜まで募集・令和7年度募集停止・令和9年度末（2028年3月）閉課程予定。
+ - source_id: SRC-MEXT-KIHON-MANUAL-R07
+   title: 令和7年度 学校基本調査の手引（高等学校）および e-Stat都道府県別統計表（参考・照合源）
+   issuer: 文部科学省
+
+--- v0.2/data/master/schools.yaml
++++ v0.2.1/data/master/schools.yaml
+@@ -2841,7 +2841,9 @@
+     status: phasing_out
+     actual_event_date: 2025-04-01 (recruitment_stopped) / 2027-03-31 (planned_closure)
+     event_type: functional_integration_into
+-    successor_note: 真壁高等学校へ令和7年度機能統合（令和6年度入試まで募集、令和8年度末閉校予定）
++    successor_codes:
++    - D108223100028
++    successor_note: 令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）
+     evidence_source_id: SRC-IBK-EDU-REFORM-II
+   source_ids:
+   - SRC-MEXT-CODE-R04
+@@ -3077,7 +3079,14 @@
+   - 2026
+   mext_attr_set_date: '2020-12-22'
+   mext_attr_abolish_date: null
+-  reorganization_history: null
++  reorganization_history:
++    status: active
++    actual_event_date: '2025-04-01'
++    event_type: functional_integration_receiver
++    predecessor_codes:
++    - D108222700042
++    note: 令和7年度より明野高等学校（筑西市）の特色ある教育活動を継承する機能統合先（原則として課程・学科改編を伴わない機能統合）。
++    evidence_source_id: SRC-IBK-EDU-REFORM-II
+   source_ids:
+   - SRC-MEXT-CODE-R04
+   - SRC-MEXT-CODE-R05
+
+--- v0.2/scripts/build_master_yaml.py
++++ v0.2.1/scripts/build_master_yaml.py
+@@ -562,7 +562,11 @@
+             'target_years': ['2024', '2025', '2026', '2027'],
+             'reference_date': '2024-01',
+             'url': 'https://kyoiku.pref.ibaraki.jp/gakko/highschool/restructure/kaikaku-plan/',
+-            'pages_or_tables': '統合（明野→真壁機能統合）、閉課程（太田第一定時制）、学校連携型キャンパス制（結城第一・鬼怒商業）',
++            'secondary_urls': [
++                'https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2024/01/7cb30805cf519abb3791470a9134476b.pdf',
++                'https://kyoiku.pref.ibaraki.jp/kaiken/kaiken-32448/',
++            ],
++            'pages_or_tables': '概要版PDF p.1「2 再編の定義」（改編統合と機能統合の区分）、p.2「3 実施内容（1）統合（機能統合：明野→真壁）・（2）閉課程（太田第一定時制）・（3）学校連携型キャンパス制（結城第一・鬼怒商業）」、公式ページ「県立高等学校改革プラン 実施プランⅡ期」、令和6年10月3日教育長定例記者会見要旨',
+             'retrieved_at': RETRIEVED_AT,
+             'availability': 'public_html',
+             'rights_and_redistribution': {
+@@ -571,7 +575,7 @@
+                 'raw_file_redistribution': 'do_not_redistribute_raw',
+             },
+             'local_raw_path': None,
+-            'notes': '明野高校は令和6年度入試まで募集・令和8年度末閉校予定。太田第一定時制は令和6年度入試まで募集・令和9年度末閉課程予定。',
++            'notes': '「機能統合」は対象校の特色ある取組を統合先へ継承・発展させるもので原則課程・学科改編を伴わない（2校統合で新校設置する「改編統合」とは別定義）。明野高校（筑西市）は令和7年度より真壁高校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）。太田第一定時制は令和6年度入学者選抜まで募集・令和7年度募集停止・令和9年度末（2028年3月）閉課程予定。',
+         },
+         {
+             'source_id': 'SRC-MEXT-KIHON-MANUAL-R07',
+@@ -952,7 +956,17 @@
+                 'status': 'phasing_out',
+                 'actual_event_date': '2025-04-01 (recruitment_stopped) / 2027-03-31 (planned_closure)',
+                 'event_type': 'functional_integration_into',
+-                'successor_note': '真壁高等学校へ令和7年度機能統合（令和6年度入試まで募集、令和8年度末閉校予定）',
++                'successor_codes': ['D108223100028'],
++                'successor_note': '令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）',
++                'evidence_source_id': 'SRC-IBK-EDU-REFORM-II',
++            }
++        elif '真壁高等学校' in latest['official_name']:
++            reorg = {
++                'status': 'active',
++                'actual_event_date': '2025-04-01',
++                'event_type': 'functional_integration_receiver',
++                'predecessor_codes': ['D108222700042'],
++                'note': '令和7年度より明野高等学校（筑西市）の特色ある教育活動を継承する機能統合先（原則として課程・学科改編を伴わない機能統合）。',
+                 'evidence_source_id': 'SRC-IBK-EDU-REFORM-II',
+             }
+         elif '太田第一高等学校' in latest['official_name']:
+
+--- v0.2/scripts/build_statistics.py
++++ v0.2.1/scripts/build_statistics.py
+@@ -52,34 +52,88 @@
+     "edu_office_jurisdiction": ["水戸教育事務所", "県北教育事務所", "鹿行教育事務所", "県南教育事務所", "県西教育事務所"],
+ }
+ 
+-# Municipalities with verified FY2022-FY2026 public HS reorganizations affecting municipal comparisons
+-REORG_MUNI_WARNINGS = {
+-    "08221": {
+-        "flag": "school_type_transition_katsuta_d1_to_d2",
+-        "severity": "high",
+-        "note": "ひたちなか市：勝田高校（D1・全日制）の令和8年3月閉校および勝田中等教育学校（D2・別表集計）への段階的移行により、高校全日制表上の人数推移に学校種移行が含まれる。",
+-    },
+-    "08220": {
+-        "flag": "reorganization_tsukuba_koka_to_science",
+-        "severity": "medium",
+-        "note": "つくば市：つくば工科高校→つくばサイエンス高校の令和5年4月改編を含む。",
+-    },
+-    "08216": {
+-        "flag": "reorganization_tomobe_to_it_mirai",
+-        "severity": "medium",
+-        "note": "笠間市：友部高校の廃止（令和6年）およびIT未来高校（定時制・令和5年開校）への再編を含む。",
+-    },
+-    "08227": {
+-        "flag": "reorganization_akeno_recruitment_stop",
+-        "severity": "medium",
+-        "note": "筑西市：明野高校の令和7年度募集停止および下館第二高校への統合予定を含む。",
+-    },
+-    "08212": {
+-        "flag": "reorganization_hitachiota_ota_nishiyama_and_affiliated_jhs",
+-        "severity": "low",
+-        "note": "常陸太田市：太田西山高校（旧佐竹・太田二統合校）および太田第一高校附属中学校併設に関する再編履歴あり（対象期間の募集停止なし）。",
+-    },
++REORG_EVENT_SEVERITY = {
++    "transitioned_to_secondary_ed": "high",
++    "transitioned_from_high_school": "high",
++    "reorganized_into": "medium",
++    "reorganized_from": "medium",
++    "functional_integration_into": "medium",
++    "course_closure_planned": "low",
++    "merged_into": "low",
++    "merged_from": "low",
++    "functional_integration_receiver": "low",
++    "school_partnership_campus": "low",
+ }
++
++SEVERITY_RANK = {"low": 1, "medium": 2, "high": 3}
++
++
++def build_municipal_reorg_warnings(
++    schools_doc: dict[str, Any],
++    muni_by_jis: dict[str, dict[str, Any]],
++) -> dict[str, dict[str, Any]]:
++    """Dynamically derive municipality-level reorganization notes strictly from data/master/schools.yaml."""
++    schools_by_code = {s["school_code"]: s for s in schools_doc["schools"]}
++    by_muni: dict[str, list[dict[str, Any]]] = defaultdict(list)
++    for s in schools_doc["schools"]:
++        rh = s.get("reorganization_history")
++        if isinstance(rh, dict) and rh:
++            by_muni[s["municipality_jis_code"]].append(s)
++
++    warnings_map: dict[str, dict[str, Any]] = {}
++    for jis, slist in sorted(by_muni.items()):
++        mname = muni_by_jis[jis]["name"]
++        slist_sorted = sorted(slist, key=lambda x: x["school_code"])
++        max_sev = "low"
++        event_types: list[str] = []
++        evidence_sids: list[str] = []
++        parts: list[str] = []
++        seen_campus_note = False
++
++        for s in slist_sorted:
++            rh = s["reorganization_history"]
++            et = rh.get("event_type", "reorganization")
++            sev = REORG_EVENT_SEVERITY.get(et, "low")
++            if SEVERITY_RANK[sev] > SEVERITY_RANK[max_sev]:
++                max_sev = sev
++            if et not in event_types:
++                event_types.append(et)
++            ev_sid = rh.get("evidence_source_id")
++            if ev_sid and ev_sid not in evidence_sids:
++                evidence_sids.append(ev_sid)
++
++            # Avoid redundant duplicate entries when paired predecessor/successor schools live in the same municipality
++            if et in ("transitioned_from_high_school", "reorganized_from", "merged_from"):
++                preds = rh.get("predecessor_codes") or []
++                if any(schools_by_code.get(pc, {}).get("municipality_jis_code") == jis for pc in preds):
++                    continue
++            if et == "school_partnership_campus":
++                if seen_campus_note:
++                    continue
++                seen_campus_note = True
++
++            text = rh.get("successor_note") or rh.get("note") or ""
++            if et == "transitioned_to_secondary_ed":
++                succ_names = [schools_by_code[c]["official_name"] for c in (rh.get("successor_codes") or []) if c in schools_by_code]
++                succ_str = "・".join(succ_names) if succ_names else "中等教育学校"
++                parts.append(f"{s['official_name']}（D1）の閉校および{succ_str}（D2・別表集計）への移行により高校全日制表上の人数推移に学校種移行が含まれる（{text}）")
++            else:
++                parts.append(f"{s['official_name']}：{text}")
++
++        sid_suffix = f"［出典: {', '.join(evidence_sids)}］" if evidence_sids else ""
++        flag = (
++            "school_type_transition_d1_to_d2"
++            if max_sev == "high"
++            else f"reorganization_{'_'.join(event_types[:2])}"
++        )
++        warnings_map[jis] = {
++            "flag": flag,
++            "severity": max_sev,
++            "event_types": event_types,
++            "evidence_source_ids": evidence_sids,
++            "note": f"{mname}：{' ／ '.join(parts)}{sid_suffix}",
++        }
++    return warnings_map
+ 
+ 
+ def load_yaml(path: Path) -> Any:
+@@ -599,6 +653,7 @@
+             })
+ 
+     # Municipality-level enrollment & admissions table (44 munis x 4 years = 176 rows)
++    reorg_muni_warnings = build_municipal_reorg_warnings(schools_doc, muni_by_jis)
+     muni_enr_rows: list[dict[str, Any]] = []
+     for fy in (2022, 2023, 2024, 2025):
+         for m in regions["municipalities"]:
+@@ -614,7 +669,7 @@
+             ft_g3 = obs_int(r29["grade3_male"]) + obs_int(r29["grade3_female"])
+             ft_tot = obs_int(r29["total_all"])
+             pt_tot = obs_int(r30["total_all"])
+-            reorg = REORG_MUNI_WARNINGS.get(jis)
++            reorg = reorg_muni_warnings.get(jis)
+             muni_enr_rows.append({
+                 "fiscal_year": fy,
+                 "reference_date": f"{fy}-05-01",
+@@ -766,7 +821,7 @@
+         for rname in REGION_ORDER_MAP[scheme_key]:
+             munis_in_reg = [m["jis_code"] for m in regions["municipalities"] if m[scheme_key] == rname]
+             priv_munis = [muni_by_jis[j]["name"] for j in munis_in_reg if muni_has_private[j]["private_capacity_detected"]]
+-            reorg_munis = [muni_by_jis[j]["name"] for j in munis_in_reg if j in REORG_MUNI_WARNINGS]
++            reorg_munis = [muni_by_jis[j]["name"] for j in munis_in_reg if j in reorg_muni_warnings]
+             for cohort_fy in (2022, 2023):
+                 g1 = sum(get_ft_grade(cohort_fy, "municipality", j, 1) or 0 for j in munis_in_reg)
+                 g2 = sum(get_ft_grade(cohort_fy + 1, "municipality", j, 2) or 0 for j in munis_in_reg)
+@@ -796,7 +851,7 @@
+     municipal_ft_cohorts: list[dict[str, Any]] = []
+     for m in regions["municipalities"]:
+         jis = m["jis_code"]
+-        reorg = REORG_MUNI_WARNINGS.get(jis)
++        reorg = reorg_muni_warnings.get(jis)
+         has_priv = muni_has_private[jis]["private_capacity_detected"]
+         for cohort_fy in (2022, 2023):
+             g1 = get_ft_grade(cohort_fy, "municipality", jis, 1) or 0
+@@ -1153,6 +1208,18 @@
+     fy25_pub_grad = next(x for x in grad_setter_4yr if x["fiscal_year"] == 2025 and x["entity_level"] == "setter_public")
+     fy25_drp = dropout_rows[-1]
+     c2023_pub_ft = next(x for x in pref_ft_cohorts if x["entry_cohort_fy"] == 2023 and x["entity_level"] == "setter_public")
++    adm_y26_doc = next(y for y in adm_doc["years"] if y["fiscal_year"] == 2026)
++    t29_cohort_2023_sids = sorted({
++        r["source_id"]
++        for r in pbs_doc["grade_enrollment_full_time_table29_r04_r07"]
++        if r["entity_level"] == "setter_public" and r["fiscal_year"] in (2023, 2024, 2025)
++    })
++    t29_fy25_pub_sid = next(
++        r["source_id"]
++        for r in pbs_doc["grade_enrollment_full_time_table29_r04_r07"]
++        if r["entity_level"] == "setter_public" and r["fiscal_year"] == 2025
++    )
++    r8_grad_master_sid = pbs_doc["graduate_destinations_r08_confirmed_pref_total"]["source_id"]
+ 
+     overview_doc = {
+         "data_layer": "derived_statistics",
+@@ -1179,7 +1246,7 @@
+                 "unit": "人",
+                 "scope": "県立高校92校・全日制本科（専攻科64人・通信制923人・定時制1,386人は別途管理）",
+                 "reference_date": "2026-05-01",
+-                "source_id": "SRC-IBK-EDU-LIST-R08",
++                "source_id": enr_doc["source_id"],
+             },
+             {
+                 "id": "kpi-r8-ft-adm",
+@@ -1189,7 +1256,7 @@
+                 "unit": "人",
+                 "scope": "県立高校 全日制（附属中進学者含む）",
+                 "reference_date": "2026年4月確定",
+-                "source_id": "SRC-IBK-EDU-ADM-R08",
++                "source_id": adm_y26_doc["source_id"],
+             },
+             {
+                 "id": "kpi-cohort-2023",
+@@ -1199,7 +1266,8 @@
+                 "unit": "%",
+                 "scope": "茨城県・公立（県立全校）全日制本科・5月1日基準",
+                 "reference_date": "2023-05-01〜2025-05-01",
+-                "source_id": "SRC-IBK-STAT-KIHON-R07-HYOU7",
++                "source_id": t29_fy25_pub_sid,
++                "source_ids": t29_cohort_2023_sids,
+             },
+             {
+                 "id": "kpi-r8-grad",
+@@ -1209,7 +1277,7 @@
+                 "unit": "%",
+                 "scope": "茨城県計（公私合算・全日制＋定時制・国立除く）",
+                 "reference_date": "2026-05-01",
+-                "source_id": "SRC-IBK-STAT-KIHON-R08-CONFIRMED",
++                "source_id": r8_grad_master_sid,
+             },
+             {
+                 "id": "kpi-r7-dropout",
+@@ -1219,7 +1287,7 @@
+                 "unit": "人/%",
+                 "scope": "茨城県・国公私立全高校（全日制・定時制・通信制・中等教育学校後期含む）",
+                 "reference_date": "2025-04-01〜2026-03-31",
+-                "source_id": "SRC-MEXT-ESTAT-DROPOUT-R07",
++                "source_id": fy25_drp["source_id"],
+             },
+         ],
+         "coverage_layers": cov_doc["layers"],
+
+--- v0.2/scripts/self_check.py
++++ v0.2.1/scripts/self_check.py
+@@ -24,6 +24,7 @@
+ 
+ import hashlib
+ import json
++import re
+ import subprocess
+ import sys
+ from collections import Counter, defaultdict
+@@ -54,6 +55,260 @@
+ def load_json(path: Path) -> Any:
+     with path.open("r", encoding="utf-8") as f:
+         return json.loads(f.read())
++
++
++SRC_ID_REGEX = re.compile(r"\bSRC-[A-Z0-9-]+\b")
++
++PT_REQUIRED_KEYS = (
++    "entry_cohort_fy",
++    "course",
++    "entity_level",
++    "entity_id",
++    "g1_may1",
++    "g2_may1",
++    "g3_may1",
++    "g4_may1",
++    "net_change_g3_to_g4",
++    "level_g4_vs_g1_pct",
++    "g3_to_g4_status",
++    "warning",
++)
++ALLOWED_PT_G4_KEYS = {
++    "g4_may1",
++    "net_change_g3_to_g4",
++    "level_g4_vs_g1_pct",
++    "g3_to_g4_status",
++}
++
++
++def validate_derived_pseudo_cohorts(pc_der: dict[str, Any]) -> list[Any]:
++    """Strict validator for AUD-03: no silent .get() pass, explicit separation of G3->G4 vs G4/G1, forbidden G4 metric guard."""
++    issues: list[Any] = []
++    pt_rows = pc_der.get("prefecture_part_time_cohorts")
++    if not isinstance(pt_rows, list) or len(pt_rows) == 0:
++        issues.append(("pt_cohorts_missing_or_empty",))
++        return issues
++
++    for idx, row in enumerate(pt_rows):
++        if not isinstance(row, dict):
++            issues.append(("pt_row_not_dict", idx))
++            continue
++        fy = row.get("entry_cohort_fy")
++        missing_keys = [k for k in PT_REQUIRED_KEYS if k not in row]
++        if missing_keys:
++            issues.append(("pt_missing_required_keys", fy, missing_keys))
++        # Explicit, separate checks for G3->G4 change vs G4/G1 level ratio
++        if "net_change_g3_to_g4" in row and row["net_change_g3_to_g4"] is not None:
++            issues.append(("pt_net_change_g3_to_g4_must_be_null", fy, row["net_change_g3_to_g4"]))
++        if "level_g4_vs_g1_pct" in row and row["level_g4_vs_g1_pct"] is not None:
++            issues.append(("pt_level_g4_vs_g1_pct_must_be_null", fy, row["level_g4_vs_g1_pct"]))
++        if "g3_to_g4_status" in row and row["g3_to_g4_status"] != "withheld_structural_incomparability":
++            issues.append(("pt_unexpected_g3_to_g4_status", fy, row["g3_to_g4_status"]))
++        # Guard against accidentally adding/computing any forbidden 4th-grade derived metrics
++        for k, v in row.items():
++            kl = str(k).lower()
++            if ("g4" in kl or "g3_to_g4" in kl) and k not in ALLOWED_PT_G4_KEYS:
++                issues.append(("pt_forbidden_g4_metric_key_present", fy, k, v))
++
++    ft_rows = pc_der.get("prefecture_full_time_cohorts")
++    if not isinstance(ft_rows, list) or len(ft_rows) == 0:
++        issues.append(("ft_cohorts_missing_or_empty",))
++        return issues
++    ft_2024 = [r for r in ft_rows if isinstance(r, dict) and r.get("entry_cohort_fy") == 2024]
++    if not ft_2024:
++        issues.append(("ft_2024_cohort_rows_missing",))
++    for row in ft_2024:
++        ent = row.get("entity_level")
++        for k in ("g3_may1", "net_change_g1_to_g3", "level_g3_vs_g1_pct"):
++            if k not in row:
++                issues.append(("ft_2024_missing_key", ent, k))
++            elif row[k] is not None:
++                issues.append(("ft_2024_unpublished_g3_metric_must_be_null", ent, k, row[k]))
++    return issues
++
++
++def _extract_mentioned_school_codes(note_text: str, schools_list: list[dict[str, Any]]) -> set[str]:
++    """Identify schools explicitly referenced as school names within a single reorganization note string."""
++    mentioned: set[str] = set()
++    if not note_text:
++        return mentioned
++    # Match official_name or explicit '<short_name>(高校|高等学校|中等教育学校)' variants to avoid false positives on generic words
++    for s in schools_list:
++        code = s["school_code"]
++        official = s["official_name"]
++        short = s["short_name_canonical"]
++        candidates = {official, official.replace("茨城県立", "")}
++        if short:
++            if short.endswith("中等教育学校") or short.endswith("高校") or short.endswith("高等学校"):
++                candidates.add(short)
++            else:
++                candidates.add(f"{short}高校")
++                candidates.add(f"{short}高等学校")
++                candidates.add(f"{short}中等教育学校")
++                # Also catch half-width/full-width IT未来 variant
++                if "ＩＴ" in short:
++                    asc = short.replace("ＩＴ", "IT")
++                    candidates.add(f"{asc}高校")
++                    candidates.add(f"{asc}高等学校")
++        if any(c and c in note_text for c in candidates):
++            mentioned.add(code)
++    return mentioned
++
++
++def validate_reorganization_consistency(
++    schools_doc: dict[str, Any],
++    pc_der: dict[str, Any],
++    bundle_obj: dict[str, Any],
++    valid_sids: set[str],
++) -> list[Any]:
++    """Structured cross-check for AUD-01: validates master reorganization graph and per-municipality note mentions without file-wide co-occurrence false positives."""
++    issues: list[Any] = []
++    schools_list = schools_doc["schools"]
++    by_code = {s["school_code"]: s for s in schools_list}
++
++    # 1. Master reorganization graph integrity
++    reorg_by_muni: dict[str, list[dict[str, Any]]] = defaultdict(list)
++    for s in schools_list:
++        rh = s.get("reorganization_history")
++        if not isinstance(rh, dict) or not rh:
++            continue
++        code = s["school_code"]
++        reorg_by_muni[s["municipality_jis_code"]].append(s)
++        ev_sid = rh.get("evidence_source_id")
++        if not ev_sid or ev_sid not in valid_sids:
++            issues.append(("master_invalid_evidence_source_id", code, ev_sid))
++        for sc in (rh.get("successor_codes") or []):
++            if sc not in by_code:
++                issues.append(("master_unknown_successor_code", code, sc))
++            else:
++                s_rh = by_code[sc].get("reorganization_history") or {}
++                if code not in (s_rh.get("predecessor_codes") or []):
++                    issues.append(("master_asymmetric_successor_link", code, sc))
++        for pc in (rh.get("predecessor_codes") or []):
++            if pc not in by_code:
++                issues.append(("master_unknown_predecessor_code", code, pc))
++            else:
++                p_rh = by_code[pc].get("reorganization_history") or {}
++                if code not in (p_rh.get("successor_codes") or []):
++                    issues.append(("master_asymmetric_predecessor_link", code, pc))
++
++    # 2. Per-record note verification in derived JSON and Web bundle
++    targets = [
++        ("derived_pseudo_cohorts", pc_der.get("municipal_full_time_cohorts_public_private_combined", [])),
++        ("site_bundle_pseudo_cohorts", (bundle_obj.get("pseudo_cohorts") or {}).get("municipal_full_time_cohorts_public_private_combined", [])),
++    ]
++    for label, rows in targets:
++        for r in rows:
++            jis = r.get("jis_code")
++            note = r.get("reorganization_note")
++            muni_reorg_schools = reorg_by_muni.get(jis, [])
++            if muni_reorg_schools and not note:
++                issues.append((label, "missing_reorg_note_for_muni_with_master_history", jis, r.get("entry_cohort_fy")))
++                continue
++            if not note:
++                continue
++            allowed_codes: set[str] = set()
++            for ms in muni_reorg_schools:
++                allowed_codes.add(ms["school_code"])
++                mrh = ms["reorganization_history"]
++                allowed_codes.update(mrh.get("successor_codes") or [])
++                allowed_codes.update(mrh.get("predecessor_codes") or [])
++            mentioned = _extract_mentioned_school_codes(note, schools_list)
++            unexpected = sorted(mentioned - allowed_codes)
++            if unexpected:
++                issues.append((
++                    label,
++                    "unrelated_school_mentioned_in_reorg_note",
++                    jis,
++                    r.get("entry_cohort_fy"),
++                    [(c, by_code[c]["official_name"]) for c in unexpected],
++                    note,
++                ))
++            # Functional integration terminology & successor check
++            for ms in muni_reorg_schools:
++                mrh = ms["reorganization_history"]
++                if mrh.get("event_type") == "functional_integration_into":
++                    if "機能統合" not in note:
++                        issues.append((label, "missing_functional_integration_term", jis, ms["school_code"], note))
++                    for sc in (mrh.get("successor_codes") or []):
++                        if sc not in mentioned:
++                            issues.append((label, "missing_master_successor_in_note", jis, ms["school_code"], sc, note))
++    return issues
++
++
++def _collect_structured_source_ids(obj: Any, path_prefix: str, out: list[tuple[str, str]]) -> None:
++    if isinstance(obj, dict):
++        for k, v in obj.items():
++            p = f"{path_prefix}.{k}" if path_prefix else k
++            if k in ("source_id", "evidence_source_id"):
++                if isinstance(v, str):
++                    out.append((p, v))
++                elif v is not None:
++                    out.append((p, str(v)))
++            elif k == "source_ids" and isinstance(v, list):
++                for idx, item in enumerate(v):
++                    out.append((f"{p}[{idx}]", str(item)))
++            else:
++                _collect_structured_source_ids(v, p, out)
++    elif isinstance(obj, list):
++        for idx, item in enumerate(obj):
++            _collect_structured_source_ids(item, f"{path_prefix}[{idx}]", out)
++
++
++def validate_downstream_source_ids(root: Path, valid_sids: set[str]) -> tuple[list[Any], dict[str, Any]]:
++    """Exhaustive AUD-02 validator for all structured source_id keys and SRC-* text references across data/ and site/."""
++    scan_dirs = [
++        root / "data" / "master",
++        root / "data" / "generated",
++        root / "data" / "derived",
++        root / "site",
++    ]
++    text_exts = {".yaml", ".yml", ".json", ".csv", ".js", ".html", ".css"}
++    issues: list[Any] = []
++    files_scanned = 0
++    structured_refs_checked = 0
++    regex_refs_checked = 0
++
++    for sdir in scan_dirs:
++        if not sdir.exists():
++            continue
++        for p in sorted(sdir.rglob("*")):
++            if not p.is_file() or p.suffix.lower() not in text_exts:
++                continue
++            files_scanned += 1
++            rel = str(p.relative_to(root))
++            txt = p.read_text(encoding="utf-8", errors="replace")
++            # 1. Regex text scan for actual SRC-* tokens
++            found = sorted(set(SRC_ID_REGEX.findall(txt)))
++            regex_refs_checked += len(found)
++            for sid in found:
++                if sid not in valid_sids:
++                    issues.append({"file": rel, "kind": "regex_text_ref", "unregistered_source_id": sid})
++            # 2. Structured key scan for YAML/JSON
++            if p.suffix.lower() in (".yaml", ".yml", ".json"):
++                try:
++                    doc = yaml.safe_load(txt) if p.suffix.lower() in (".yaml", ".yml") else json.loads(txt)
++                except Exception as exc:
++                    issues.append({"file": rel, "kind": "parse_error", "error": str(exc)})
++                    continue
++                refs: list[tuple[str, str]] = []
++                _collect_structured_source_ids(doc, "", refs)
++                structured_refs_checked += len(refs)
++                for kpath, sid in refs:
++                    if not sid or sid not in valid_sids:
++                        issues.append({"file": rel, "kind": "structured_key_ref", "key_path": kpath, "unregistered_source_id": sid})
++
++    meta = {
++        "scanned_directories": ["data/master", "data/generated", "data/derived", "site"],
++        "excluded_directories_and_reason": {
++            "scripts/": "Contains dynamic f-string prefixes (e.g., f'SRC-ESTAT-DROPOUT-{rc}') rather than literal runtime references.",
++            "audit/, docs/, logs/": "Audit reports and change logs may intentionally quote historical invalid IDs as illustrative examples.",
++        },
++        "files_scanned": files_scanned,
++        "structured_refs_checked": structured_refs_checked,
++        "regex_refs_checked": regex_refs_checked,
++    }
++    return issues, meta
+ 
+ 
+ def sha256_file(path: Path) -> str:
+@@ -634,18 +889,12 @@
+         )
+ 
+         # 11b. Pseudo-cohort strict non-conflation & PT G3->G4 withheld
+-        pc_der_issues = []
+-        for row in pc_der["prefecture_part_time_cohorts"]:
+-            if row.get("level_g4_vs_g3_pct") is not None or row.get("g3_to_g4_status") != "withheld_structural_incomparability":
+-                pc_der_issues.append(("pt_g3_g4_not_withheld", row["entry_cohort_fy"]))
+-        for row in pc_der["prefecture_full_time_cohorts"]:
+-            if row["entry_cohort_fy"] == 2024 and row.get("g3_may1") is not None:
+-                pc_der_issues.append(("ft_2024_g3_should_be_null", row["entity_level"]))
++        pc_der_issues = validate_derived_pseudo_cohorts(pc_der)
+         self.record(
+             "CHK-DERIVED-02", "derived_statistics",
+             len(pc_der_issues) == 0,
+-            "Derived pseudo-cohorts strictly withhold PT G3->G4 ratio and keep unpublished FY2026 G3 null without estimation",
+-            {"issues": pc_der_issues},
++            "Derived pseudo-cohorts strictly verify explicit key presence, separate null enforcement for PT net_change_g3_to_g4 and level_g4_vs_g1_pct, reject forbidden G4 keys, and keep unpublished FY2026 G3 null",
++            {"issues": pc_der_issues, "required_pt_keys": list(PT_REQUIRED_KEYS), "allowed_pt_g4_keys": sorted(ALLOWED_PT_G4_KEYS)},
+         )
+ 
+         # 11c. Graduate destinations exclusive A-G == 100%, R1/R2 non-conflation & official employment ratio match
+@@ -713,6 +962,24 @@
+             len(site_issues) == 0,
+             f"Static Web site bundle contains all required datasets ({reg['total_sources']} sources, 102 schools) with zero raw local file path leaks",
+             {"issues": site_issues, "bundle_bytes": len(bundle_txt.encode("utf-8"))},
++        )
++
++        # 12b. AUD-01: Master-to-Derived-to-Web Reorganization Note Consistency (record-level, no file-wide co-occurrence false positives)
++        reorg_issues = validate_reorganization_consistency(schools, pc_der, bundle_obj, valid_sids)
++        self.record(
++            "CHK-REORG-01", "reorganization_integrity",
++            len(reorg_issues) == 0,
++            "Master reorganization links are bidirectional and all derived/Web municipal reorganization notes reference strictly master-linked schools with accurate functional integration wording",
++            {"issues": reorg_issues},
++        )
++
++        # 12c. AUD-02: Exhaustive Downstream Source ID Verification across data/ and site/
++        src_ref_issues, src_ref_meta = validate_downstream_source_ids(ROOT, valid_sids)
++        self.record(
++            "CHK-SRC-REF-02", "referential_integrity",
++            len(src_ref_issues) == 0,
++            f"All structured source_id keys ({src_ref_meta['structured_refs_checked']}) and SRC-* text tokens across {src_ref_meta['files_scanned']} data/ and site/ files resolve to registered sources",
++            {"issues": src_ref_issues, **src_ref_meta},
+         )
+ 
+         # Deterministic reproducibility for build_statistics.py and build_site.py
+
+--- v0.2/scripts/test_self_check_negatives.py
++++ v0.2.1/scripts/test_self_check_negatives.py
+@@ -0,0 +1,187 @@
++#!/usr/bin/env python3
++"""
++Negative / Mutation Tests for AUD-01 (CHK-REORG-01), AUD-02 (CHK-SRC-REF-02),
++and AUD-03 (CHK-DERIVED-02) validators in scripts/self_check.py.
++
++Proves that:
++1. Each check actually FAILS when target defects are injected (no silent PASS).
++2. CHK-REORG-01 does NOT false-positive when two schools merely co-exist in the same file.
++
++Writes structured test log to audit/negative_test_results.yaml without mutating any data files.
++"""
++
++from __future__ import annotations
++
++import copy
++import json
++import sys
++import tempfile
++from datetime import datetime, timezone, timedelta
++from pathlib import Path
++from typing import Any
++
++import yaml
++
++ROOT = Path(__file__).resolve().parent.parent
++sys.path.insert(0, str(ROOT / "scripts"))
++
++import self_check as sc  # noqa: E402
++
++JST = timezone(timedelta(hours=9))
++
++
++def main() -> int:
++    reg = sc.load_yaml(ROOT / "sources" / "source_registry.yaml")
++    valid_sids = {s["source_id"] for s in reg["sources"]}
++    schools_doc = sc.load_yaml(ROOT / "data" / "master" / "schools.yaml")
++    pc_der = sc.load_json(ROOT / "data" / "derived" / "json" / "pseudo_cohorts_r04_r07.json")
++    bundle_obj = sc.load_json(ROOT / "site" / "data" / "bundle.json")
++
++    cases: list[dict[str, Any]] = []
++
++    def run_case(case_id: str, target_check: str, description: str, expect_fail: bool, issues: list[Any]) -> None:
++        detected = len(issues) > 0
++        ok = (detected == expect_fail)
++        cases.append({
++            "case_id": case_id,
++            "target_check": target_check,
++            "description": description,
++            "expected": "DETECT_FAILURE" if expect_fail else "PASS_NO_FALSE_POSITIVE",
++            "actual": "DETECTED_FAILURE" if detected else "PASSED",
++            "test_status": "PASS" if ok else "FAIL",
++            "issue_count": len(issues),
++            "sample_issues": [str(x) for x in issues[:3]],
++        })
++
++    # --- Baseline sanity (all 3 validators must pass on clean real data) ---
++    run_case(
++        "NEG-BASE-01", "CHK-DERIVED-02",
++        "Clean derived pseudo_cohorts_r04_r07.json passes without issues",
++        False, sc.validate_derived_pseudo_cohorts(pc_der),
++    )
++    run_case(
++        "NEG-BASE-02", "CHK-REORG-01",
++        "Clean schools.yaml / derived / bundle (where 明野 and 下館第二 co-exist as separate schools in the same files) passes with ZERO false positives",
++        False, sc.validate_reorganization_consistency(schools_doc, pc_der, bundle_obj, valid_sids),
++    )
++    base_src_issues, _ = sc.validate_downstream_source_ids(ROOT, valid_sids)
++    run_case(
++        "NEG-BASE-03", "CHK-SRC-REF-02",
++        "Clean data/ and site/ pass exhaustive source_id reference check",
++        False, base_src_issues,
++    )
++
++    # --- AUD-03 Negative Tests (CHK-DERIVED-02) ---
++    m1 = copy.deepcopy(pc_der)
++    del m1["prefecture_part_time_cohorts"][0]["net_change_g3_to_g4"]
++    run_case(
++        "NEG-AUD03-01", "CHK-DERIVED-02",
++        "Missing required key 'net_change_g3_to_g4' must FAIL (no silent .get() pass)",
++        True, sc.validate_derived_pseudo_cohorts(m1),
++    )
++
++    m2 = copy.deepcopy(pc_der)
++    del m2["prefecture_part_time_cohorts"][0]["level_g4_vs_g1_pct"]
++    run_case(
++        "NEG-AUD03-02", "CHK-DERIVED-02",
++        "Missing required key 'level_g4_vs_g1_pct' must FAIL",
++        True, sc.validate_derived_pseudo_cohorts(m2),
++    )
++
++    m3 = copy.deepcopy(pc_der)
++    m3["prefecture_part_time_cohorts"][0]["net_change_g3_to_g4"] = -273
++    run_case(
++        "NEG-AUD03-03", "CHK-DERIVED-02",
++        "Non-null G3->G4 change ('net_change_g3_to_g4': -273) must FAIL",
++        True, sc.validate_derived_pseudo_cohorts(m3),
++    )
++
++    m4 = copy.deepcopy(pc_der)
++    m4["prefecture_part_time_cohorts"][0]["level_g4_vs_g1_pct"] = 18.38
++    run_case(
++        "NEG-AUD03-04", "CHK-DERIVED-02",
++        "Non-null G4/G1 ratio ('level_g4_vs_g1_pct': 18.38) must FAIL (verified independently from G3->G4)",
++        True, sc.validate_derived_pseudo_cohorts(m4),
++    )
++
++    m5 = copy.deepcopy(pc_der)
++    m5["prefecture_part_time_cohorts"][0]["g3_to_g4_status"] = "comparable"
++    run_case(
++        "NEG-AUD03-05", "CHK-DERIVED-02",
++        "Unexpected 'g3_to_g4_status' ('comparable') must FAIL",
++        True, sc.validate_derived_pseudo_cohorts(m5),
++    )
++
++    m6 = copy.deepcopy(pc_der)
++    m6["prefecture_part_time_cohorts"][0]["level_g4_vs_g3_pct"] = 23.53
++    run_case(
++        "NEG-AUD03-06", "CHK-DERIVED-02",
++        "Accidental addition of forbidden metric 'level_g4_vs_g3_pct' must FAIL",
++        True, sc.validate_derived_pseudo_cohorts(m6),
++    )
++
++    m7 = copy.deepcopy(pc_der)
++    m7["prefecture_part_time_cohorts"][0]["net_change_rate_g3_to_g4_pct"] = None
++    run_case(
++        "NEG-AUD03-07", "CHK-DERIVED-02",
++        "Accidental addition of forbidden metric key 'net_change_rate_g3_to_g4_pct' (even if None) must FAIL",
++        True, sc.validate_derived_pseudo_cohorts(m7),
++    )
++
++    # --- AUD-01 Negative Tests (CHK-REORG-01) ---
++    r1 = copy.deepcopy(pc_der)
++    for row in r1["municipal_full_time_cohorts_public_private_combined"]:
++        if row["jis_code"] == "08227":
++            row["reorganization_note"] = "筑西市：明野高校の令和7年度募集停止および下館第二高校への統合予定を含む。"
++    run_case(
++        "NEG-AUD01-01", "CHK-REORG-01",
++        "Injecting historical misstatement ('明野...下館第二高校への統合予定') into Chikusei note must FAIL",
++        True, sc.validate_reorganization_consistency(schools_doc, r1, bundle_obj, valid_sids),
++    )
++
++    r2 = copy.deepcopy(pc_der)
++    for row in r2["municipal_full_time_cohorts_public_private_combined"]:
++        if row["jis_code"] == "08227":
++            row["reorganization_note"] = "筑西市：明野高校は真壁高校へ令和7年度統合予定。"
++    run_case(
++        "NEG-AUD01-02", "CHK-REORG-01",
++        "Conflating '機能統合' into plain '統合' in Chikusei note must FAIL",
++        True, sc.validate_reorganization_consistency(schools_doc, r2, bundle_obj, valid_sids),
++    )
++
++    # --- AUD-02 Negative Test (CHK-SRC-REF-02) ---
++    with tempfile.TemporaryDirectory(prefix="aud02_neg_") as tmp:
++        troot = Path(tmp)
++        (troot / "data" / "derived" / "json").mkdir(parents=True)
++        bad_ov = {"headline_kpis": [{"id": "kpi-r7-dropout", "source_id": "SRC-MEXT-ESTAT-DROPOUT-R07"}]}
++        (troot / "data" / "derived" / "json" / "overview_summary.json").write_text(
++            json.dumps(bad_ov, ensure_ascii=False), encoding="utf-8"
++        )
++        neg_src_issues, _ = sc.validate_downstream_source_ids(troot, valid_sids)
++        run_case(
++            "NEG-AUD02-01", "CHK-SRC-REF-02",
++            "Injecting unregistered 'SRC-MEXT-ESTAT-DROPOUT-R07' into derived overview_summary.json must FAIL",
++            True, neg_src_issues,
++        )
++
++    all_pass = all(c["test_status"] == "PASS" for c in cases)
++    report = {
++        "executed_at": datetime.now(JST).isoformat(timespec="seconds"),
++        "overall_status": "ALL_PASS" if all_pass else "HAS_FAILURES",
++        "summary": {
++            "total_cases": len(cases),
++            "passed": sum(1 for c in cases if c["test_status"] == "PASS"),
++            "failed": sum(1 for c in cases if c["test_status"] != "PASS"),
++        },
++        "cases": cases,
++    }
++    out = ROOT / "audit" / "negative_test_results.yaml"
++    out.write_text(yaml.safe_dump(report, allow_unicode=True, sort_keys=False), encoding="utf-8")
++    print(f"NEGATIVE TESTS OVERALL: {report['overall_status']} ({report['summary']['passed']}/{report['summary']['total_cases']})")
++    for c in cases:
++        print(f"  [{c['test_status']}] {c['case_id']} ({c['target_check']}): {c['actual']} ({c['issue_count']} issue(s)) - {c['description']}")
++    return 0 if all_pass else 1
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+
+--- v0.2/scripts/verify_site_playwright.py
++++ v0.2.1/scripts/verify_site_playwright.py
+@@ -426,8 +426,8 @@
+             focused_after_esc = page.evaluate("document.activeElement && document.activeElement.getAttribute('data-school-code')")
+             functional_tests.append({
+                 "test_id": "FT-SCH-01",
+-                "name": "Schools reorg filter (16), search (水戸第一), modal open, Escape close & focus restore",
+-                "passed": ("16 / 102" in reorg_text and "1 / 102" in mito_text and "水戸第一" in modal_title and modal_closed and focused_after_esc == open_btn_code),
++                "name": "Schools reorg filter (17 incl. Makabe receiver), search (水戸第一), modal open, Escape close & focus restore",
++                "passed": ("17 / 102" in reorg_text and "1 / 102" in mito_text and "水戸第一" in modal_title and modal_closed and focused_after_esc == open_btn_code),
+                 "observed": {
+                     "reorg_summary": reorg_text,
+                     "mito_summary": mito_text,
+@@ -461,6 +461,31 @@
+             page.click("#tab-dynamics")
+             page.wait_for_selector(".cohort-setter-btn")
+             pt_withheld_visible = "3→4年比率：算出見合わせ" in page.locator("#panel-dynamics").inner_text()
++            # AUD-01 DOM check & focused capture of Chikusei / Sakuragawa / Hitachiota municipal cohort notes
++            chikusei_row = page.locator("#panel-dynamics tr", has_text="筑西市").first
++            chikusei_text = chikusei_row.inner_text()
++            chikusei_row.scroll_into_view_if_needed()
++            page.wait_for_timeout(150)
++            aud01_shot = SHOT_DIR / "pc_04b_chikusei_reorg_note.png"
++            page.screenshot(path=str(aud01_shot), full_page=False)
++            screenshots_meta.append(embed_and_verify_png_metadata(aud01_shot, {
++                "identifier": "IBK-HS-DB-V021-SHOT-PC_04B_CHIKUSEI_REORG_NOTE",
++                "title": "茨城県高等学校在学動態・進路統計DB AUD-01修正確認 筑西市等再編注記（PC 1440×900）",
++                "description": "AUD-01修正後の市町村別全日制疑似コホート表における筑西市（明野高校→真壁高校機能統合・出典SRC-IBK-EDU-REFORM-II）等の表示確認キャプチャ。",
++                "creator": "草場まな (Mana Kusaba) / 小松崎浩司プロジェクト",
++                "contributor": "Manus AI (草場まな: Web実装・自動検証・キャプチャ生成)",
++                "created": now_iso,
++                "source": "data/master/schools.yaml, data/derived/json/pseudo_cohorts_r04_r07.json",
++                "rights": "Undecided (pre-publication audit draft; owner final approval pending)",
++                "provenance": "Direct headless Chromium capture against local loopback 127.0.0.1 static build (AUD-01 fix verification)",
++                "software": "Playwright Chromium + Python Pillow PngInfo iTXt/XMP",
++            }))
++            functional_tests.append({
++                "test_id": "FT-AUD01-01",
++                "name": "AUD-01 Chikusei municipal cohort note displays Akeno->Makabe functional integration with source ID and no Shimodate2 misstatement",
++                "passed": ("明野高等学校" in chikusei_text and "真壁高等学校" in chikusei_text and "機能統合" in chikusei_text and "SRC-IBK-EDU-REFORM-II" in chikusei_text and "下館第二" not in chikusei_text),
++                "observed": {"chikusei_row_text": chikusei_text.replace("\t", " | ")},
++            })
+             page.click('.cohort-setter-btn[data-setter="setter_private"]')
+             priv_caption = page.locator("#panel-dynamics table").first.locator("caption").inner_text()
+             functional_tests.append({
+@@ -495,6 +520,36 @@
+                 "name": "Provenance source search filters both July & August R7 errata (2 rows)",
+                 "passed": (errata_rows == 2),
+                 "observed": {"errata_matching_rows": errata_rows},
++            })
++
++            # Functional Test 7 (AUD-02): Click SRC-ESTAT-DROPOUT-R07 on Overview KPI -> jumps to Provenance & resolves exact 1 row
++            page.click("#tab-overview")
++            page.wait_for_selector('.source-jump-btn[data-source-id="SRC-ESTAT-DROPOUT-R07"]')
++            page.click('.source-jump-btn[data-source-id="SRC-ESTAT-DROPOUT-R07"]')
++            page.wait_for_selector("#panel-provenance:not(.hidden) tr.source-row-exact")
++            page.wait_for_timeout(150)
++            traced_rows = page.locator("#panel-provenance table").first.locator("tbody tr").count()
++            traced_text = page.locator("#panel-provenance tr.source-row-exact").first.inner_text()
++            traced_href = page.locator("#panel-provenance tr.source-row-exact a").first.get_attribute("href")
++            aud02_shot = SHOT_DIR / "pc_06b_source_trace_dropout_r07.png"
++            page.screenshot(path=str(aud02_shot), full_page=False)
++            screenshots_meta.append(embed_and_verify_png_metadata(aud02_shot, {
++                "identifier": "IBK-HS-DB-V021-SHOT-PC_06B_SOURCE_TRACE_DROPOUT_R07",
++                "title": "茨城県高等学校在学動態・進路統計DB AUD-02修正確認 出典ID台帳追跡（PC 1440×900）",
++                "description": "概要中退KPIの出典IDボタン SRC-ESTAT-DROPOUT-R07 をクリックして情報源台帳の該当一次資料へ直接追跡した状態のキャプチャ。",
++                "creator": "草場まな (Mana Kusaba) / 小松崎浩司プロジェクト",
++                "contributor": "Manus AI (草場まな: Web実装・自動検証・キャプチャ生成)",
++                "created": now_iso,
++                "source": "sources/source_registry.yaml, data/derived/json/overview_summary.json",
++                "rights": "Undecided (pre-publication audit draft; owner final approval pending)",
++                "provenance": "Direct headless Chromium capture against local loopback 127.0.0.1 static build (AUD-02 fix verification)",
++                "software": "Playwright Chromium + Python Pillow PngInfo iTXt/XMP",
++            }))
++            functional_tests.append({
++                "test_id": "FT-AUD02-01",
++                "name": "AUD-02 Overview dropout KPI source_id (SRC-ESTAT-DROPOUT-R07) clicks through to exact 1 registry row with e-Stat primary URL",
++                "passed": (traced_rows == 1 and "SRC-ESTAT-DROPOUT-R07" in traced_text and "e-stat.go.jp" in (traced_href or "")),
++                "observed": {"traced_rows": traced_rows, "traced_href": traced_href, "traced_text": traced_text.replace("\t", " | ")[:160]},
+             })
+             ctx.close()
+ 
+
+--- v0.2/site/app.js
++++ v0.2.1/site/app.js
+@@ -138,7 +138,7 @@
+           </div>
+           <div class="kpi-meta">
+             <div>対象：${esc(k.scope)}</div>
+-            <div>基準日：${esc(k.reference_date)} ／ 出典：<span class="mono">${esc(k.source_id)}</span></div>
++            <div>基準日：${esc(k.reference_date)} ／ 出典：<button type="button" class="source-jump-btn mono" data-source-id="${esc(k.source_id)}" title="情報源台帳で ${esc(k.source_id)} を確認する">${esc(k.source_id)}</button></div>
+           </div>
+         </article>
+       `;
+@@ -233,6 +233,17 @@
+         </div>
+       </div>
+     `;
++
++    panel.querySelectorAll(".source-jump-btn").forEach((btn) => {
++      btn.addEventListener("click", () => {
++        STATE.sourceCategory = "ALL";
++        STATE.sourceQuery = btn.dataset.sourceId;
++        activateView("provenance");
++        const si = document.getElementById("source-search-input");
++        if (si) si.focus();
++        announce(`情報源台帳で ${btn.dataset.sourceId} を表示しています`);
++      });
++    });
+   }
+ 
+   // -------------------------------------------------------------------------
+@@ -354,8 +365,8 @@
+           </select>
+         </div>
+         <label class="checkbox-label" for="school-reorg-checkbox">
+-          <input id="school-reorg-checkbox" type="checkbox" aria-label="再編・連携履歴ありのみ（16校）" ${STATE.schoolReorgOnly ? "checked" : ""}>
+-          再編・連携履歴ありのみ（16校）
++          <input id="school-reorg-checkbox" type="checkbox" aria-label="再編・連携履歴ありのみ（${DB.overview.counts.schools_with_reorganization_history}校）" ${STATE.schoolReorgOnly ? "checked" : ""}>
++          再編・連携履歴ありのみ（${DB.overview.counts.schools_with_reorganization_history}校）
+         </label>
+       </div>
+ 
+@@ -1444,7 +1455,7 @@
+     });
+ 
+     const srcRows = filtered.map((s) => `
+-      <tr>
++      <tr class="${STATE.sourceQuery && STATE.sourceQuery.trim().toLowerCase() === s.source_id.toLowerCase() ? "source-row-exact" : ""}">
+         <td class="mono">${esc(s.source_id)}</td>
+         <th scope="row">
+           ${esc(s.title)}
+
+--- v0.2/site/styles.css
++++ v0.2.1/site/styles.css
+@@ -332,6 +332,30 @@
+   color: var(--text-muted);
+ }
+ 
++.source-jump-btn {
++  appearance: none;
++  background: #EDF4FB;
++  color: #133B63;
++  border: 1px solid #1E4E79;
++  border-radius: 4px;
++  padding: 2px 6px;
++  font-size: 0.75rem;
++  font-weight: 700;
++  cursor: pointer;
++  text-decoration: underline;
++}
++
++.source-jump-btn:hover,
++.source-jump-btn:focus-visible {
++  background: #133B63;
++  color: #FFFFFF;
++}
++
++tr.source-row-exact td,
++tr.source-row-exact th {
++  background: #EDF4FB;
++}
++
+ .two-col {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+

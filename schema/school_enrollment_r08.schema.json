@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "school_enrollment_r08.schema.json",
+  "title": "Ibaraki Prefectural High School Enrollment R8 (2026-05-01)",
+  "$defs": {
+    "obs_val": {
+      "type": "object",
+      "required": ["value", "value_status", "raw_value"],
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "value_status": {
+          "enum": [
+            "observed", "zero", "zero_or_not_applicable", "missing",
+            "not_disclosed", "not_applicable", "not_surveyed", "source_error"
+          ]
+        },
+        "raw_value": { "type": ["string", "number", "null"] }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema_version", "generated_at", "fiscal_year", "reference_date",
+    "source_id", "double_counting_guard", "official_course_totals",
+    "high_school_records", "secondary_education_reference_records"
+  ],
+  "properties": {
+    "fiscal_year": { "const": 2026 },
+    "reference_date": { "const": "2026-05-01" },
+    "high_school_records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "record_id", "record_scope", "fiscal_year", "reference_date",
+          "course", "school_code", "school_name_raw", "department_raw",
+          "classes", "students", "teachers", "staff", "source_id", "source_locator", "retrieved_at"
+        ],
+        "properties": {
+          "record_scope": {
+            "enum": ["department_only", "department_and_single_school_total", "multi_dept_school_total"]
+          },
+          "course": { "enum": ["full_time", "part_time", "correspondence", "advanced_course"] },
+          "school_code": { "type": "string", "pattern": "^D1082\\d{8}$" },
+          "classes": { "$ref": "#/$defs/obs_val" },
+          "students": { "$ref": "#/$defs/obs_val" },
+          "teachers": { "$ref": "#/$defs/obs_val" },
+          "staff": { "$ref": "#/$defs/obs_val" }
+        }
+      }
+    },
+    "secondary_education_reference_records": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["school_code", "school_name_raw", "lower_students", "upper_students", "source_id", "source_locator"],
+        "properties": {
+          "school_code": { "type": "string", "pattern": "^D2082\\d{8}$" },
+          "lower_students": { "$ref": "#/$defs/obs_val" },
+          "upper_students": { "$ref": "#/$defs/obs_val" }
+        }
+      }
+    }
+  }
+}

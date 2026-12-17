@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.2.0",
+  "generator": "scripts/build_site.py",
+  "files": {
+    "site/app.js": {
+      "sha256": "91d43bd5777bb5d91fe5ca8ef629b6ab496d475ae1d7ea6acd24df8a3118f6d0",
+      "bytes": 92075
+    },
+    "site/data/bundle.json": {
+      "sha256": "137285105486f19bf2493612dcdfe00ccf6a273104d8872b84fe48ebc9aec5eb",
+      "bytes": 2025285
+    },
+    "site/index.html": {
+      "sha256": "6db53a24591e3990ac8e4a7a4daa8975aa2bbe5f6802c6a8424f23550cc0a3ce",
+      "bytes": 9986
+    },
+    "site/styles.css": {
+      "sha256": "5e4d6e1583a039bce7cf0b871c7f906f61d1bf07bc520b4c6d74eb77233f362b",
+      "bytes": 15284
+    }
+  }
+}

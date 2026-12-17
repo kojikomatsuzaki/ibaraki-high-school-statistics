@@ -1,0 +1,3787 @@
+schema_version: 0.1.0
+generated_at: '2026-12-17'
+scope_note: 文部科学省学校コード（令和4〜8年東日本CSV）から抽出した茨城県内の全公立高等学校（D1）・公立中等教育学校（D2）。5年間すべてで市町村立は0校であり、全102コードが茨城県立。うち令和8年5月1日時点で存続中の県立高校（D1）は92校、県立中等教育学校（D2）は3校、廃止済みコードは7校。
+counts:
+  total_codes_fy2022_fy2026: 102
+  active_d1_high_schools_fy2026: 92
+  active_d2_secondary_ed_fy2026: 3
+  abolished_codes_by_fy2026: 7
+schools:
+- school_code: D108220100015
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸第一高等学校
+  short_name_canonical: 水戸第一
+  address: 茨城県水戸市三の丸３丁目１０－１
+  postal_code: '3100011'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100024
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸第二高等学校
+  short_name_canonical: 水戸第二
+  address: 茨城県水戸市大町２－２－１４
+  postal_code: '3100062'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100033
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸第三高等学校
+  short_name_canonical: 水戸第三
+  address: 茨城県水戸市三の丸２－７－２７
+  postal_code: '3100011'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100042
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立緑岡高等学校
+  short_name_canonical: 緑岡
+  address: 茨城県水戸市笠原町１２８４
+  postal_code: '3100852'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100051
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸工業高等学校
+  short_name_canonical: 水戸工業
+  address: 茨城県水戸市元吉田町１１０１
+  postal_code: '3100836'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100060
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸商業高等学校
+  short_name_canonical: 水戸商業
+  address: 茨城県水戸市新荘３－７－２
+  postal_code: '3100036'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100079
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸南高等学校
+  short_name_canonical: 水戸南
+  address: 茨城県水戸市白梅２－１０－１０
+  postal_code: '3100804'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - correspondence
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220100088
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸桜ノ牧高等学校
+  short_name_canonical: 水戸桜ノ牧
+  address: 茨城県水戸市小吹町２０７０
+  postal_code: '3100914'
+  municipality_jis_code: 08201
+  municipality_name: 水戸市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200014
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立日立第一高等学校
+  short_name_canonical: 日立第一
+  address: 茨城県日立市若葉町３－１５－１
+  postal_code: '3170063'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200023
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立日立第二高等学校
+  short_name_canonical: 日立第二
+  address: 茨城県日立市鹿島町３－２－１
+  postal_code: '3170071'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200032
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立日立工業高等学校
+  short_name_canonical: 日立工業
+  address: 茨城県日立市城南町２－１２－１
+  postal_code: '3170077'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200041
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立多賀高等学校
+  short_name_canonical: 多賀
+  address: 茨城県日立市鮎川町３丁目９番１号
+  postal_code: '3160036'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200050
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立日立商業高等学校
+  short_name_canonical: 日立商業
+  address: 茨城県日立市久慈町６－２０－１
+  postal_code: '3191222'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220200069
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立日立北高等学校
+  short_name_canonical: 日立北
+  address: 茨城県日立市川尻町６－１１－１
+  postal_code: '3191411'
+  municipality_jis_code: 08202
+  municipality_name: 日立市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220300013
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立土浦第一高等学校
+  short_name_canonical: 土浦第一
+  address: 茨城県土浦市真鍋４－４－２
+  postal_code: '3000051'
+  municipality_jis_code: 08203
+  municipality_name: 土浦市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220300022
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立土浦第二高等学校
+  short_name_canonical: 土浦第二
+  address: 茨城県土浦市立田９－６
+  postal_code: '3000041'
+  municipality_jis_code: 08203
+  municipality_name: 土浦市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220300031
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立土浦第三高等学校
+  short_name_canonical: 土浦第三
+  address: 茨城県土浦市大岩田１５９９
+  postal_code: '3000835'
+  municipality_jis_code: 08203
+  municipality_name: 土浦市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220300040
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立土浦工業高等学校
+  short_name_canonical: 土浦工業
+  address: 茨城県土浦市真鍋６－１１－２０
+  postal_code: '3000051'
+  municipality_jis_code: 08203
+  municipality_name: 土浦市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220300059
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立土浦湖北高等学校
+  short_name_canonical: 土浦湖北
+  address: 茨城県土浦市菅谷町１５２５－１
+  postal_code: '3000021'
+  municipality_jis_code: 08203
+  municipality_name: 土浦市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220400012
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立古河第一高等学校
+  short_name_canonical: 古河第一
+  address: 茨城県古河市旭町２－４－５
+  postal_code: '3060012'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220400021
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立古河第二高等学校
+  short_name_canonical: 古河第二
+  address: 茨城県古河市幸町１９番１８号
+  postal_code: '3060024'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220400030
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立古河第三高等学校
+  short_name_canonical: 古河第三
+  address: 茨城県古河市中田新田１２－１
+  postal_code: '3060054'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220400049
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立総和工業高等学校
+  short_name_canonical: 総和工業
+  address: 茨城県古河市葛生１００４－１
+  postal_code: '3060211'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220400058
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立三和高等学校
+  short_name_canonical: 三和
+  address: 茨城県古河市五部５４－１
+  postal_code: '3060123'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220500011
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立石岡第一高等学校
+  short_name_canonical: 石岡第一
+  address: 茨城県石岡市石岡１－９
+  postal_code: '3150001'
+  municipality_jis_code: 08205
+  municipality_name: 石岡市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220500020
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立石岡第二高等学校
+  short_name_canonical: 石岡第二
+  address: 茨城県石岡市府中５－１４－１４
+  postal_code: '3150013'
+  municipality_jis_code: 08205
+  municipality_name: 石岡市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220500039
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立石岡商業高等学校
+  short_name_canonical: 石岡商業
+  address: 茨城県石岡市東光台３－４－１
+  postal_code: '3150033'
+  municipality_jis_code: 08205
+  municipality_name: 石岡市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220700019
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立結城第一高等学校
+  short_name_canonical: 結城第一
+  address: 茨城県結城市結城１０７６
+  postal_code: '3070001'
+  municipality_jis_code: 08207
+  municipality_name: 結城市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active_campus_partnership
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active_campus_partnership
+    actual_event_date: '2025-04-01'
+    event_type: school_partnership_campus
+    note: 令和7年度より結城第一・鬼怒商業間で学校連携型キャンパス制を実施（統合なし）。
+    evidence_source_id: SRC-IBK-EDU-REFORM-II
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220700028
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立結城第二高等学校
+  short_name_canonical: 結城第二
+  address: 茨城県結城市結城７３５５
+  postal_code: '3070001'
+  municipality_jis_code: 08207
+  municipality_name: 結城市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220700037
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立鬼怒商業高等学校
+  short_name_canonical: 鬼怒商業
+  address: 茨城県結城市小森１５１３－２
+  postal_code: '3070011'
+  municipality_jis_code: 08207
+  municipality_name: 結城市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active_campus_partnership
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active_campus_partnership
+    actual_event_date: '2025-04-01'
+    event_type: school_partnership_campus
+    note: 令和7年度より結城第一・鬼怒商業間で学校連携型キャンパス制を実施（統合なし）。
+    evidence_source_id: SRC-IBK-EDU-REFORM-II
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220800018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立竜ヶ崎第一高等学校
+  short_name_canonical: 竜ヶ崎第一
+  address: 茨城県龍ケ崎市平畑２４８
+  postal_code: '3010844'
+  municipality_jis_code: 08208
+  municipality_name: 龍ケ崎市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220800027
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立竜ヶ崎第二高等学校
+  short_name_canonical: 竜ヶ崎第二
+  address: 茨城県龍ケ崎市３０８７番地
+  postal_code: '3010834'
+  municipality_jis_code: 08208
+  municipality_name: 龍ケ崎市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108220800036
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立竜ヶ崎南高等学校
+  short_name_canonical: 竜ヶ崎南
+  address: 茨城県龍ケ崎市北方町１２０
+  postal_code: '3010021'
+  municipality_jis_code: 08208
+  municipality_name: 龍ケ崎市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221000014
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立下妻第一高等学校
+  short_name_canonical: 下妻第一
+  address: 茨城県下妻市下妻乙２２６－１
+  postal_code: '3040067'
+  municipality_jis_code: 08210
+  municipality_name: 下妻市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221000023
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立下妻第二高等学校
+  short_name_canonical: 下妻第二
+  address: 茨城県下妻市下妻乙３４７－８
+  postal_code: '3040067'
+  municipality_jis_code: 08210
+  municipality_name: 下妻市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221100013
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立石下紫峰高等学校
+  short_name_canonical: 石下紫峰
+  address: 茨城県常総市新石下１１９２－３
+  postal_code: '3002706'
+  municipality_jis_code: 08211
+  municipality_name: 常総市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221100022
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水海道第一高等学校
+  short_name_canonical: 水海道第一
+  address: 茨城県常総市水海道亀岡町２５４３
+  postal_code: '3030025'
+  municipality_jis_code: 08211
+  municipality_name: 常総市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221100031
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水海道第二高等学校
+  short_name_canonical: 水海道第二
+  address: 茨城県常総市水海道橋本町３５４９－４
+  postal_code: '3030003'
+  municipality_jis_code: 08211
+  municipality_name: 常総市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221200012
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立太田第一高等学校
+  short_name_canonical: 太田第一
+  address: 茨城県常陸太田市栄町５８
+  postal_code: '3130005'
+  municipality_jis_code: 08212
+  municipality_name: 常陸太田市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active_part_time_phasing_out
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active_part_time_phasing_out
+    actual_event_date: 2025-04-01 (part_time_recruitment_stopped) / 2028-03-31 (part_time_planned_closure)
+    event_type: course_closure_planned
+    note: 全日制は存続。定時制課程は令和6年度入試まで募集、令和9年度末閉課程予定。
+    evidence_source_id: SRC-IBK-EDU-REFORM-II
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221200021
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立太田第二高等学校
+  short_name_canonical: 太田第二
+  address: 茨城県常陸太田市新宿町２１０
+  postal_code: '3130007'
+  municipality_jis_code: 08212
+  municipality_name: 常陸太田市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2021-05-27'
+  reorganization_history:
+    status: closed
+    actual_event_date: '2021-03-31'
+    event_type: merged_into
+    successor_codes:
+    - D108221200049
+    note: 令和3年3月31日閉校。太田西山高等学校に統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108221200030
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立佐竹高等学校
+  short_name_canonical: 佐竹
+  address: 茨城県常陸太田市稲木町１５５
+  postal_code: '3130041'
+  municipality_jis_code: 08212
+  municipality_name: 常陸太田市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2021-05-27'
+  reorganization_history:
+    status: closed
+    actual_event_date: '2021-03-31'
+    event_type: merged_into
+    successor_codes:
+    - D108221200049
+    note: 令和3年3月31日閉校。太田西山高等学校に統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108221200049
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立太田西山高等学校
+  short_name_canonical: 太田西山
+  address: 茨城県常陸太田市新宿町２１０
+  postal_code: '3130007'
+  municipality_jis_code: 08212
+  municipality_name: 常陸太田市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2021-04-01'
+    event_type: merged_from
+    predecessor_codes:
+    - D108221200021
+    - D108221200030
+    note: 太田第二高校・佐竹高校を統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221400010
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立高萩高等学校
+  short_name_canonical: 高萩
+  address: 茨城県高萩市大字高萩１１１１番地
+  postal_code: '3180034'
+  municipality_jis_code: 08214
+  municipality_name: 高萩市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221400029
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立高萩清松高等学校
+  short_name_canonical: 高萩清松
+  address: 茨城県高萩市赤浜１８６４
+  postal_code: '3180001'
+  municipality_jis_code: 08214
+  municipality_name: 高萩市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221500019
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立磯原郷英高等学校
+  short_name_canonical: 磯原郷英
+  address: 茨城県北茨城市磯原町磯原９１２
+  postal_code: '3191541'
+  municipality_jis_code: 08215
+  municipality_name: 北茨城市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 県北教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221600018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立笠間高等学校
+  short_name_canonical: 笠間
+  address: 茨城県笠間市笠間１６６８
+  postal_code: '3091611'
+  municipality_jis_code: 08216
+  municipality_name: 笠間市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221600027
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立友部高等学校
+  short_name_canonical: 友部
+  address: 茨城県笠間市大田町３５２－１５
+  postal_code: '3091738'
+  municipality_jis_code: 08216
+  municipality_name: 笠間市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: null
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2024-05-01'
+  reorganization_history:
+    status: closed
+    actual_event_date: 2024-03-31_or_mext_2024-05-01
+    event_type: reorganized_into
+    successor_codes:
+    - D108221600036
+    note: 令和5年4月1日に県立IT未来高等学校へ改編（友部高校は文科省コード上2024-05-01属性情報廃止）。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108221600036
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立ＩＴ未来高等学校
+  short_name_canonical: ＩＴ未来
+  address: 茨城県笠間市大田町３５２－１５
+  postal_code: '3091738'
+  municipality_jis_code: 08216
+  municipality_name: 笠間市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - part_time
+  mext_code_presence_years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2023-05-01'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2023-04-01'
+    event_type: reorganized_from
+    predecessor_codes:
+    - D108221600027
+    note: 令和5年4月1日開校（県立友部高等学校の改編）。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221700017
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立取手第一高等学校
+  short_name_canonical: 取手第一
+  address: 茨城県取手市台宿２－４－１
+  postal_code: '3020013'
+  municipality_jis_code: 08217
+  municipality_name: 取手市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221700026
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立取手第二高等学校
+  short_name_canonical: 取手第二
+  address: 茨城県取手市東２－５－１
+  postal_code: '3020005'
+  municipality_jis_code: 08217
+  municipality_name: 取手市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221700035
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立取手松陽高等学校
+  short_name_canonical: 取手松陽
+  address: 茨城県取手市小文間４７７０
+  postal_code: '3020001'
+  municipality_jis_code: 08217
+  municipality_name: 取手市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221700044
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立藤代高等学校
+  short_name_canonical: 藤代
+  address: 茨城県取手市毛有６４０
+  postal_code: '3001537'
+  municipality_jis_code: 08217
+  municipality_name: 取手市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221700053
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立藤代紫水高等学校
+  short_name_canonical: 藤代紫水
+  address: 茨城県取手市紫水１－６６０
+  postal_code: '3001508'
+  municipality_jis_code: 08217
+  municipality_name: 取手市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221900015
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立牛久高等学校
+  short_name_canonical: 牛久
+  address: 茨城県牛久市岡見町２０８１－１
+  postal_code: '3001204'
+  municipality_jis_code: 08219
+  municipality_name: 牛久市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108221900024
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立牛久栄進高等学校
+  short_name_canonical: 牛久栄進
+  address: 茨城県牛久市東猯穴町８７６
+  postal_code: '3001201'
+  municipality_jis_code: 08219
+  municipality_name: 牛久市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222000012
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立筑波高等学校
+  short_name_canonical: 筑波
+  address: 茨城県つくば市北条４３８７
+  postal_code: '3004231'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222000021
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立竹園高等学校
+  short_name_canonical: 竹園
+  address: 茨城県つくば市竹園３丁目９番１号
+  postal_code: '3050032'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222000030
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立つくば工科高等学校
+  short_name_canonical: つくば工科
+  address: 茨城県つくば市谷田部１８１８
+  postal_code: '3050861'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2025-05-01'
+  reorganization_history:
+    status: closed
+    actual_event_date: 2025-03-31_or_mext_2025-05-01
+    event_type: reorganized_into
+    successor_codes:
+    - D108222000058
+    note: 令和5年4月1日に県立つくばサイエンス高等学校へ改編（つくば工科高校は文科省コード上2025-05-01属性情報廃止）。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108222000049
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立茎崎高等学校
+  short_name_canonical: 茎崎
+  address: 茨城県つくば市茎崎４４７－８
+  postal_code: '3001272'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222000058
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立つくばサイエンス高等学校
+  short_name_canonical: つくばサイエンス
+  address: 茨城県つくば市谷田部１８１８
+  postal_code: '3050861'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2023-05-01'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2023-04-01'
+    event_type: reorganized_from
+    predecessor_codes:
+    - D108222000030
+    note: 令和5年4月1日開校（県立つくば工科高等学校の改編）。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222100011
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立勝田高等学校
+  short_name_canonical: 勝田
+  address: 茨城県ひたちなか市足崎１４５８
+  postal_code: '3120003'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: null
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2026-05-01'
+  reorganization_history:
+    status: closed
+    actual_event_date: '2026-03-31'
+    event_type: transitioned_to_secondary_ed
+    successor_codes:
+    - D208222100010
+    note: 令和8年3月31日閉校。勝田中等教育学校の新設（令和3年4月1日）に伴う。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108222100020
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立勝田工業高等学校
+  short_name_canonical: 勝田工業
+  address: 茨城県ひたちなか市松戸町３－１０－１
+  postal_code: '3120016'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222100039
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立佐和高等学校
+  short_name_canonical: 佐和
+  address: 茨城県ひたちなか市稲田６３６－１
+  postal_code: '3120061'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222100048
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立那珂湊高等学校
+  short_name_canonical: 那珂湊
+  address: 茨城県ひたちなか市山ノ上町４－６
+  postal_code: '3111224'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222100057
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立海洋高等学校
+  short_name_canonical: 海洋
+  address: 茨城県ひたちなか市和田町３－１－２６
+  postal_code: '3111214'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222200010
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立鹿島高等学校
+  short_name_canonical: 鹿島
+  address: 茨城県鹿嶋市城山２－２－１９
+  postal_code: '3140038'
+  municipality_jis_code: 08222
+  municipality_name: 鹿嶋市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222200029
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立鹿島灘高等学校
+  short_name_canonical: 鹿島灘
+  address: 茨城県鹿嶋市志崎１２１
+  postal_code: '3112207'
+  municipality_jis_code: 08222
+  municipality_name: 鹿嶋市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222300019
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立潮来高等学校
+  short_name_canonical: 潮来
+  address: 茨城県潮来市須賀３０２５
+  postal_code: '3112448'
+  municipality_jis_code: 08223
+  municipality_name: 潮来市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222400018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立守谷高等学校
+  short_name_canonical: 守谷
+  address: 茨城県守谷市大木７０
+  postal_code: '3020107'
+  municipality_jis_code: 08224
+  municipality_name: 守谷市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222500017
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立小瀬高等学校
+  short_name_canonical: 小瀬
+  address: 茨城県常陸大宮市上小瀬１８８１
+  postal_code: '3192401'
+  municipality_jis_code: 08225
+  municipality_name: 常陸大宮市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222500026
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立常陸大宮高等学校
+  short_name_canonical: 常陸大宮
+  address: 茨城県常陸大宮市野中町３２５７番地２
+  postal_code: '3192255'
+  municipality_jis_code: 08225
+  municipality_name: 常陸大宮市
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222600016
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立水戸農業高等学校
+  short_name_canonical: 水戸農業
+  address: 茨城県那珂市東木倉９８３
+  postal_code: '3110114'
+  municipality_jis_code: 08226
+  municipality_name: 那珂市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  - part_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222600025
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立那珂高等学校
+  short_name_canonical: 那珂
+  address: 茨城県那珂市後台１７１０番地１
+  postal_code: '3110111'
+  municipality_jis_code: 08226
+  municipality_name: 那珂市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222700015
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立下館第一高等学校
+  short_name_canonical: 下館第一
+  address: 茨城県筑西市下中山５９０
+  postal_code: '3080825'
+  municipality_jis_code: 08227
+  municipality_name: 筑西市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222700024
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立下館第二高等学校
+  short_name_canonical: 下館第二
+  address: 茨城県筑西市岡芹１－３７
+  postal_code: '3080051'
+  municipality_jis_code: 08227
+  municipality_name: 筑西市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222700033
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立下館工業高等学校
+  short_name_canonical: 下館工業
+  address: 茨城県筑西市玉戸１３３６－１１１
+  postal_code: '3080847'
+  municipality_jis_code: 08227
+  municipality_name: 筑西市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222700042
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立明野高等学校
+  short_name_canonical: 明野
+  address: 茨城県筑西市倉持１１７６－１
+  postal_code: '3004515'
+  municipality_jis_code: 08227
+  municipality_name: 筑西市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: phasing_out
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: phasing_out
+    actual_event_date: 2025-04-01 (recruitment_stopped) / 2027-03-31 (planned_closure)
+    event_type: functional_integration_into
+    successor_codes:
+    - D108223100028
+    successor_note: 令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）
+    evidence_source_id: SRC-IBK-EDU-REFORM-II
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222800014
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立岩井高等学校
+  short_name_canonical: 岩井
+  address: 茨城県坂東市岩井４３１９－１
+  postal_code: '3060631'
+  municipality_jis_code: 08228
+  municipality_name: 坂東市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2022-05-01'
+  reorganization_history:
+    status: closed
+    actual_event_date: '2022-03-31'
+    event_type: merged_into
+    successor_codes:
+    - D108222800032
+    note: 令和4年3月31日閉校。坂東清風高等学校に統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108222800023
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立坂東総合高等学校
+  short_name_canonical: 坂東総合
+  address: 茨城県坂東市逆井２８３３－１１５
+  postal_code: '3060501'
+  municipality_jis_code: 08228
+  municipality_name: 坂東市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: closed
+  courses_in_fy2026_school_list: []
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: '2022-05-01'
+  reorganization_history:
+    status: closed
+    actual_event_date: '2022-03-31'
+    event_type: merged_into
+    successor_codes:
+    - D108222800032
+    note: 令和4年3月31日閉校。坂東清風高等学校に統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+- school_code: D108222800032
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立坂東清風高等学校
+  short_name_canonical: 坂東清風
+  address: 茨城県坂東市岩井４３１９－１
+  postal_code: '3060631'
+  municipality_jis_code: 08228
+  municipality_name: 坂東市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2022-04-01'
+    event_type: merged_from
+    predecessor_codes:
+    - D108222800014
+    - D108222800023
+    note: 岩井高校・坂東総合高校を統合。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108222900013
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立江戸崎総合高等学校
+  short_name_canonical: 江戸崎総合
+  address: 茨城県稲敷市江戸崎甲４７６－２
+  postal_code: '3000504'
+  municipality_jis_code: 08229
+  municipality_name: 稲敷市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223100019
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立岩瀬高等学校
+  short_name_canonical: 岩瀬
+  address: 茨城県桜川市岩瀬１５１１－１
+  postal_code: '3091294'
+  municipality_jis_code: 08231
+  municipality_name: 桜川市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - advanced_course
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223100028
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立真壁高等学校
+  short_name_canonical: 真壁
+  address: 茨城県桜川市真壁町飯塚２１０
+  postal_code: '3004417'
+  municipality_jis_code: 08231
+  municipality_name: 桜川市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2025-04-01'
+    event_type: functional_integration_receiver
+    predecessor_codes:
+    - D108222700042
+    note: 令和7年度より明野高等学校（筑西市）の特色ある教育活動を継承する機能統合先（原則として課程・学科改編を伴わない機能統合）。
+    evidence_source_id: SRC-IBK-EDU-REFORM-II
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223200018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立神栖高等学校
+  short_name_canonical: 神栖
+  address: 茨城県神栖市高浜１４６８
+  postal_code: '3140125'
+  municipality_jis_code: 08232
+  municipality_name: 神栖市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223200027
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立波崎高等学校
+  short_name_canonical: 波崎
+  address: 茨城県神栖市土合本町２－９９２８－１
+  postal_code: '3140343'
+  municipality_jis_code: 08232
+  municipality_name: 神栖市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223200036
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立波崎柳川高等学校
+  short_name_canonical: 波崎柳川
+  address: 茨城県神栖市柳川１６０３－１
+  postal_code: '3140252'
+  municipality_jis_code: 08232
+  municipality_name: 神栖市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223300017
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立玉造工業高等学校
+  short_name_canonical: 玉造工業
+  address: 茨城県行方市芹沢１５５２
+  postal_code: '3113501'
+  municipality_jis_code: 08233
+  municipality_name: 行方市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223300026
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立麻生高等学校
+  short_name_canonical: 麻生
+  address: 茨城県行方市麻生１８０６
+  postal_code: '3113832'
+  municipality_jis_code: 08233
+  municipality_name: 行方市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223400016
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立鉾田第一高等学校
+  short_name_canonical: 鉾田第一
+  address: 茨城県鉾田市鉾田１０９０－２
+  postal_code: '3111517'
+  municipality_jis_code: 08234
+  municipality_name: 鉾田市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223400025
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立鉾田第二高等学校
+  short_name_canonical: 鉾田第二
+  address: 茨城県鉾田市鉾田１１５８
+  postal_code: '3111517'
+  municipality_jis_code: 08234
+  municipality_name: 鉾田市
+  regions:
+    pref_5region: 鹿行地域
+    board_search_area_by_muni: 鹿行
+    board_search_area_observed: 鹿行
+    edu_office_jurisdiction: 鹿行教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223500015
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立伊奈高等学校
+  short_name_canonical: 伊奈
+  address: 茨城県つくばみらい市福田７１１
+  postal_code: '3002341'
+  municipality_jis_code: 08235
+  municipality_name: つくばみらい市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: 県南
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108223600014
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立中央高等学校
+  short_name_canonical: 中央
+  address: 茨城県小美玉市張星５００番地
+  postal_code: '3190133'
+  municipality_jis_code: 08236
+  municipality_name: 小美玉市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108230200013
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立茨城東高等学校
+  short_name_canonical: 茨城東
+  address: 茨城県東茨城郡茨城町小幡２５２４
+  postal_code: '3113157'
+  municipality_jis_code: 08302
+  municipality_name: 茨城町
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108230900016
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立大洗高等学校
+  short_name_canonical: 大洗
+  address: 茨城県東茨城郡大洗町大貫町２９０８
+  postal_code: '3111311'
+  municipality_jis_code: 08309
+  municipality_name: 大洗町
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108231000013
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 分校
+  official_name: 茨城県立水戸桜ノ牧高等学校常北校
+  short_name_canonical: 水戸桜ノ牧常北校
+  address: 茨城県東茨城郡城里町春園１６３４
+  postal_code: '3114306'
+  municipality_jis_code: 08310
+  municipality_name: 城里町
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108234100016
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立東海高等学校
+  short_name_canonical: 東海
+  address: 茨城県那珂郡東海村大字村松７７１－１
+  postal_code: '3191112'
+  municipality_jis_code: 08341
+  municipality_name: 東海村
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: 水戸
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108236400018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立大子清流高等学校
+  short_name_canonical: 大子清流
+  address: 茨城県久慈郡大子町大子２２４
+  postal_code: '3193526'
+  municipality_jis_code: 08364
+  municipality_name: 大子町
+  regions:
+    pref_5region: 県北地域
+    board_search_area_by_muni: 県北
+    board_search_area_observed: 県北
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108252100018
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立八千代高等学校
+  short_name_canonical: 八千代
+  address: 茨城県結城郡八千代町平塚４８２４－２
+  postal_code: '3003561'
+  municipality_jis_code: 08521
+  municipality_name: 八千代町
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D108254600019
+  school_type_code: D1
+  school_type_ja: 高等学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立境高等学校
+  short_name_canonical: 境
+  address: 茨城県猿島郡境町１７５
+  postal_code: '3060433'
+  municipality_jis_code: 08546
+  municipality_name: 境町
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: 県西
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - full_time
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D208220400011
+  school_type_code: D2
+  school_type_ja: 中等教育学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立古河中等教育学校
+  short_name_canonical: 古河中等教育学校
+  address: 茨城県古河市磯部８４６
+  postal_code: '3060225'
+  municipality_jis_code: 08204
+  municipality_name: 古河市
+  regions:
+    pref_5region: 県西地域
+    board_search_area_by_muni: 県西
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県西教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - secondary_education
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D208222000011
+  school_type_code: D2
+  school_type_ja: 中等教育学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立並木中等教育学校
+  short_name_canonical: 並木中等教育学校
+  address: 茨城県つくば市並木４－５－１
+  postal_code: '3050044'
+  municipality_jis_code: 08220
+  municipality_name: つくば市
+  regions:
+    pref_5region: 県南地域
+    board_search_area_by_muni: 県南
+    board_search_area_observed: null
+    edu_office_jurisdiction: 県南教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - secondary_education
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2020-12-22'
+  mext_attr_abolish_date: null
+  reorganization_history: null
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08
+- school_code: D208222100010
+  school_type_code: D2
+  school_type_ja: 中等教育学校
+  setter_raw: 公立
+  setter_verified_ja: 茨城県立
+  branch_type: 本校
+  official_name: 茨城県立勝田中等教育学校
+  short_name_canonical: 勝田中等教育学校
+  address: 茨城県ひたちなか市足崎１４５８
+  postal_code: '3120003'
+  municipality_jis_code: 08221
+  municipality_name: ひたちなか市
+  regions:
+    pref_5region: 県央地域
+    board_search_area_by_muni: 水戸
+    board_search_area_observed: null
+    edu_office_jurisdiction: 水戸教育事務所
+  status_fy2026: active
+  courses_in_fy2026_school_list:
+  - secondary_education
+  mext_code_presence_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+  mext_attr_set_date: '2021-05-27'
+  mext_attr_abolish_date: null
+  reorganization_history:
+    status: active
+    actual_event_date: '2021-04-01'
+    event_type: transitioned_from_high_school
+    predecessor_codes:
+    - D108222100011
+    note: 令和3年4月1日新設。勝田高校は令和8年3月31日閉校。
+    evidence_source_id: SRC-IBK-EDU-CHANGES
+  source_ids:
+  - SRC-MEXT-CODE-R04
+  - SRC-MEXT-CODE-R05
+  - SRC-MEXT-CODE-R06
+  - SRC-MEXT-CODE-R07
+  - SRC-MEXT-CODE-R08
+  - SRC-IBK-EDU-LIST-R08

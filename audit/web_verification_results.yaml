@@ -1,0 +1,704 @@
+schema_version: 0.2.0
+executed_at: '2026-12-17T13:38:06+09:00'
+executor: 草場まな (Mana Kusaba)
+verification_environment:
+  mode: direct_local_loopback_chromium
+  host: 127.0.0.1 (ephemeral port, shut down after run; zero external exposure)
+  viewports:
+    pc: 1440x900
+    mobile: 390x844 (DPR=2, touch)
+overall_status: ALL_PASS
+summary_flags:
+  console_errors: 0
+  page_errors: 0
+  failed_requests: 0
+  all_functional_tests_pass: true
+  pc_zero_horizontal_overflow: true
+  mobile_zero_horizontal_overflow: true
+  wcag_aa_contrast_violations_zero: true
+  svg_charts_all_accessible: true
+  tables_all_accessible: true
+  unnamed_controls_zero: true
+  heading_hierarchy_valid: true
+  png_metadata_embedded_and_verified: true
+runtime_errors:
+  console_errors: []
+  page_errors: []
+  failed_requests: []
+functional_tests:
+- test_id: FT-KEY-01
+  name: WAI-ARIA keyboard tab navigation (ArrowRight / End / Home)
+  passed: true
+  observed:
+    after_right: tab-schools
+    after_end: tab-provenance
+    after_home: tab-overview
+- test_id: FT-SCH-01
+  name: Schools reorg filter (17 incl. Makabe receiver), search (水戸第一), modal open,
+    Escape close & focus restore
+  passed: true
+  observed:
+    reorg_summary: 該当：17 / 102 コード
+    mito_summary: 該当：1 / 102 コード
+    modal_title: 茨城県立水戸第一高等学校
+    modal_closed: true
+    focus_restored_code: D108220100015
+- test_id: FT-REG-01
+  name: 3-scheme regional switch shifts Hitachiomiya & Daigo (2 schools, 198 entrants
+    in FY2026 FT) between 県北 and 水戸
+  passed: true
+  observed:
+    pref_5region_row0: 県北地域 | 13 | 2,040 | 1,356 | 1,418 | 1,418 | 9.6% | 69.5%
+    edu_office_row0_mito: 水戸教育事務所 | 22 | 4,250 | 3,904 | 3,563 | 3,560 | 24.1% | 83.8%
+    edu_office_row1_kenhoku: 県北教育事務所 | 10 | 1,760 | 1,262 | 1,322 | 1,322 | 9.0% |
+      75.1%
+- test_id: FT-AUD01-01
+  name: AUD-01 Chikusei municipal cohort note displays Akeno->Makabe functional integration
+    with source ID and no Shimodate2 misstatement
+  passed: true
+  observed:
+    chikusei_row_text: '筑西市 | 県西地域 | 697 | 686 | 673 | -24 | 96.6% | 標準注記付き比較可
+
+      筑西市：茨城県立明野高等学校：令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）［出典:
+      SRC-IBK-EDU-REFORM-II］'
+- test_id: FT-DYN-01
+  name: Dynamics setter switch & explicit PT G3->G4 withheld badge
+  passed: true
+  observed:
+    pt_withheld_visible: true
+    private_caption: 全日制本科 疑似コホート（茨城県・私立・全日制本科（参考）・毎年5月1日現在・第29表）
+- test_id: FT-DST-01
+  name: Destinations series switch (5yr pref / 4yr setter=8 rows / regional=5 rows)
+    & R1/R2 separation
+  passed: true
+  observed:
+    setter_rows: 8
+    regional_rows: 5
+    r1r2_separated: true
+- test_id: FT-PRV-01
+  name: Provenance source search filters both July & August R7 errata (2 rows)
+  passed: true
+  observed:
+    errata_matching_rows: 2
+- test_id: FT-AUD02-01
+  name: AUD-02 Overview dropout KPI source_id (SRC-ESTAT-DROPOUT-R07) clicks through
+    to exact 1 registry row with e-Stat primary URL
+  passed: true
+  observed:
+    traced_rows: 1
+    traced_href: https://www.e-stat.go.jp/stat-search/files?stat_infid=000040534308
+    traced_text: 'SRC-ESTAT-DROPOUT-R07 | 児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（令和7年度）表6-8・表6-9
+      都道府県別中途退学者数・事由別（国公私立高等学校）
+
+      表6-8 (statInfId=000040534308) および 表6-9 (statInfId=000040534310)、'
+a11y_pc_by_view:
+  overview:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 1
+    tables_all_accessible: true
+    interactive_count: 12
+    unnamed_controls: []
+    contrast_checked_elements: 84
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  schools:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 1
+    tables_all_accessible: true
+    interactive_count: 116
+    unnamed_controls: []
+    contrast_checked_elements: 969
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  regions:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 1
+    svg_all_accessible: true
+    visible_tables: 2
+    tables_all_accessible: true
+    interactive_count: 14
+    unnamed_controls: []
+    contrast_checked_elements: 447
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  dynamics:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 2
+    svg_all_accessible: true
+    visible_tables: 5
+    tables_all_accessible: true
+    interactive_count: 11
+    unnamed_controls: []
+    contrast_checked_elements: 499
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  destinations:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 1
+    svg_all_accessible: true
+    visible_tables: 3
+    tables_all_accessible: true
+    interactive_count: 11
+    unnamed_controls: []
+    contrast_checked_elements: 460
+    min_contrast_ratio: 7.44
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  provenance:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 3
+    tables_all_accessible: true
+    interactive_count: 44
+    unnamed_controls: []
+    contrast_checked_elements: 272
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+a11y_mobile_by_view:
+  overview:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 1
+    tables_all_accessible: true
+    interactive_count: 12
+    unnamed_controls: []
+    contrast_checked_elements: 84
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  schools:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 1
+    tables_all_accessible: true
+    interactive_count: 116
+    unnamed_controls: []
+    contrast_checked_elements: 969
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  regions:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 1
+    svg_all_accessible: true
+    visible_tables: 2
+    tables_all_accessible: true
+    interactive_count: 14
+    unnamed_controls: []
+    contrast_checked_elements: 447
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  dynamics:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 2
+    svg_all_accessible: true
+    visible_tables: 5
+    tables_all_accessible: true
+    interactive_count: 11
+    unnamed_controls: []
+    contrast_checked_elements: 499
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  destinations:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 1
+    svg_all_accessible: true
+    visible_tables: 3
+    tables_all_accessible: true
+    interactive_count: 11
+    unnamed_controls: []
+    contrast_checked_elements: 460
+    min_contrast_ratio: 7.44
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+  provenance:
+    landmarks:
+      header: 1
+      nav: 1
+      main: 1
+      footer: 1
+      skip_link: true
+      lang_attr: ja
+    h1_count: 1
+    heading_skips: []
+    visible_chart_svgs: 0
+    svg_all_accessible: true
+    visible_tables: 3
+    tables_all_accessible: true
+    interactive_count: 44
+    unnamed_controls: []
+    contrast_checked_elements: 272
+    min_contrast_ratio: 7.29
+    low_contrast_violations: []
+    horizontal_overflow_px: 0
+screenshots_with_verified_metadata:
+- file: audit/screenshots/pc_01_overview.png
+  width: 1440
+  height: 3142
+  size_bytes: 924376
+  sha256: 55cfb058ad108a3e38e143ed04e2711a6959429e18c700d7bbb1c3e1eac80318
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_02_schools.png
+  width: 1440
+  height: 8081
+  size_bytes: 1914087
+  sha256: 30930f03e70eca06ebd2832d031e2a78b9726f0a207a3d333c1d9a65c7369895
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_03_regions.png
+  width: 1440
+  height: 4348
+  size_bytes: 923658
+  sha256: 915bbaf52f782b246daee96dcb810f71648468c879e9b7a1f16e6a15ae6b4e6e
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_04_dynamics.png
+  width: 1440
+  height: 6414
+  size_bytes: 1425640
+  sha256: eba94ad7aef47bccfde8cf58e283daa0f989f1feec71b150bcc014f43f301d45
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_05_destinations.png
+  width: 1440
+  height: 4150
+  size_bytes: 989387
+  sha256: 948ac5ce7468d113127191023df483fd29b630d5be1e39158cc8aecfd230c423
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_06_provenance.png
+  width: 1440
+  height: 5638
+  size_bytes: 1952733
+  sha256: b47303a5771541e7c304a2641b03dbbabf47c13c7e06bd47aab098cf755517ee
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_02b_school_modal_mito1.png
+  width: 1440
+  height: 900
+  size_bytes: 256784
+  sha256: 32c4845a762b41523825d575866e477d127ea049f8edfe0db2a44dae4302c7c5
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_04b_chikusei_reorg_note.png
+  width: 1440
+  height: 900
+  size_bytes: 186683
+  sha256: 05685dfd22dba3a00febb88c316a6bd7fc9327f096a911791ba66f892ea6216e
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/pc_06b_source_trace_dropout_r07.png
+  width: 1440
+  height: 900
+  size_bytes: 244435
+  sha256: 935f2bad73bb8a63854f90355afac426e35cf3959b902e0a07f0dcd64f9b3ce7
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/mobile_01_overview.png
+  width: 780
+  height: 1688
+  size_bytes: 290005
+  sha256: 9f3b36383b7e34f0360e1c09aa03f1196bdef2c349611080754329adb9d4e8ef
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/mobile_02_schools.png
+  width: 780
+  height: 1688
+  size_bytes: 279972
+  sha256: 10e704fd7f95a2adc1128d8528b6707612af4751f3ba57b11410a69ad93b2dca
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/mobile_04_dynamics.png
+  width: 780
+  height: 1688
+  size_bytes: 300335
+  sha256: ec0f9bea51d2c1518ae216c83596278bc28c8baa32d08d04f49d93425a4f6bb2
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+- file: audit/screenshots/mobile_05_destinations.png
+  width: 780
+  height: 1688
+  size_bytes: 313644
+  sha256: 312465a412a1b0ad3836b1751dd74b30eaf51a3e256ab46629fa87a89589fda6
+  pixel_identical_after_metadata_embed: true
+  png_crc_errors: []
+  itxt_keywords_extracted:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  xmp_embedded_and_extracted: true
+  pil_readable_keys:
+  - Author
+  - Comment
+  - Creation Time
+  - Description
+  - Software
+  - Source
+  - Title
+  - XML:com.adobe.xmp
+  - xmp
+  exiftool_verified: null
+explicitly_unverified_items:
+- 実機スクリーンリーダー（macOS VoiceOver / Windows NVDA / iOS VoiceOver）による人間主体の読み上げ聴取テスト（ヘッドレスLinuxサンドボックスのため未実施）
+- 実機iPhone/Androidタッチ端末の指先操作・ピンチ拡大テスト（390x844 Chromiumモバイルエミュレーションで代替確認）
+- 外部公開環境（GitHub Pages等）でのHTTPS配信・キャッシュ挙動（オーナー最終承認前の外部公開禁止規定により未実施）

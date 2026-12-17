@@ -1,0 +1,150 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "scripts/generate_outputs.py",
+  "yaml_masters": {
+    "sources/source_registry.yaml": {
+      "sha256": "372990547b62ecebfdee6de7153aa2283f5cdcd5c0b8e26c9a9c64f5d8ae4c1b",
+      "bytes": 51352
+    },
+    "data/master/classifications.yaml": {
+      "sha256": "466be91dac4dc3459dfbf3079e93673c414758f5302be5cf59b22fb0e622d123",
+      "bytes": 7934
+    },
+    "data/master/coverage_matrix.yaml": {
+      "sha256": "5f2fcdffbef96991c95619aa47e233e12b4350842005a2675c8fac8bb076bec9",
+      "bytes": 3678
+    },
+    "data/master/pref_dropout_r03_r07.yaml": {
+      "sha256": "10dff4c251715b5a6d842867084b5bc4c84a824f86f3d325b1f6e1bffd2397a7",
+      "bytes": 14696
+    },
+    "data/master/pref_school_basic_survey_r04_r08.yaml": {
+      "sha256": "9a6d18deb3d386b1ec6c462763f0485a989603468af069951dfd10072801d613",
+      "bytes": 1259688
+    },
+    "data/master/pseudo_cohort_readiness.yaml": {
+      "sha256": "57d885edee2753c27fc668c2cb56196ecffe796beb2b9fbc576d675835b91232",
+      "bytes": 4141
+    },
+    "data/master/regions.yaml": {
+      "sha256": "9f879f22e2daa4a1cbc68b33c8585831446e2018c398fb323e0352e73d89f10f",
+      "bytes": 8284
+    },
+    "data/master/school_admissions_r04_r08.yaml": {
+      "sha256": "a53e8e00507c92a15f219bd465610f174f28f8b69d0c11987403c56a21853540",
+      "bytes": 1503740
+    },
+    "data/master/school_enrollment_r08.yaml": {
+      "sha256": "3832234cb4d0088ed4ae68b7308898089789964d734a7cdd0897aa20c577eab8",
+      "bytes": 160604
+    },
+    "data/master/schools.yaml": {
+      "sha256": "60a8d2c96ab7c2b0053629c9f3ca8a3e31dc95c36b5b1c372266ebc1eb836a12",
+      "bytes": 102541
+    }
+  },
+  "generated_json": {
+    "data/generated/json/classifications.json": {
+      "sha256": "9c2d97b9ba23210c061fdfcf108898cb4f5941763fce17b400a54a42c2fd2954",
+      "bytes": 10191
+    },
+    "data/generated/json/coverage_matrix.json": {
+      "sha256": "ea27dfb39e34d9728a6a64159bbdc8ea4a1130f5635d291936d146e45b3bc397",
+      "bytes": 4253
+    },
+    "data/generated/json/pref_dropout_r03_r07.json": {
+      "sha256": "d5dd39788f034130c1424f7e98c92cf19a99505aea18d6a7cb3ef00fe014771f",
+      "bytes": 20633
+    },
+    "data/generated/json/pref_school_basic_survey_r04_r08.json": {
+      "sha256": "30844ab42e69497c9cf530f90c36e42acaac298516845c951ee083a05f75a0a8",
+      "bytes": 1815649
+    },
+    "data/generated/json/pseudo_cohort_readiness.json": {
+      "sha256": "3f9361aa59ebdd2aca035499f1a4d55fe1854f8a63097b4ef056cf278bcd3073",
+      "bytes": 4721
+    },
+    "data/generated/json/regions.json": {
+      "sha256": "77ac5300f748bc1fd1eb15aedacabcfd63869f563c0fc0069538849519acb36f",
+      "bytes": 11318
+    },
+    "data/generated/json/school_admissions_r04_r08.json": {
+      "sha256": "6dfeb5c108a2c2ce92d10c07695d16462d268ddb60b49818bf66c08818cebcd8",
+      "bytes": 2203542
+    },
+    "data/generated/json/school_enrollment_r08.json": {
+      "sha256": "0fb6de6a98bb08f09811d7ebdcd426ca7f80493ab516bcb0b51e73503d42f233",
+      "bytes": 221982
+    },
+    "data/generated/json/schools.json": {
+      "sha256": "9fc17a8be63aa43459e883636000b76647df724d144d9d9735807c79a9bbd8c3",
+      "bytes": 136561
+    },
+    "data/generated/json/source_registry.json": {
+      "sha256": "4517a95fcc3afc9b3914f633a735e9a5a609d328d86efa8bdddbdbdf963e251c",
+      "bytes": 58521
+    }
+  },
+  "generated_csv": {
+    "data/generated/csv/coverage_matrix.csv": {
+      "sha256": "e27cfe1fbf65646acd51e5bd8364c8aa5c10a2f8c5d8f62e1f6378a73f1c60f5",
+      "bytes": 2606,
+      "rows": 6
+    },
+    "data/generated/csv/pref_admissions_table28_r04_r07.csv": {
+      "sha256": "5013fbe6b827b7c60e0255034666f809c060d458c0d3c6df93379b9a3827e644",
+      "bytes": 56522,
+      "rows": 188
+    },
+    "data/generated/csv/pref_dropout_r03_r07.csv": {
+      "sha256": "0bec53f4807e77508893c5e355c5ac5394645b6741fca545f518f02441aa6952",
+      "bytes": 3665,
+      "rows": 5
+    },
+    "data/generated/csv/pref_grade_enrollment_full_time_table29_r04_r07.csv": {
+      "sha256": "8943f97c820206019ebeef279c66e11e9df6706bfda85b731ee577170f2d73ae",
+      "bytes": 61074,
+      "rows": 188
+    },
+    "data/generated/csv/pref_grade_enrollment_part_time_table30_r04_r07.csv": {
+      "sha256": "a607994ff96296164ad649366061b1e41d9debf650ad0baa90961a040b267d0e",
+      "bytes": 49746,
+      "rows": 188
+    },
+    "data/generated/csv/pref_graduate_destinations_r04_r07.csv": {
+      "sha256": "b8e74ff8925f747a40fbf84df7e862d366256d9370b73302d86fd9ec55ccec6a",
+      "bytes": 99494,
+      "rows": 188
+    },
+    "data/generated/csv/pref_graduate_destinations_r08_confirmed.csv": {
+      "sha256": "efcadfc85f8cea2170f9b06e0eecfdba311d0acaf68b969880f27ecd54686691",
+      "bytes": 1681,
+      "rows": 1
+    },
+    "data/generated/csv/regions_municipalities.csv": {
+      "sha256": "4d9f2092a994aaf0c8c5c41b9c233a38ee3e9e2bebb8a893d80fc047ff7d1969",
+      "bytes": 2723,
+      "rows": 44
+    },
+    "data/generated/csv/school_admissions_r04_r08.csv": {
+      "sha256": "79a17f8398e28aaec061590baaf42362a3b410b001f613de56b57686bca83bcf",
+      "bytes": 429901,
+      "rows": 857
+    },
+    "data/generated/csv/school_enrollment_r08.csv": {
+      "sha256": "49b3d82b41895ecf9518611e6a071ca16332ee7837fc7d2c456faeb1a0633faa",
+      "bytes": 82198,
+      "rows": 222
+    },
+    "data/generated/csv/schools.csv": {
+      "sha256": "06fa733367ba2b4a1a5b2d2e9cf37ebae5be8e5bad6b5e0407b59a96809937d9",
+      "bytes": 39064,
+      "rows": 102
+    },
+    "data/generated/csv/source_registry.csv": {
+      "sha256": "8230dced19772eaee575feb8db02137f8c54b1ce2886707823630984a228f887",
+      "bytes": 27508,
+      "rows": 35
+    }
+  }
+}

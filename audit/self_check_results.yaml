@@ -1,0 +1,408 @@
+schema_version: 0.2.0
+executed_at: '2026-12-17T13:47:31+09:00'
+executor: 草場まな (Mana Kusaba)
+gate: v0.2 End-to-End Self-Check (YAML Masters + Derived Statistics + Pre-Publication
+  Static Web)
+overall_status: ALL_PASS
+summary:
+  total_checks: 31
+  passed: 31
+  failed: 0
+failures: []
+checks:
+- check_id: CHK-SCHEMA-01
+  category: schema_validation
+  status: PASS
+  summary: source_registry.yaml passed source_registry.schema.json
+- check_id: CHK-SCHEMA-02
+  category: schema_validation
+  status: PASS
+  summary: regions.yaml passed regions.schema.json
+- check_id: CHK-SCHEMA-03
+  category: schema_validation
+  status: PASS
+  summary: schools.yaml passed schools.schema.json
+- check_id: CHK-SCHEMA-04
+  category: schema_validation
+  status: PASS
+  summary: school_admissions_r04_r08.yaml passed school_admissions.schema.json
+- check_id: CHK-SCHEMA-05
+  category: schema_validation
+  status: PASS
+  summary: school_enrollment_r08.yaml passed school_enrollment_r08.schema.json
+- check_id: CHK-SCHEMA-06
+  category: schema_validation
+  status: PASS
+  summary: pref_school_basic_survey_r04_r08.yaml passed pref_school_basic_survey.schema.json
+- check_id: CHK-SCHEMA-07
+  category: schema_validation
+  status: PASS
+  summary: pref_dropout_r03_r07.yaml passed pref_dropout.schema.json
+- check_id: CHK-ID-01
+  category: uniqueness
+  status: PASS
+  summary: source_registry has 35 unique source_ids (duplicates=0)
+  details:
+    duplicates: []
+- check_id: CHK-ID-02
+  category: uniqueness
+  status: PASS
+  summary: regions has exactly 44 unique Ibaraki municipalities
+- check_id: CHK-ID-03
+  category: uniqueness
+  status: PASS
+  summary: schools.yaml has 102 unique MEXT 13-digit school codes (duplicates=0)
+- check_id: CHK-ID-04
+  category: uniqueness
+  status: PASS
+  summary: school_admissions_r04_r08 has 857 unique record_ids (duplicates=0)
+- check_id: CHK-ID-05
+  category: uniqueness
+  status: PASS
+  summary: school_enrollment_r08 has 222 unique record_ids (duplicates=0)
+- check_id: CHK-REF-01
+  category: referential_integrity
+  status: PASS
+  summary: All foreign keys valid (bad_school=0, bad_source=0, bad_muni=0)
+  details:
+    bad_school: []
+    bad_source: []
+    bad_muni: []
+- check_id: CHK-REG-01
+  category: regional_classification
+  status: PASS
+  summary: Board search area empirical observation matches municipality-derived pref_5region
+    boundary for all 92 observed schools (mismatches=0)
+  details:
+    observed_schools: 92
+    mismatches: []
+- check_id: CHK-ARITH-ADM-01
+  category: arithmetic_reconciliation
+  status: PASS
+  summary: All 5 years (FY2022-FY2026) FT & PT admissions reconcile 100% with official
+    p11/p12 and p6 totals (2 documented official PT passers discrepancies preserved;
+    0 unclassified depts)
+  details:
+    issues: []
+    yearly_summary:
+      2022:
+        full_time:
+          records: 154
+          capacity: 17750
+          passers_p11_p12: 16367
+          passers_p6: 16367
+          actual_entrants: 16359
+        part_time:
+          records: 20
+          capacity: 920
+          passers_p11_p12: 455
+          passers_p6: 455
+          actual_entrants: 453
+      2023:
+        full_time:
+          records: 150
+          capacity: 17710
+          passers_p11_p12: 15951
+          passers_p6: 15951
+          actual_entrants: 15945
+        part_time:
+          records: 22
+          capacity: 1000
+          passers_p11_p12: 499
+          passers_p6: 500
+          actual_entrants: 496
+      2024:
+        full_time:
+          records: 149
+          capacity: 17470
+          passers_p11_p12: 15851
+          passers_p6: 15851
+          actual_entrants: 15838
+        part_time:
+          records: 22
+          capacity: 1000
+          passers_p11_p12: 540
+          passers_p6: 540
+          actual_entrants: 536
+      2025:
+        full_time:
+          records: 149
+          capacity: 17230
+          passers_p11_p12: 15708
+          passers_p6: 15708
+          actual_entrants: 15701
+        part_time:
+          records: 21
+          capacity: 960
+          passers_p11_p12: 482
+          passers_p6: 484
+          actual_entrants: 483
+      2026:
+        full_time:
+          records: 149
+          capacity: 17150
+          passers_p11_p12: 14753
+          passers_p6: 14753
+          actual_entrants: 14741
+        part_time:
+          records: 21
+          capacity: 960
+          passers_p11_p12: 413
+          passers_p6: 413
+          actual_entrants: 410
+- check_id: CHK-ARITH-ENR-01
+  category: arithmetic_reconciliation
+  status: PASS
+  summary: R8 (2026-05-01) enrollment reconciles 100% across FT (44,978), PT (1,386),
+    correspondence (923), advanced (64), and secondary ed (1,188/1,144) with zero
+    double-counting
+  details:
+    issues: []
+    summary:
+      full_time:
+        schools: 86
+        leaf_depts: 167
+        students: 44978
+        classes: 1267
+      part_time:
+        schools: 13
+        leaf_depts: 13
+        students: 1386
+        classes: 99
+      correspondence_students: 923
+      advanced_course_students: 64
+      secondary_ed_lower_upper:
+      - 1188
+      - 1144
+- check_id: CHK-ARITH-PBS-01
+  category: arithmetic_reconciliation
+  status: PASS
+  summary: Pref School Basic Survey Tables 28/29/30/50-51 (752 records, FY2022-FY2025)
+    + R8 confirmed (21,756 grads) reconcile 100% across public+private, 44 municipalities,
+    sex, grades, and exclusive A-G destinations
+  details:
+    issues: []
+    r8_confirmed_total: 21756
+    r8_exclusive_sum: 21756
+- check_id: CHK-CROSS-01
+  category: cross_source_reconciliation
+  status: PASS
+  summary: Board Admissions (FT+PT) capacity matches Statistics Division Table 28
+    Public capacity with 0 diff across all 4 overlapping years (FY2022-FY2025); April
+    vs May-1 entrant diffs (+2, -6, -1, +1) documented without conflation
+  details:
+    2022:
+      board_admissions_capacity_ft_plus_pt: 18670
+      stat_table28_public_capacity: 18670
+      capacity_diff: 0
+      board_admissions_actual_entrants_apr: 16812
+      stat_table28_public_entrants_may1: 16814
+      entrants_date_definition_diff: 2
+    2023:
+      board_admissions_capacity_ft_plus_pt: 18710
+      stat_table28_public_capacity: 18710
+      capacity_diff: 0
+      board_admissions_actual_entrants_apr: 16441
+      stat_table28_public_entrants_may1: 16435
+      entrants_date_definition_diff: -6
+    2024:
+      board_admissions_capacity_ft_plus_pt: 18470
+      stat_table28_public_capacity: 18470
+      capacity_diff: 0
+      board_admissions_actual_entrants_apr: 16374
+      stat_table28_public_entrants_may1: 16373
+      entrants_date_definition_diff: -1
+    2025:
+      board_admissions_capacity_ft_plus_pt: 18190
+      stat_table28_public_capacity: 18190
+      capacity_diff: 0
+      board_admissions_actual_entrants_apr: 16184
+      stat_table28_public_entrants_may1: 16185
+      entrants_date_definition_diff: 1
+- check_id: CHK-ARITH-DRP-01
+  category: arithmetic_reconciliation
+  status: PASS
+  summary: MEXT e-Stat Ibaraki dropout totals, rates, and reason breakdowns reconcile
+    100% across all 5 years (FY2021-FY2025)
+  details:
+    issues: []
+    summary:
+      2021:
+        enrolled_apr1: 91465
+        dropouts: 1169
+        rate_pct: 1.3
+        reasons_sum: 1169
+      2022:
+        enrolled_apr1: 95010
+        dropouts: 1679
+        rate_pct: 1.8
+        reasons_sum: 1679
+      2023:
+        enrolled_apr1: 99727
+        dropouts: 1836
+        rate_pct: 1.8
+        reasons_sum: 1836
+      2024:
+        enrolled_apr1: 104630
+        dropouts: 1849
+        rate_pct: 1.8
+        reasons_sum: 1849
+      2025:
+        enrolled_apr1: 105850
+        dropouts: 1911
+        rate_pct: 1.8
+        reasons_sum: 1911
+- check_id: CHK-STATUS-01
+  category: value_status_discipline
+  status: PASS
+  summary: 'All 23250 observation cells strictly separate observed / zero / zero_or_not_applicable
+    / missing / not_applicable; R7 Table 33 #REF! preserved as known source_error'
+  details:
+    status_distribution:
+      observed: 15502
+      zero_or_not_applicable: 1937
+      zero: 5566
+      not_applicable: 245
+    violations: []
+- check_id: CHK-COHORT-01
+  category: pseudo_cohort_readiness
+  status: PASS
+  summary: Pseudo-cohort May-1 observed grids match Table 29 (FT grades 1-3) and Table
+    30 (PT grades 1-4) 100%, with unpublished FY2026 cells kept null and non-conflation
+    prohibitions explicitly encoded
+  details:
+    issues: []
+- check_id: CHK-REPRO-01
+  category: reproducibility
+  status: PASS
+  summary: Two independent runs of scripts/generate_outputs.py from YAML masters produced
+    100% byte-identical SHA-256 hashes across 10 JSON and 12 CSV files
+  details:
+    json_count: 10
+    csv_count: 12
+- check_id: CHK-DERIVED-01
+  category: derived_statistics
+  status: PASS
+  summary: All 3 official regional schemes sum identically to prefecture admissions
+    totals across FY2022-FY2026 (FT & PT), with Hitachiomiya/Daigo boundary diff quantified
+  details:
+    issues: []
+    boundary_diff_2026_ft:
+      fiscal_year: 2026
+      course: full_time
+      affected_municipalities:
+      - 常陸大宮市 (08225)
+      - 大子町 (08364)
+      pref_5region_and_board_area: 県北
+      edu_office_jurisdiction: 水戸（教育事務所管内のみ水戸管内に所属）
+      school_count: 3
+      recruitment_capacity: 280
+      actual_entrants: 96
+- check_id: CHK-DERIVED-02
+  category: derived_statistics
+  status: PASS
+  summary: Derived pseudo-cohorts strictly verify explicit key presence, separate
+    null enforcement for PT net_change_g3_to_g4 and level_g4_vs_g1_pct, reject forbidden
+    G4 keys, and keep unpublished FY2026 G3 null
+  details:
+    issues: []
+    required_pt_keys:
+    - entry_cohort_fy
+    - course
+    - entity_level
+    - entity_id
+    - g1_may1
+    - g2_may1
+    - g3_may1
+    - g4_may1
+    - net_change_g3_to_g4
+    - level_g4_vs_g1_pct
+    - g3_to_g4_status
+    - warning
+    allowed_pt_g4_keys:
+    - g3_to_g4_status
+    - g4_may1
+    - level_g4_vs_g1_pct
+    - net_change_g3_to_g4
+- check_id: CHK-DERIVED-03
+  category: derived_statistics
+  status: PASS
+  summary: Derived graduate destinations keep A-G strictly exclusive (sum==total)
+    and match official employment ratios via (E1+E2+R1+R2)/grads within 0.1%
+  details:
+    issues: []
+- check_id: CHK-DERIVED-04
+  category: derived_statistics
+  status: PASS
+  summary: Municipal public+private mixing detection objectively flagged 12 municipalities
+    with positive private capacity diff in FY2025
+  details:
+    flagged_municipalities_fy2025:
+    - かすみがうら市
+    - つくば市
+    - 取手市
+    - 土浦市
+    - 日立市
+    - 桜川市
+    - 水戸市
+    - 牛久市
+    - 石岡市
+    - 阿見町
+    - 鹿嶋市
+    - 龍ケ崎市
+- check_id: CHK-DERIVED-05
+  category: derived_statistics
+  status: PASS
+  summary: Derived 102 school profiles R8 enrollment totals reconcile 100% (FT=44978,
+    PT=1386, corr=923, adv=64, D2_upper=1144)
+  details:
+    ft: 44978
+    pt: 1386
+    correspondence: 923
+    advanced: 64
+    d2_upper: 1144
+- check_id: CHK-SITE-01
+  category: site_integrity
+  status: PASS
+  summary: Static Web site bundle contains all required datasets (35 sources, 102
+    schools) with zero raw local file path leaks
+  details:
+    issues: []
+    bundle_bytes: 2025285
+- check_id: CHK-REORG-01
+  category: reorganization_integrity
+  status: PASS
+  summary: Master reorganization links are bidirectional and all derived/Web municipal
+    reorganization notes reference strictly master-linked schools with accurate functional
+    integration wording
+  details:
+    issues: []
+- check_id: CHK-SRC-REF-02
+  category: referential_integrity
+  status: PASS
+  summary: All structured source_id keys (9239) and SRC-* text tokens across 58 data/
+    and site/ files resolve to registered sources
+  details:
+    issues: []
+    scanned_directories:
+    - data/master
+    - data/generated
+    - data/derived
+    - site
+    excluded_directories_and_reason:
+      scripts/: Contains dynamic f-string prefixes (e.g., f'SRC-ESTAT-DROPOUT-{rc}')
+        rather than literal runtime references.
+      audit/, docs/, logs/: Audit reports and change logs may intentionally quote
+        historical invalid IDs as illustrative examples.
+    files_scanned: 58
+    structured_refs_checked: 9239
+    regex_refs_checked: 295
+- check_id: CHK-REPRO-02
+  category: reproducibility
+  status: PASS
+  summary: Two independent runs of build_statistics.py (7 JSON, 13 CSV) and build_site.py
+    produced 100% byte-identical SHA-256 hashes
+  details:
+    derived_json: 7
+    derived_csv: 13
+    bundle_sha256: 137285105486f19bf2493612dcdfe00ccf6a273104d8872b84fe48ebc9aec5eb

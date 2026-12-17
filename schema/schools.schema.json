@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schools.schema.json",
+  "title": "Ibaraki Prefectural High Schools and Secondary Education Schools Master",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "scope_note", "counts", "schools"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "scope_note": { "type": "string" },
+    "counts": {
+      "type": "object",
+      "required": ["total_codes_fy2022_fy2026", "active_d1_high_schools_fy2026", "active_d2_secondary_ed_fy2026", "abolished_codes_by_fy2026"]
+    },
+    "schools": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "school_code", "school_type_code", "school_type_ja", "setter_raw",
+          "setter_verified_ja", "official_name", "short_name_canonical",
+          "municipality_jis_code", "municipality_name", "regions",
+          "status_fy2026", "mext_code_presence_years", "source_ids"
+        ],
+        "properties": {
+          "school_code": { "type": "string", "pattern": "^D[12]082\\d{8}$" },
+          "school_type_code": { "enum": ["D1", "D2"] },
+          "setter_raw": { "const": "公立" },
+          "setter_verified_ja": { "const": "茨城県立" },
+          "municipality_jis_code": { "type": "string", "pattern": "^08\\d{3}$" },
+          "regions": {
+            "type": "object",
+            "required": ["pref_5region", "board_search_area_by_muni", "edu_office_jurisdiction"]
+          },
+          "status_fy2026": {
+            "enum": ["active", "closed", "phasing_out", "active_part_time_phasing_out", "active_campus_partnership"]
+          },
+          "mext_code_presence_years": { "type": "array", "items": { "type": "integer" } },
+          "source_ids": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^SRC-" } }
+        }
+      }
+    }
+  }
+}

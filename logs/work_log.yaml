@@ -1,0 +1,173 @@
+project:
+  name: 茨城県高等学校在学動態・進路統計データベース
+  english_name: Ibaraki High School Enrollment Dynamics and Graduate Destination Database
+  spec_version: "v0.2"
+  owner: 小松崎浩司
+  pm: 高橋さやか
+  builder: 草場まな
+  auditor: 結城つむぎ
+  repository_candidate: ibaraki-high-school-statistics
+  task_id: 7vipH8scqjQ1dPT2HqkE7E
+  current_gate: "STOPPED_BEFORE_EXTERNAL_PUBLICATION (v0.2.1 Phase 2 Audit Interim Findings AUD-01..03 Fixed; Phase 2 Independent Audit Still Ongoing; Owner Final Approval Pending)"
+
+tracking:
+  started_at: "2026-12-17T09:36:10+09:00"
+  phase5_completed_at: "2026-12-17T10:33:00+09:00"
+  v02_instruction_received_at: "2026-12-17T10:42:34+09:00"
+  v02_prepub_completed_at: "2026-12-17T11:15:00+09:00"
+  v021_audit_fix_started_at: "2026-12-17T13:26:22+09:00"
+  v021_audit_fix_completed_at: "2026-12-17T13:50:00+09:00"
+  elapsed_total_minutes: 254
+  elapsed_autonomous_work_minutes_approx: 96
+  human_interventions_count: 6
+  human_intervention_time_minutes: null
+  human_intervention_time_note: "オーナー側の操作・閲覧時間はサンドボックス側から計測不可のため不明（null）として記録。"
+  human_interventions:
+    - at: "2026-12-17T09:36:10+09:00"
+      type: execution_request
+      summary: プロジェクト基本仕様書・遂行指示書(v0.1)に基づく作業開始依頼
+    - at: "2026-12-17T09:54:09+09:00"
+      type: file_delivery
+      summary: プロジェクト共有フォルダへ基本仕様書・遂行指示書を配置し、つむぎさん向け独立監査指示書を添付共有
+    - at: "2026-12-17T09:55:54+09:00"
+      type: clarification
+      summary: 独立監査指示書がつむぎさんへ渡す予定の文書の情報共有であることを明示
+    - at: "2026-12-17T10:42:34+09:00"
+      type: spec_revision_and_continue
+      summary: 仕様書v0.2(3文書)共有。監査前停止解除・統計処理と公開前Web完成案まで一気通貫続行、PM向け工程1〜5スナップショットZIP納品、確認候補2点精査、外部公開前ハードストップを指示
+    - at: "2026-12-17T13:20:00+09:00"
+      type: audit_interim_fix_request
+      summary: 結城つむぎ第二次独立監査途中報告（AUD-01〜AUD-03）対応・修正前保全・再監査用資料整備・公開前停止維持を指示
+    - at: "2026-12-17T13:26:22+09:00"
+      type: audit_files_delivery
+      summary: 第二次独立監査報告書およびつむぎ再出力版 independent_audit.py（SHA-256 06f9e2f5...、ローカル実行版とのバイト一致未確認明記）を共有
+  credits_and_cost:
+    status: unmeasurable_inside_sandbox
+    note: サンドボックス内ツールからはクレジット消費量・金額を取得できないため、仕様に従い「確認不能（不明）」として記録する。かなで(Dots)既存DBとの比較整理は仕様書v0.2第8節に従いオーナー／PM側で実施。
+
+environment_verification:
+  checked_at: "2026-12-17T09:56:09+09:00"
+  github_connector:
+    enabled: false
+    evidence: "gh auth status 実行時に 'The user has not enabled GitHub integration.' を確認"
+    implication: "外部公開・GitHub push・Pages公開は未実施（権限未付与かつオーナー最終承認前のハードストップ規定）。ローカルGitリポジトリ・Actions検証設定案・引継ぎ手順・第二次監査ZIPを整備。"
+  local_tools:
+    git: "2.43.0"
+    chromium: "/usr/bin/chromium"
+    playwright: "/usr/local/bin/playwright"
+    pdftotext: "/usr/bin/pdftotext"
+    pdftoppm: "/usr/bin/pdftoppm"
+    exiftool: null
+    python_packages:
+      - pyyaml
+      - jsonschema
+      - pandas
+      - openpyxl
+      - xlrd
+      - pypdf
+      - pdfplumber
+      - bs4
+      - lxml
+      - requests
+      - playwright
+      - pillow
+
+milestones:
+  - phase: 1_to_5_masters_and_initial_self_check
+    status: completed
+    completed_at: "2026-12-17T10:33:00+09:00"
+    outputs:
+      - "sources/source_registry.yaml (33 -> v0.2で35件に拡張)"
+      - "schema/*.schema.json (7本)"
+      - "data/master/*.yaml (9ファイル)"
+      - "data/generated/ (JSON 10・CSV 12・manifest.json)"
+      - "scripts/build_master_yaml.py, generate_outputs.py, self_check.py"
+    result: "22/22 ALL_PASS"
+
+  - phase: 5b_pm_snapshot_zip_delivery
+    status: completed
+    completed_at: "2026-12-17T10:47:00+09:00"
+    method: "deferred ask で非ブロッキング納品し、返答を待たずv0.2後続作業を継続"
+    outputs:
+      - "/home/ubuntu/ibaraki-high-school-statistics_phase1-5_snapshot_20261217.zip (553,283 bytes, 54 files, 0 raw files)"
+      - "sources/RAW_SOURCES_ACQUISITION_GUIDE.md"
+
+  - phase: 6_v02_confirmation_candidates_verification
+    status: completed
+    completed_at: "2026-12-17T10:53:00+09:00"
+    findings:
+      candidate_1_r8_confirmed:
+        status: verified_primary_sources
+        pref_site: "gakucho2026k/index.html はHTML概要表のみ。hyou.htmlは404。44市町村別・設置者別・学年別の詳細報告書『令和8年度茨城の学校統計』は令和9年2月目途予定。"
+        mext_estat: "文科省・e-Stat (2026-12-16公表, tclass1=000001251601) で都道府県別・設置者別の確報詳細表（高校110表・卒業後39表）が公開済み（市町村別内訳はなし）。"
+        action: "SRC-MEXT-KIHON-R08-ESTATを台帳登録。v1.0市町村整合構造を維持し、先行補完か令和9年2月一括更新かをオーナー判断事項に明記。"
+      candidate_2_r7_errata_aug:
+        status: verified_primary_sources
+        pdf_url: "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/r7seigohyou.pdf"
+        pdf_sha256: "31113e6cf2f9e319c3060337cd405d2fa1f320935730145fa73c3f6a071cb3ed"
+        inspection: "全16頁のテキスト抽出および画像埋込頁(p.11, p.12, p.49)のレンダリング目視確認を実施。訂正はすべて下妻市の私立幼保連携型認定こども園1園のみで、高等学校統計表(第28〜36・50〜51表)への影響ゼロ。サーバ上のR7高校関係Excel4件のSHA-256も手元原資料と100%一致。"
+        action: "正本YAMLの数値変更不要。来歴追跡性のため SRC-IBK-STAT-KIHON-R07-ERRATA-AUG を情報源台帳に追加登録。"
+
+  - phase: 7_derived_statistics_and_pseudo_cohorts
+    status: completed
+    completed_at: "2026-12-17T11:10:00+09:00"
+    outputs:
+      - "scripts/build_statistics.py (YAML正本のみ入力・raw非依存)"
+      - "data/derived/json/*.json (7ファイル)"
+      - "data/derived/csv/*.csv (13ファイル)"
+      - "data/derived/manifest.json"
+
+  - phase: 8_prepub_static_web_site
+    status: completed
+    completed_at: "2026-12-17T11:10:00+09:00"
+    outputs:
+      - "scripts/build_site.py"
+      - "site/index.html, site/styles.css, site/app.js"
+      - "site/data/bundle.json, site/data/site_manifest.json"
+
+  - phase: 9_extended_self_check_and_local_browser_verification
+    status: completed
+    completed_at: "2026-12-17T11:11:11+09:00"
+    outputs:
+      - "audit/self_check_results.yaml (29/29 ALL_PASS)"
+      - "audit/01_mana_self_check_report.md"
+      - "scripts/verify_site_playwright.py"
+      - "audit/web_verification_results.yaml (ALL_PASS)"
+      - "audit/02_web_verification_and_accessibility_report.md"
+      - "audit/screenshots/*.png (PC 7枚・モバイル 4枚、PNG iTXt/XMP埋込・無劣化・抽出検証済)"
+    bugs_caught_and_fixed_during_qa: 7
+
+  - phase: 10b_phase2_audit_interim_findings_aud01_03_fix
+    status: completed_reaudit_package_ready
+    completed_at: "2026-12-17T13:50:00+09:00"
+    preserved_baseline:
+      zip_path: "/home/ubuntu/ibaraki-high-school-statistics_v0.2_prepub_audit_20261217.zip"
+      zip_sha256: "6ed283ed162db24fcd87e0fda7c78a18c29889124e3ebf1d6714a16bbed6b166"
+      repo_path: "/home/ubuntu/ibaraki-high-school-statistics"
+      working_copy_path: "/home/ubuntu/ibaraki-high-school-statistics-v0.2.1-audit-fix"
+    received_audit_script:
+      path: "/home/ubuntu/upload/independent_audit.py"
+      sha256: "06f9e2f57d81620318a9083e4701e1b774966905cbe5f725ee93033b7d5d744a"
+      modified: false
+      local_executed_byte_equality: "unverified"
+      obs_int_fallback_hits: "0 / 1,900 cells"
+    outputs:
+      - "audit/03_phase2_audit_response_aud01_03.md"
+      - "audit/v0.2_to_v0.2.1_changed_files.yaml"
+      - "audit/v0.2_to_v0.2.1_code_and_master.diff"
+      - "audit/self_check_results.yaml (31/31 ALL_PASS)"
+      - "scripts/test_self_check_negatives.py & audit/negative_test_results.yaml (13/13 ALL_PASS)"
+      - "audit/web_verification_results.yaml (8 functional tests, 5,462 contrast elements min 7.29:1, 13 PNG metadata verified)"
+      - "audit/screenshots/pc_04b_chikusei_reorg_note.png (AUD-01)"
+      - "audit/screenshots/pc_06b_source_trace_dropout_r07.png (AUD-02)"
+
+  - phase: 11_phase2_audit_continuation_and_external_publication_gate
+    status: stopped_phase2_audit_ongoing_and_awaiting_owner_final_approval
+    hard_stop_enforced:
+      public_github_push: false
+      github_pages_deployed: false
+      third_party_public_sharing: false
+    next_steps:
+      - "結城つむぎによる再監査（AUD-01〜03修正確認および未実施の原資料→正本YAML抽出照合等）"
+      - "追加指摘対応（発生時）"
+      - "プロジェクトオーナー（小松崎浩司）によるライセンス確定および外部公開最終承認"

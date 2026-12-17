@@ -1,0 +1,89 @@
+entry_cohort_fy,jis_code,municipality_name,pref_5region,board_search_area,edu_office_jurisdiction,setter_scope,private_hs_presence_detected,g1_may1,g2_may1,g3_may1,net_change_g1_to_g3,net_change_rate_g1_to_g3_pct,level_g3_vs_g1_pct,comparability_status,reorganization_note
+2022,08201,水戸市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,True,4106,4029,3948,-158,-3.85,96.15,caution_public_and_private_combined,
+2023,08201,水戸市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,True,4008,3917,3842,-166,-4.14,95.86,caution_public_and_private_combined,
+2022,08202,日立市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,True,1765,1712,1662,-103,-5.84,94.16,caution_public_and_private_combined,
+2023,08202,日立市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,True,1699,1646,1607,-92,-5.41,94.59,caution_public_and_private_combined,
+2022,08203,土浦市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,2717,2631,2564,-153,-5.63,94.37,caution_public_and_private_combined,
+2023,08203,土浦市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,2524,2454,2398,-126,-4.99,95.01,caution_public_and_private_combined,
+2022,08204,古河市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,900,866,843,-57,-6.33,93.67,comparable_with_standard_pseudo_cohort_caveats,
+2023,08204,古河市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,867,835,795,-72,-8.3,91.7,comparable_with_standard_pseudo_cohort_caveats,
+2022,08205,石岡市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,647,636,612,-35,-5.41,94.59,caution_public_and_private_combined,
+2023,08205,石岡市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,645,622,607,-38,-5.89,94.11,caution_public_and_private_combined,
+2022,08207,結城市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,262,244,230,-32,-12.21,87.79,comparable_with_standard_pseudo_cohort_caveats,結城市：茨城県立結城第一高等学校：令和7年度より結城第一・鬼怒商業間で学校連携型キャンパス制を実施（統合なし）。［出典: SRC-IBK-EDU-REFORM-II］
+2023,08207,結城市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,229,223,215,-14,-6.11,93.89,comparable_with_standard_pseudo_cohort_caveats,結城市：茨城県立結城第一高等学校：令和7年度より結城第一・鬼怒商業間で学校連携型キャンパス制を実施（統合なし）。［出典: SRC-IBK-EDU-REFORM-II］
+2022,08208,龍ケ崎市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,512,499,475,-37,-7.23,92.77,caution_public_and_private_combined,
+2023,08208,龍ケ崎市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,496,487,478,-18,-3.63,96.37,caution_public_and_private_combined,
+2022,08210,下妻市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,521,513,508,-13,-2.5,97.5,comparable_with_standard_pseudo_cohort_caveats,
+2023,08210,下妻市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,520,511,505,-15,-2.88,97.12,comparable_with_standard_pseudo_cohort_caveats,
+2022,08211,常総市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,640,621,613,-27,-4.22,95.78,comparable_with_standard_pseudo_cohort_caveats,
+2023,08211,常総市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,639,624,604,-35,-5.48,94.52,comparable_with_standard_pseudo_cohort_caveats,
+2022,08212,常陸太田市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,320,307,297,-23,-7.19,92.81,comparable_with_standard_pseudo_cohort_caveats,"常陸太田市：茨城県立太田第一高等学校：全日制は存続。定時制課程は令和6年度入試まで募集、令和9年度末閉課程予定。 ／ 茨城県立太田第二高等学校：令和3年3月31日閉校。太田西山高等学校に統合。 ／ 茨城県立佐竹高等学校：令和3年3月31日閉校。太田西山高等学校に統合。［出典: SRC-IBK-EDU-REFORM-II, SRC-IBK-EDU-CHANGES］"
+2023,08212,常陸太田市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,273,264,260,-13,-4.76,95.24,comparable_with_standard_pseudo_cohort_caveats,"常陸太田市：茨城県立太田第一高等学校：全日制は存続。定時制課程は令和6年度入試まで募集、令和9年度末閉課程予定。 ／ 茨城県立太田第二高等学校：令和3年3月31日閉校。太田西山高等学校に統合。 ／ 茨城県立佐竹高等学校：令和3年3月31日閉校。太田西山高等学校に統合。［出典: SRC-IBK-EDU-REFORM-II, SRC-IBK-EDU-CHANGES］"
+2022,08214,高萩市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,134,122,113,-21,-15.67,84.33,comparable_with_standard_pseudo_cohort_caveats,
+2023,08214,高萩市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,142,130,118,-24,-16.9,83.1,comparable_with_standard_pseudo_cohort_caveats,
+2022,08215,北茨城市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,64,55,55,-9,-14.06,85.94,comparable_with_standard_pseudo_cohort_caveats,
+2023,08215,北茨城市,県北地域,県北,県北教育事務所,public_and_private_combined_excl_national,False,59,54,51,-8,-13.56,86.44,comparable_with_standard_pseudo_cohort_caveats,
+2022,08216,笠間市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,174,151,144,-30,-17.24,82.76,comparable_with_standard_pseudo_cohort_caveats,笠間市：茨城県立友部高等学校：令和5年4月1日に県立IT未来高等学校へ改編（友部高校は文科省コード上2024-05-01属性情報廃止）。［出典: SRC-IBK-EDU-CHANGES］
+2023,08216,笠間市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,141,135,130,-11,-7.8,92.2,comparable_with_standard_pseudo_cohort_caveats,笠間市：茨城県立友部高等学校：令和5年4月1日に県立IT未来高等学校へ改編（友部高校は文科省コード上2024-05-01属性情報廃止）。［出典: SRC-IBK-EDU-CHANGES］
+2022,08217,取手市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1579,1546,1516,-63,-3.99,96.01,caution_public_and_private_combined,
+2023,08217,取手市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1606,1561,1521,-85,-5.29,94.71,caution_public_and_private_combined,
+2022,08219,牛久市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1163,1136,1127,-36,-3.1,96.9,caution_public_and_private_combined,
+2023,08219,牛久市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1160,1144,1128,-32,-2.76,97.24,caution_public_and_private_combined,
+2022,08220,つくば市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1167,1131,1100,-67,-5.74,94.26,caution_public_and_private_combined,つくば市：茨城県立つくば工科高等学校：令和5年4月1日に県立つくばサイエンス高等学校へ改編（つくば工科高校は文科省コード上2025-05-01属性情報廃止）。［出典: SRC-IBK-EDU-CHANGES］
+2023,08220,つくば市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,1199,1155,1116,-83,-6.92,93.08,caution_public_and_private_combined,つくば市：茨城県立つくば工科高等学校：令和5年4月1日に県立つくばサイエンス高等学校へ改編（つくば工科高校は文科省コード上2025-05-01属性情報廃止）。［出典: SRC-IBK-EDU-CHANGES］
+2022,08221,ひたちなか市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,824,807,781,-43,-5.22,94.78,caution_school_type_transition_d1_to_d2,ひたちなか市：茨城県立勝田高等学校（D1）の閉校および茨城県立勝田中等教育学校（D2・別表集計）への移行により高校全日制表上の人数推移に学校種移行が含まれる（令和8年3月31日閉校。勝田中等教育学校の新設（令和3年4月1日）に伴う。）［出典: SRC-IBK-EDU-CHANGES］
+2023,08221,ひたちなか市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,751,723,699,-52,-6.92,93.08,caution_school_type_transition_d1_to_d2,ひたちなか市：茨城県立勝田高等学校（D1）の閉校および茨城県立勝田中等教育学校（D2・別表集計）への移行により高校全日制表上の人数推移に学校種移行が含まれる（令和8年3月31日閉校。勝田中等教育学校の新設（令和3年4月1日）に伴う。）［出典: SRC-IBK-EDU-CHANGES］
+2022,08222,鹿嶋市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,True,646,637,620,-26,-4.02,95.98,caution_public_and_private_combined,
+2023,08222,鹿嶋市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,True,699,685,674,-25,-3.58,96.42,caution_public_and_private_combined,
+2022,08223,潮来市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,144,142,139,-5,-3.47,96.53,comparable_with_standard_pseudo_cohort_caveats,
+2023,08223,潮来市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,132,127,122,-10,-7.58,92.42,comparable_with_standard_pseudo_cohort_caveats,
+2022,08224,守谷市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,238,223,216,-22,-9.24,90.76,comparable_with_standard_pseudo_cohort_caveats,
+2023,08224,守谷市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,239,211,203,-36,-15.06,84.94,comparable_with_standard_pseudo_cohort_caveats,
+2022,08225,常陸大宮市,県北地域,県北,水戸教育事務所,public_and_private_combined_excl_national,False,75,73,71,-4,-5.33,94.67,comparable_with_standard_pseudo_cohort_caveats,
+2023,08225,常陸大宮市,県北地域,県北,水戸教育事務所,public_and_private_combined_excl_national,False,84,77,76,-8,-9.52,90.48,comparable_with_standard_pseudo_cohort_caveats,
+2022,08226,那珂市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,439,416,394,-45,-10.25,89.75,comparable_with_standard_pseudo_cohort_caveats,
+2023,08226,那珂市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,415,392,381,-34,-8.19,91.81,comparable_with_standard_pseudo_cohort_caveats,
+2022,08227,筑西市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,715,700,689,-26,-3.64,96.36,comparable_with_standard_pseudo_cohort_caveats,筑西市：茨城県立明野高等学校：令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）［出典: SRC-IBK-EDU-REFORM-II］
+2023,08227,筑西市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,697,686,673,-24,-3.44,96.56,comparable_with_standard_pseudo_cohort_caveats,筑西市：茨城県立明野高等学校：令和7年度より真壁高等学校（桜川市）へ機能統合（令和6年度入学者選抜まで募集・令和7年度募集停止、令和8年度末［2027年3月］閉校予定）［出典: SRC-IBK-EDU-REFORM-II］
+2022,08228,坂東市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,153,137,128,-25,-16.34,83.66,comparable_with_standard_pseudo_cohort_caveats,坂東市：茨城県立岩井高等学校：令和4年3月31日閉校。坂東清風高等学校に統合。 ／ 茨城県立坂東総合高等学校：令和4年3月31日閉校。坂東清風高等学校に統合。［出典: SRC-IBK-EDU-CHANGES］
+2023,08228,坂東市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,150,140,124,-26,-17.33,82.67,comparable_with_standard_pseudo_cohort_caveats,坂東市：茨城県立岩井高等学校：令和4年3月31日閉校。坂東清風高等学校に統合。 ／ 茨城県立坂東総合高等学校：令和4年3月31日閉校。坂東清風高等学校に統合。［出典: SRC-IBK-EDU-CHANGES］
+2022,08229,稲敷市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,146,132,120,-26,-17.81,82.19,comparable_with_standard_pseudo_cohort_caveats,
+2023,08229,稲敷市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,124,112,98,-26,-20.97,79.03,comparable_with_standard_pseudo_cohort_caveats,
+2022,08230,かすみがうら市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,158,151,142,-16,-10.13,89.87,caution_public_and_private_combined,
+2023,08230,かすみがうら市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,166,153,143,-23,-13.86,86.14,caution_public_and_private_combined,
+2022,08231,桜川市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,True,416,399,380,-36,-8.65,91.35,caution_public_and_private_combined,桜川市：茨城県立真壁高等学校：令和7年度より明野高等学校（筑西市）の特色ある教育活動を継承する機能統合先（原則として課程・学科改編を伴わない機能統合）。［出典: SRC-IBK-EDU-REFORM-II］
+2023,08231,桜川市,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,True,387,367,341,-46,-11.89,88.11,caution_public_and_private_combined,桜川市：茨城県立真壁高等学校：令和7年度より明野高等学校（筑西市）の特色ある教育活動を継承する機能統合先（原則として課程・学科改編を伴わない機能統合）。［出典: SRC-IBK-EDU-REFORM-II］
+2022,08232,神栖市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,383,359,347,-36,-9.4,90.6,comparable_with_standard_pseudo_cohort_caveats,
+2023,08232,神栖市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,379,354,346,-33,-8.71,91.29,comparable_with_standard_pseudo_cohort_caveats,
+2022,08233,行方市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,318,307,302,-16,-5.03,94.97,comparable_with_standard_pseudo_cohort_caveats,
+2023,08233,行方市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,265,258,243,-22,-8.3,91.7,comparable_with_standard_pseudo_cohort_caveats,
+2022,08234,鉾田市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,460,451,433,-27,-5.87,94.13,comparable_with_standard_pseudo_cohort_caveats,
+2023,08234,鉾田市,鹿行地域,鹿行,鹿行教育事務所,public_and_private_combined_excl_national,False,477,464,453,-24,-5.03,94.97,comparable_with_standard_pseudo_cohort_caveats,
+2022,08235,つくばみらい市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,240,235,223,-17,-7.08,92.92,comparable_with_standard_pseudo_cohort_caveats,
+2023,08235,つくばみらい市,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,240,231,228,-12,-5.0,95.0,comparable_with_standard_pseudo_cohort_caveats,
+2022,08236,小美玉市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,195,193,188,-7,-3.59,96.41,comparable_with_standard_pseudo_cohort_caveats,
+2023,08236,小美玉市,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,196,192,184,-12,-6.12,93.88,comparable_with_standard_pseudo_cohort_caveats,
+2022,08302,茨城町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,70,63,63,-7,-10.0,90.0,comparable_with_standard_pseudo_cohort_caveats,
+2023,08302,茨城町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,75,66,63,-12,-16.0,84.0,comparable_with_standard_pseudo_cohort_caveats,
+2022,08309,大洗町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,73,66,63,-10,-13.7,86.3,comparable_with_standard_pseudo_cohort_caveats,
+2023,08309,大洗町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,58,55,53,-5,-8.62,91.38,comparable_with_standard_pseudo_cohort_caveats,
+2022,08310,城里町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,32,31,29,-3,-9.38,90.62,caution_small_base_n_under_50,
+2023,08310,城里町,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,33,33,33,0,0.0,100.0,caution_small_base_n_under_50,
+2022,08341,東海村,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,160,155,146,-14,-8.75,91.25,comparable_with_standard_pseudo_cohort_caveats,
+2023,08341,東海村,県央地域,水戸,水戸教育事務所,public_and_private_combined_excl_national,False,160,153,147,-13,-8.12,91.88,comparable_with_standard_pseudo_cohort_caveats,
+2022,08364,大子町,県北地域,県北,水戸教育事務所,public_and_private_combined_excl_national,False,43,42,41,-2,-4.65,95.35,caution_small_base_n_under_50,
+2023,08364,大子町,県北地域,県北,水戸教育事務所,public_and_private_combined_excl_national,False,45,47,45,0,0.0,100.0,caution_small_base_n_under_50,
+2022,08442,美浦村,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2023,08442,美浦村,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2022,08443,阿見町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,383,373,366,-17,-4.44,95.56,caution_public_and_private_combined,
+2023,08443,阿見町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,True,429,420,407,-22,-5.13,94.87,caution_public_and_private_combined,
+2022,08447,河内町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2023,08447,河内町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2022,08521,八千代町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,197,196,182,-15,-7.61,92.39,comparable_with_standard_pseudo_cohort_caveats,
+2023,08521,八千代町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,191,191,188,-3,-1.57,98.43,comparable_with_standard_pseudo_cohort_caveats,
+2022,08542,五霞町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2023,08542,五霞町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2022,08546,境町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,214,211,209,-5,-2.34,97.66,comparable_with_standard_pseudo_cohort_caveats,
+2023,08546,境町,県西地域,県西,県西教育事務所,public_and_private_combined_excl_national,False,241,239,236,-5,-2.07,97.93,comparable_with_standard_pseudo_cohort_caveats,
+2022,08564,利根町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
+2023,08564,利根町,県南地域,県南,県南教育事務所,public_and_private_combined_excl_national,False,0,0,0,,,,no_full_time_hs_in_municipality,
