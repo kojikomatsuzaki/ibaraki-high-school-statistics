@@ -769,6 +769,34 @@ td.num, th.num {
   color: #D1D5DB;
 }
 
+.site-footer .contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 20px;
+  margin: 4px 0 12px;
+  border: 2px solid #FFFFFF;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #1F2937;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.site-footer .contact-button:hover {
+  background: #E5E7EB;
+  color: #1F2937;
+}
+
+.site-footer .contact-button:focus-visible {
+  outline: 3px solid #FBBF24;
+  outline-offset: 3px;
+}
+
 .site-footer code {
   background: #374151;
   color: #F9FAFB;
