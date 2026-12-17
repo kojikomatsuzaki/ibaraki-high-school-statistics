@@ -1,7 +1,7 @@
 # Draft GitHub Actions workflow prepared for post-audit / post-approval handover (v0.2).
 # Validates YAML masters, regenerates generated/derived/site bundles strictly from YAML,
 # runs all 29 automated self-check assertions, guards against raw source files, and checks drift.
-# GitHub Pages deploy job remains disabled until Phase 2 audit resolution and owner final approval.
+# Deploys the validated main branch after owner publication approval.
 
 name: Validate YAML Masters and Build Pre-Publication Site
 
@@ -49,26 +49,22 @@ jobs:
         run: |
           git diff --exit-code data/generated/ data/derived/ site/data/
 
-# NOTE (Hard Stop Policy - Spec v0.2):
-# Uncomment the job below ONLY after Phase 2 independent audit resolution
-# and explicit final publication approval by the Project Owner.
-#
-#   deploy-pages:
-#     needs: validate
-#     if: github.ref == 'refs/heads/main'
-#     permissions:
-#       contents: read
-#       pages: write
-#       id-token: write
-#     environment:
-#       name: github-pages
-#       url: ${{ steps.deployment.outputs.page_url }}
-#     runs-on: ubuntu-latest
-#     steps:
-#       - uses: actions/checkout@v4
-#       - uses: actions/configure-pages@v5
-#       - uses: actions/upload-pages-artifact@v3
-#         with:
-#           path: site
-#       - id: deployment
-#         uses: actions/deploy-pages@v4
+  deploy-pages:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -854,3 +854,13 @@ a:hover {
     break-inside: avoid;
   }
 }
+
+/* ==========================================
+   Navigation and source links
+========================================== */
+.navigation-menu { position: relative; padding: .5rem 0; }
+.menu-toggle { display: inline-flex; align-items: center; gap: .8rem; padding: .7rem 1rem; border: 1px solid #1a3659; border-radius: .4rem; color: #fff; background: #1a3659; font-weight: 700; cursor: pointer; list-style: none; }
+.menu-toggle::-webkit-details-marker { display: none; }
+.menu-toggle:focus-visible { outline: 3px solid #c15000; outline-offset: 3px; }
+.navigation-menu .tablist { padding-top: .6rem; }
+.featured-source-links { padding-left: 1.5rem; line-height: 1.8; }

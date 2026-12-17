@@ -2,22 +2,20 @@
 
 Ibaraki High School Enrollment Dynamics and Graduate Destination Database
 
-本リポジトリは、茨城県立高等学校（現役92校＋県立中等教育学校3校＋令和4〜8年度間の廃止7コード＝計102コード）を軸に、入学・在学動態・卒業後進路に関する公開一次統計をYAML正本として構造化し、導出統計・疑似コホートおよび公開前静的Webサイトを決定論的に再現可能とする公共研究データ基盤です。
+本リポジトリは、茨城県立高等学校（現役92校＋県立中等教育学校3校＋令和4〜8年度間の廃止7コード＝計102コード）を軸に、入学・在学動態・卒業後進路に関する公開一次統計をYAML正本として構造化し、導出統計・疑似コホートおよび静的Webサイトを決定論的に再現可能とする公共研究データ基盤です。
 
-## 現在の工程と停止条件（v0.2.1 再監査提出版・仕様書 v0.2 準拠）
+## 監査と残課題
 
-2026年12月17日現在、**プロジェクト仕様書 v0.2** に基づく公開前完成案（v0.2）に対し、結城つむぎによる第二次独立監査の途中報告で指摘された3件（**AUD-01・AUD-02・AUD-03**）の修正・再生成・セルフチェック強化（31項目＋負のテスト13項目）・実ブラウザ再検証（8機能テスト・13枚PNGメタデータ検証）を完了した **再監査提出版（v0.2.1）** です。なお、原資料から正本YAMLへの独立抽出照合など第二次独立監査には未実施項目が残っており、**第二次独立監査全体は未完了**です。
+2026年12月18日の第二次独立監査で、指摘された3件の修正が確認され、入試・在籍・進路・中退の一部について一次資料との抽出照合が行われました。Excel原本の未照合部分や実機でのアクセシビリティ確認などは残課題です。全データの正確性を保証するものではありません。
 
-- **旧版（v0.1）からの変更点**：旧版の「セルフチェック後、独立監査前に停止」条件は v0.2 で改訂され、統計処理・Web公開前完成案まで一気通貫で整備しました。
-- **現在の停止ゲート（外部公開前ハードストップ）**：**GitHub Pagesの公開、Publicリポジトリへの反映、その他第三者がアクセスできる状態での外部公開・共有は、結城つむぎによる第二次独立監査およびオーナー（小松崎浩司）の最終承認まで停止**しています。
-- **PM共有スナップショット**：統計処理着手前の工程1〜5状態スナップショットZIPも別途作成・共有済みです。
+オーナーの承認に基づいて公開準備を進めています。データとコードの利用条件は確認中です。監査の範囲と残課題は `docs/project_audit_roadmap_20261218.md` を参照してください。
 
 ## ディレクトリ構成
 
 ```text
 ibaraki-high-school-statistics/
 ├── README.md                                  # 本ファイル（v0.2）
-├── .github/workflows/validate-and-build.yml   # GitHub Actions 検証・ビルドCI案（Pages公開は承認待ち無効）
+├── .github/workflows/validate-and-build.yml   # GitHub Actions 検証・ビルド・Pages配信
 ├── sources/
 │   ├── source_registry.yaml                   # 一次情報源台帳（正本：35件、R7 8月正誤表・R8 e-Stat追記済）
 │   ├── RAW_SOURCES_ACQUISITION_GUIDE.md       # 除外済み原資料の取得先URL・配置パス・SHA-256ガイド
@@ -36,7 +34,7 @@ ibaraki-high-school-statistics/
 │   │   └── pseudo_cohort_readiness.yaml       # 疑似コホート定義・比較不能条件・非混同規約
 │   ├── generated/                             # YAML正本からの1対1機械可読変換（JSON 10・CSV 12・manifest）
 │   └── derived/                               # 【導出統計】YAML正本のみから集計した統計・疑似コホート（JSON 7・CSV 13・manifest）
-├── site/                                      # 【公開前完成案】純静的Webサイト（外部CDN非依存）
+├── site/                                      # 純静的Webサイト（外部CDN非依存）
 │   ├── index.html                             # セマンティックHTML5・6タブ・モーダル・SVGパターン定義
 │   ├── styles.css                             # WCAG AA/AAA高コントラスト・レスポンシブ・印刷対応CSS
 │   ├── app.js                                 # 全6ビュー・構造化SVG二重符号化チャート・WAI-ARIAキーボード操作
@@ -101,7 +99,7 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site
 ## 権利・ライセンスと原資料の取扱い
 
 - `sources/raw/` 配下の一次資料ファイルは `.gitignore` で除外し、リポジトリおよび配布ZIPに含めません（取得先URLとSHA-256は `sources/RAW_SOURCES_ACQUISITION_GUIDE.md` と `sources/source_registry.yaml` に記録）。
-- YAML正本・導出データおよびプログラムコードのライセンスは未確定です。候補（データ：CC BY 4.0候補、コード：MIT License候補）と留意点を `docs/02_collectability_and_coverage.md` に整理しており、オーナー最終承認時に確定します。
+- YAML正本・導出データおよびプログラムコードのライセンスは未確定です。候補（データ：CC BY 4.0候補、コード：MIT License候補）と留意点を `docs/02_collectability_and_coverage.md` に整理しており、決定後に明記します。
 
 ## 体制
 

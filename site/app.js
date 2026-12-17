@@ -1491,6 +1491,11 @@
       </tr>
     `).join("");
 
+    // 代表資料のURLと名称は情報源台帳から取得する。
+    const featuredIds = ["SRC-IBK-EDU-ADM-R08", "SRC-IBK-EDU-LIST-R08", "SRC-IBK-STAT-KIHON-R08-CONFIRMED", "SRC-ESTAT-DROPOUT-R07", "SRC-IBK-EDU-REFORM-II", "SRC-MEXT-KIHON-R08-ESTAT"];
+    const featured = featuredIds.map((id) => srcs.find((source) => source.source_id === id)).filter(Boolean);
+    const featuredLinks = featured.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}</a> <small>（${esc(source.issuer)}）</small></li>`).join("");
+
     panel.innerHTML = `
       <div class="section-header">
         <h2>出典・来歴・原資料不一致・権利および再現手順</h2>
@@ -1499,6 +1504,11 @@
         </p>
       </div>
 
+      <div class="card">
+        <h3>主な参照先</h3>
+        <p>県教育委員会、茨城県、文部科学省などの公開資料へ直接移動できます。</p>
+        <ul class="featured-source-links">${featuredLinks}</ul>
+      </div>
       <div class="card">
         <h3>1. 一次情報源台帳（全${srcs.length}件・2026年12月17日確認）</h3>
         <div class="controls-bar" role="search" aria-label="情報源台帳の絞り込み">
@@ -1633,13 +1643,21 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
       history.replaceState(null, "", `#${viewName}`);
     }
     const activeTab = document.getElementById(`tab-${viewName}`);
-    if (activeTab) announce(`${activeTab.textContent.trim()} を表示しています`);
+    if (activeTab) {
+      document.getElementById("current-view-label").textContent = activeTab.textContent.trim().replace(/^\d+\.\s*/, "");
+      announce(`${activeTab.textContent.trim()} を表示しています`);
+    }
   }
 
   function setupTabsAndModal() {
     const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
     tabs.forEach((tab, idx) => {
-      tab.addEventListener("click", () => activateView(tab.dataset.view));
+      tab.addEventListener("click", () => {
+        activateView(tab.dataset.view);
+        const menu = document.getElementById("navigation-menu");
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      });
       tab.addEventListener("keydown", (e) => {
         let nextIdx = null;
         if (e.key === "ArrowRight") nextIdx = (idx + 1) % tabs.length;
@@ -1652,6 +1670,14 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
           activateView(tabs[nextIdx].dataset.view);
         }
       });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const menu = document.getElementById("navigation-menu");
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
     });
 
     // Modal close events
