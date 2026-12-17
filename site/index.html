@@ -74,7 +74,9 @@
 
     <nav class="primary-nav" aria-label="メインナビゲーション">
       <div class="container">
-        <div class="tablist" role="tablist" aria-label="データベース表示切替">
+        <details class="navigation-menu" id="navigation-menu">
+          <summary class="menu-toggle">☰ メニュー <span id="current-view-label">概要・収録範囲</span></summary>
+          <div class="tablist" role="tablist" aria-label="データベース表示切替">
           <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-view="overview" class="tab-btn active">
             1. 概要・収録範囲
           </button>
@@ -93,7 +95,8 @@
           <button type="button" role="tab" id="tab-provenance" aria-controls="panel-provenance" aria-selected="false" tabindex="-1" data-view="provenance" class="tab-btn">
             6. 出典・来歴・制約
           </button>
-        </div>
+          </div>
+        </details>
       </div>
     </nav>
   </header>
