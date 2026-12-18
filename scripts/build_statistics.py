@@ -1262,7 +1262,12 @@ def build_derived_statistics() -> dict[str, Any]:
                 "id": "kpi-cohort-2023",
                 "label": "県立全日制 2023入学疑似コホート（1年→3年水準）",
                 "value": f"{c2023_pub_ft['level_g3_vs_g1_pct']}%",
-                "sub_metric": f"1年 {c2023_pub_ft['g1_may1']:,}人 → 3年 {c2023_pub_ft['g3_may1']:,}人（純増減 {c2023_pub_ft['net_change_g1_to_g3']:,}人 ※中退者数ではない）",
+                "sub_metric": (
+                    f"1年 {c2023_pub_ft['g1_may1']:,}人 → 3年 {c2023_pub_ft['g3_may1']:,}人"
+                    f"（差引 {abs(c2023_pub_ft['net_change_g1_to_g3']):,}人"
+                    f"{'減' if c2023_pub_ft['net_change_g1_to_g3'] < 0 else '増' if c2023_pub_ft['net_change_g1_to_g3'] > 0 else ''}）"
+                    " ※この差は中途退学のほか、転入・転出、留年などの影響も受けるため、中途退学者数は分かりません。"
+                ),
                 "unit": "%",
                 "scope": "茨城県・公立（県立全校）全日制本科・5月1日基準",
                 "reference_date": "2023-05-01〜2025-05-01",
