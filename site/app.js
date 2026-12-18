@@ -262,9 +262,9 @@
       }
       if (STATE.schoolRegion !== "ALL" && s.regions[STATE.schoolScheme] !== STATE.schoolRegion) return false;
       if (STATE.schoolStatus !== "ALL") {
-        if (STATE.schoolStatus === "active_d1" && !(s.status_fy2026 === "active" && s.school_type_code === "D1")) return false;
-        if (STATE.schoolStatus === "active_d2" && !(s.status_fy2026 === "active" && s.school_type_code === "D2")) return false;
-        if (STATE.schoolStatus === "abolished" && s.status_fy2026 === "active") return false;
+        if (STATE.schoolStatus === "active_d1" && !(s.status_fy2026 !== "closed" && s.school_type_code === "D1")) return false;
+        if (STATE.schoolStatus === "active_d2" && !(s.status_fy2026 !== "closed" && s.school_type_code === "D2")) return false;
+        if (STATE.schoolStatus === "abolished" && s.status_fy2026 !== "closed") return false;
       }
       if (STATE.schoolCourse !== "ALL") {
         if (!(s.courses_fy2026 || []).includes(STATE.schoolCourse)) return false;
@@ -281,11 +281,11 @@
       const r8pt = s.r8_enrollment_may1 && s.r8_enrollment_may1.part_time ? s.r8_enrollment_may1.part_time.students : null;
       const r8d2 = s.r8_enrollment_may1 && s.r8_enrollment_may1.secondary_education ? s.r8_enrollment_may1.secondary_education.upper_students : null;
       const fy26ft = (s.admissions_r04_r08_by_year_course || []).find((x) => x.fiscal_year === 2026 && x.course === "full_time");
-      const statusBadge = s.status_fy2026 !== "active"
-        ? `<span class="badge badge-abolished">廃止済</span>`
+      const statusBadge = s.status_fy2026 === "closed"
+        ? `<span class="badge badge-abolished">過去の学校コード</span>`
         : s.school_type_code === "D2"
-          ? `<span class="badge badge-d2">中等教育(D2)</span>`
-          : `<span class="badge badge-active">現役高校(D1)</span>`;
+          ? `<span class="badge badge-d2">県立中等教育学校</span>`
+          : `<span class="badge badge-active">県立高校</span>`;
       const reorgBadge = s.reorganization_history ? `<span class="badge badge-warn">再編・連携履歴</span>` : "";
 
       return `
@@ -315,6 +315,7 @@
         <h2>県立高校別探索（文科省学校コード 102件）</h2>
         <p class="section-lead">
           令和4〜8年度に存在した茨城県立高校（D1）および県立中等教育学校（D2）の全102コード（市町村立0校確認済み）を検索・確認できます。
+          過去の学校コードには統合・改編・移行などの履歴を含みます。詳しくは学校詳細をご覧ください。<br>
           非序列原則に基づき、並び順は学校コード順または五十音順のみとしています。
         </p>
       </div>
@@ -340,12 +341,12 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="school-status-select">学校状態（R8）</label>
+          <label for="school-status-select">学校種別・コード（令和8年度時点）</label>
           <select id="school-status-select">
             <option value="ALL" ${STATE.schoolStatus === "ALL" ? "selected" : ""}>全102コード</option>
-            <option value="active_d1" ${STATE.schoolStatus === "active_d1" ? "selected" : ""}>現役県立高校（D1: 92）</option>
-            <option value="active_d2" ${STATE.schoolStatus === "active_d2" ? "selected" : ""}>現役中等教育（D2: 3）</option>
-            <option value="abolished" ${STATE.schoolStatus === "abolished" ? "selected" : ""}>廃止済コード（7）</option>
+            <option value="active_d1" ${STATE.schoolStatus === "active_d1" ? "selected" : ""}>県立高校（令和8年度時点・92校）</option>
+            <option value="active_d2" ${STATE.schoolStatus === "active_d2" ? "selected" : ""}>県立中等教育学校（令和8年度時点・3校）</option>
+            <option value="abolished" ${STATE.schoolStatus === "abolished" ? "selected" : ""}>過去の学校コード（7件）</option>
           </select>
         </div>
         <div class="control-group">

@@ -28,7 +28,7 @@ import pdfplumber
 import yaml
 from bs4 import BeautifulSoup
 
-ROOT = Path('/home/ubuntu/ibaraki-high-school-statistics')
+ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / 'sources' / 'raw'
 MASTER = ROOT / 'data' / 'master'
 RETRIEVED_AT = '2026-12-17'
@@ -47,7 +47,54 @@ def _str_representer(dumper: yaml.SafeDumper, data: str):
 CleanDumper.add_representer(str, _str_representer)
 
 
-def dump_yaml(path: Path, data: Any) -> None:
+# schools.yaml と定義書は同じ生成処理で更新する。
+SCHOOL_CODE_DEFINITIONS_PATH = ROOT / 'docs' / 'school_code_definitions.md'
+SCHOOL_MASTER_HEADER = (
+    '# 学校コード・学校種別・状態の値の定義は、\n'
+    '# docs/school_code_definitions.md をご確認ください。\n'
+)
+SCHOOL_CODE_DEFINITIONS = """# 学校コードと学校マスタの値の定義
+
+<!-- この文書は scripts/build_master_yaml.py から生成されます。変更は生成元に反映してください。 -->
+
+## 対象と基準時点
+
+`data/master/schools.yaml` は、令和4〜8年度に収録された茨城県立高校・県立中等教育学校の学校コードを保持します。現行の `status_fy2026` および表示上の分類は令和8年度時点のデータであり、現在の状態を保証するものではありません。
+
+## 学校種別
+
+| 値 | 意味 |
+| --- | --- |
+| `D1` | 高等学校 |
+| `D2` | 中等教育学校 |
+
+学校種別は現存・再編の状態を示すものではありません。
+
+## 学校コードと再編履歴
+
+`status_fy2026` は、このデータベースにおける令和8年度時点の学校コードと再編状況に関する分類です。文部科学省の一覧にある学校コードの属性情報廃止年月日と、別途確認した学校・課程の再編履歴に基づきます。学校そのものの廃校日を一律に示す値ではありません。
+
+| 値 | 意味 | 画面上の扱い |
+| --- | --- | --- |
+| `active` | 基準時点で有効な学校コード | 学校種に応じた県立高校・県立中等教育学校 |
+| `active_part_time_phasing_out` | 学校は存続し、定時制課程の募集停止・閉課程予定などの履歴がある | 県立高校 |
+| `active_campus_partnership` | 学校は存続し、学校連携型キャンパス制の履歴がある | 県立高校 |
+| `phasing_out` | 募集停止や機能統合・閉校予定などの履歴がある | 基準時点では県立高校 |
+| `closed` | 文部科学省の学校コード属性情報に廃止年月日がある | 過去の学校コード |
+
+`mext_attr_set_date` と `mext_attr_abolish_date` はコードの属性情報の設定日・廃止日です。実際の開校日・閉校日や課程の廃止日と同一とは限りません。`reorganization_history` の `event_type`・日付・注記・出典をあわせて確認してください。再編情報の詳細には継続確認が必要なものもあります。
+
+画面の「県立高校」「県立中等教育学校」は、それぞれ `D1`・`D2` かつ `status_fy2026 != closed` のコードを示します。「過去の学校コード」は `status_fy2026 == closed` を示します。各年度の基準日や対象数は更新時に確認してください。
+"""
+
+
+def write_school_code_definitions() -> None:
+    """定義書を学校マスタの生成元から再現可能に出力する。"""
+    SCHOOL_CODE_DEFINITIONS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    SCHOOL_CODE_DEFINITIONS_PATH.write_text(SCHOOL_CODE_DEFINITIONS, encoding='utf-8')
+
+
+def dump_yaml(path: Path, data: Any, header: str = '') -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     text = yaml.dump(
         data,
@@ -57,8 +104,7 @@ def dump_yaml(path: Path, data: Any) -> None:
         width=120,
         default_flow_style=False,
     )
-    path.write_text(text, encoding='utf-8')
-
+    path.write_text(header + text, encoding='utf-8')
 
 def sha256_file(path: Path) -> str | None:
     if not path.exists():
@@ -1050,7 +1096,8 @@ def build_schools_master() -> tuple[dict[str, Any], dict[str, str]]:
         },
         'schools': schools_list,
     }
-    dump_yaml(MASTER / 'schools.yaml', master)
+    write_school_code_definitions()
+    dump_yaml(MASTER / 'schools.yaml', master, header=SCHOOL_MASTER_HEADER)
     return master, short_to_code
 
 
