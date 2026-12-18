@@ -74,3 +74,21 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # 初回リリース用。指定したコミットメッセージのpushで一度だけ実行する。
+  publish-initial-release:
+    needs: [validate, deploy-pages]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Release v26.0.1'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: GitHub Release v26.0.1 を公開
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v26.0.1 \
+            --target "$GITHUB_SHA" \
+            --title "v26.0.1 初回公開" \
+            --notes-file releases/v26.0.1.md
