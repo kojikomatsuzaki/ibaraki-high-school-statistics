@@ -378,7 +378,7 @@
           令和4〜8年度に存在した茨城県立高校（D1）および県立中等教育学校（D2）の全102コード（市町村立0校確認済み）を検索・確認できます。
           過去の学校コードには統合・改編・移行などの履歴を含みます。詳しくは学校詳細をご覧ください。<br>
           入学者選抜は選択年度の値です。課程と在籍者数、学校コードの状態は令和8年度時点で、過年度の学校別在籍者数は未収録です。
-          学校別の数値は序列化を避け、学校名や地域などで並べ替えられます。
+          表の見出しを押すと並べ替えられます。数値の順序は学校の評価や序列を示すものではありません。
         </p>
       </div>
 
@@ -427,7 +427,7 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="school-sort-select">表示順（非序列）</label>
+          <label for="school-sort-select">初期表示順</label>
           <select id="school-sort-select">
             <option value="code" ${STATE.schoolSort === "code" ? "selected" : ""}>文科省学校コード順</option>
             <option value="name" ${STATE.schoolSort === "name" ? "selected" : ""}>学校名（五十音順）</option>
@@ -1697,14 +1697,13 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
 
       cells.forEach((header, index) => {
         if (header.tagName !== "TH" || header.textContent.trim() === "詳細") return;
-        const schoolTable = !!table.closest("#panel-schools");
-        if (schoolTable && header.classList.contains("num")) return;
         const label = header.textContent.trim();
         if (!label) return;
         const button = document.createElement("button");
         button.type = "button";
         button.className = "table-sort-button";
         button.textContent = label;
+        if (label.includes("実入学/定員")) button.title = "実入学者数の順に並べ替えます";
         button.setAttribute("aria-label", `${label}で昇順に並べ替え`);
         const indicator = document.createElement("span");
         indicator.className = "sort-indicator";
