@@ -3,8 +3,8 @@
   "generator": "scripts/build_site.py",
   "files": {
     "site/app.js": {
-      "sha256": "1389ad9947638312cc69027e778c42f52752c5df51ae088860d1fe8f6feb9672",
-      "bytes": 104042
+      "sha256": "d1aca51bf83523c5e46dae04e97cf5f9069102ce4687f7ba34e60a09c45c19ba",
+      "bytes": 104654
     },
     "site/data/bundle.json": {
       "sha256": "137285105486f19bf2493612dcdfe00ccf6a273104d8872b84fe48ebc9aec5eb",

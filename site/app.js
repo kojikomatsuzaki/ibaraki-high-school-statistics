@@ -201,6 +201,11 @@
       </div>
 
       <div class="card">
+        <h3>データの確認について</h3>
+        <p>このデータベースには、PDF資料からOCR（文字認識）などを用いて抽出・整理したデータが含まれています。内容を確認していますが、誤りを完全に防げているとは限りません。お気づきの点がありましたら、<a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAFhEIRoF2pUME1BWVpWQUVQWE5NMzJYWlg1WE9NQVg2MC4u">お問い合わせ・情報交換フォーム</a>からお知らせください。</p>
+      </div>
+
+      <div class="card">
         <h3>年度を選んで見る</h3>
         <p>各統計は対象範囲・基準日が異なります。卒業後の進路は選択した年の3月卒業者、中途退学は選択した年度の集計です。未収録の数値は表示しません。</p>
         <div class="controls-bar">
