@@ -3,16 +3,16 @@
   "generator": "scripts/build_site.py",
   "files": {
     "site/app.js": {
-      "sha256": "bb0cbd35d9e7a2b8fc2f38efbd1876b20de1105f78e56f6067fbe60f49970343",
-      "bytes": 93708
+      "sha256": "c4b4515431c44faa78d8dc025b2dce32af40a0e0f63acea3b0bddfcf6cb85c52",
+      "bytes": 98862
     },
     "site/data/bundle.json": {
       "sha256": "137285105486f19bf2493612dcdfe00ccf6a273104d8872b84fe48ebc9aec5eb",
       "bytes": 2025285
     },
     "site/index.html": {
-      "sha256": "255e73b164f06c73fdb32cd127d5d325bdaa7f51a546285474b090fa52a036aa",
-      "bytes": 11187
+      "sha256": "36549d33325d39ec5e123249306126bc8b0000b63fffd6ffe126e4f3d36dc5a8",
+      "bytes": 11312
     },
     "site/styles.css": {
       "sha256": "dd563a28230b3fac2cbc66287982ff65954845573f82e18f57f57fc8ac7e5e24",

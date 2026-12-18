@@ -10,6 +10,7 @@
 
   const STATE = {
     view: "overview",
+    overviewYear: 2026,
     // Schools filter
     schoolQuery: "",
     schoolScheme: "pref_5region",
@@ -127,6 +128,32 @@
     const ov = DB.overview;
     const panel = document.getElementById("panel-overview");
 
+    const year = STATE.overviewYear;
+    const annualAdmissions = DB.admissions.prefecture_trends.filter((r) => r.fiscal_year === year);
+    const annualEnrollment = DB.enrollment.prefecture_and_setter_enrollment_r04_r07
+      .find((r) => r.fiscal_year === year && r.entity_level === "setter_public");
+    const latestEnrollment = ov.headline_kpis.find((k) => k.id === "kpi-r8-ft-enrollment");
+    const annualGraduates = DB.destinations.prefecture_combined_5yr_r04_r08
+      .find((r) => r.fiscal_year === year);
+    const annualDropout = DB.dropout.yearly_trends.find((r) => r.fiscal_year === year);
+
+    // 各資料の基準日と対象範囲は異なるため、年度が同じでも混同しない。
+    function annualSource(sourceId) {
+      return sourceId ? `<button type="button" class="source-jump-btn mono" data-source-id="${esc(sourceId)}">出典：${esc(sourceId)}</button>` : "";
+    }
+    const annualAdmissionsRows = annualAdmissions.map((r) => `
+      <tr><th scope="row">${esc(r.course_ja)}</th>
+      <td class="num">${fmtInt(r.recruitment_capacity)}人</td>
+      <td class="num">${fmtInt(r.actual_entrants)}人</td>
+      <td class="num">${fmtPct(r.fulfillment_rate_pct, 1)}</td>
+      <td>${annualSource(r.source_id)}</td></tr>`).join("");
+    const annualEnrollmentText = annualEnrollment
+      ? `全日制 ${fmtInt(annualEnrollment.ft_total)}人（専攻科${fmtInt(annualEnrollment.ft_advanced)}人を含む）／定時制 ${fmtInt(annualEnrollment.pt_total)}人`
+      : year === 2026 && latestEnrollment
+        ? `全日制本科 ${fmtInt(latestEnrollment.value)}人（専攻科・定時制・通信制を除く）`
+        : "この年度のデータは収録していません";
+    const annualEnrollmentSource = annualEnrollment ? annualEnrollment.source_id : year === 2026 && latestEnrollment ? latestEnrollment.source_id : null;
+
     const kpiHtml = ov.headline_kpis.map((k) => {
       const valStr = typeof k.value === "number" ? `${fmtInt(k.value)} ${esc(k.unit)}` : esc(k.value);
       return `
@@ -172,6 +199,32 @@
         </p>
       </div>
 
+      <div class="card">
+        <h3>年度を選んで見る</h3>
+        <p>各統計は対象範囲・基準日が異なります。卒業後の進路は選択した年の3月卒業者、中途退学は選択した年度の集計です。未収録の数値は表示しません。</p>
+        <div class="controls-bar">
+          <div class="control-group">
+            <label for="overview-year">対象年度</label>
+            <select id="overview-year">
+              ${[2026, 2025, 2024, 2023, 2022].map((y) => `<option value="${y}" ${year === y ? "selected" : ""}>令和${y - 2018}年度（${y}）</option>`).join("")}
+            </select>
+          </div>
+        </div>
+        <h4>県立高校 入学者選抜（${year}年度）</h4>
+        <p>附属中学校からの進学者を含みます。全日制と定時制は別々に表示します。</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="年度別県立高校入学者選抜">
+          <table><thead><tr><th scope="col">課程</th><th scope="col">募集定員</th><th scope="col">実入学者</th><th scope="col">充足率</th><th scope="col">出典</th></tr></thead>
+          <tbody>${annualAdmissionsRows || '<tr><td colspan="5">この年度のデータは収録していません。</td></tr>'}</tbody></table>
+        </div>
+        <h4>公立高校 在籍者数（${year}年5月1日）</h4>
+        <p>${annualEnrollmentText}。<br><small>令和4〜7年度は学校基本調査、令和8年度は県教委の学校一覧を使用。対象範囲が異なるため単純比較には注意してください。</small><br>${annualSource(annualEnrollmentSource)}</p>
+        <h4>卒業後の進路（${year}年3月卒業）</h4>
+        ${annualGraduates ? `<p>県計・公私合算（国立を除く、全日制・定時制）：卒業者 ${fmtInt(annualGraduates.graduates_total)}人／大学等進学率 ${fmtPct(annualGraduates.official_univ_advancement_rate_pct, 1)}／就職者の割合 ${fmtPct(annualGraduates.official_employment_ratio_pct, 1)}<br>${annualSource(annualGraduates.source_id)}</p>` : '<p>この年度のデータは収録していません。</p>'}
+        <h4>中途退学（${year}年度）</h4>
+        ${annualDropout ? `<p>県内の国公私立高校等（通信制・中等教育学校後期課程を含む）：${fmtInt(annualDropout.dropouts_total)}人／中退率 ${fmtPct(annualDropout.official_dropout_rate_pct, 1)}<br><small>4月1日の在籍者 ${fmtInt(annualDropout.enrolled_apr1_total)}人を分母とする集計です。</small><br>${annualSource(annualDropout.source_id)}</p>` : '<p>この年度の中退統計は収録していません。</p>'}
+      </div>
+
+      <h3>最新・注目指標（各指標で対象年度が異なります）</h3>
       <div class="kpi-grid" aria-label="主要統計指標">
         ${kpiHtml}
       </div>
@@ -233,6 +286,13 @@
         </div>
       </div>
     `;
+
+    panel.querySelector("#overview-year").addEventListener("change", (event) => {
+      STATE.overviewYear = Number(event.target.value);
+      renderOverview();
+      panel.querySelector("#overview-year").focus();
+      announce(`令和${STATE.overviewYear - 2018}年度の概要を表示しています`);
+    });
 
     panel.querySelectorAll(".source-jump-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -733,8 +793,8 @@
       .filter((r) => r.fiscal_year === muniY)
       .map((r) => {
         const privBadge = r.private_hs_presence_detected
-          ? `<span class="badge badge-warn">私立混在検出 (+${fmtInt(r.implied_private_capacity_diff)})</span>`
-          : `<span class="badge badge-active">定員差0（公立のみ相当）</span>`;
+          ? `<span class="badge badge-warn">私立分を含む可能性（定員差 ${fmtInt(r.implied_private_capacity_diff)}人）</span>`
+          : `<span class="badge badge-active">定員差なし</span>`;
         const reorgBadge = r.reorganization_warning_flag
           ? `<span class="badge badge-danger">再編注意</span>`
           : "";
@@ -816,7 +876,7 @@
       <div class="card">
         <h3>2. 44市町村別 学校基本調査 在籍・入学定員（公私合算・令和4〜7年度）</h3>
         <div class="alert-box alert-warn">
-          <p><strong>注意（公私合算）：</strong>学校基本調査の市町村別データ（第28〜30表）は公立・私立合算（国立除く）です。下表では、第28表入学定員と県教委入試報告書の県立定員の算術差が正となる<strong>12市町</strong>を「私立混在検出」として明示しています。</p>
+          <p><strong>注意（公私合算）：</strong>学校基本調査の市町村別データ（第28〜30表）は公立・私立合算（国立除く）です。下表では、第28表入学定員と県教委入試報告書の県立定員の算術差が正となる<strong>12市町</strong>を「私立分を含む可能性」として示しています。定員差は在籍者数ではなく、差がない場合も私立学校がないことを保証しません。</p>
         </div>
         <div class="controls-bar">
           <div class="control-group">
@@ -833,7 +893,7 @@
               <tr>
                 <th scope="col">JISコード</th><th scope="col">市町村名</th><th scope="col">地域（選択系統）</th>
                 <th scope="col">公私混在判定（第28表−県立定員）</th>
-                <th scope="col" class="num">県立募集定員(FT+PT)</th><th scope="col" class="num">第28表定員(公私計)</th>
+                <th scope="col" class="num">県立募集定員（全日制＋定時制）</th><th scope="col" class="num">第28表定員(公私計)</th>
                 <th scope="col" class="num">第29表 全日制在籍</th><th scope="col" class="num">第30表 定時制在籍</th>
               </tr>
             </thead>
@@ -1307,7 +1367,7 @@
       .filter((r) => r.fiscal_year === STATE.destMuniYear && r.graduates_total > 0)
       .map((r) => `
         <tr>
-          <th scope="row">${esc(r.entity_name)} ${r.private_hs_presence_detected ? `<span class="badge badge-warn">私立混在</span>` : ""}</th>
+          <th scope="row">${esc(r.entity_name)} ${r.private_hs_presence_detected ? `<span class="badge badge-warn">私立分を含む可能性</span>` : ""}</th>
           <td>${esc(r.pref_5region)}</td>
           <td class="num">${fmtInt(r.graduates_total)}</td>
           <td class="num">${fmtInt(r.A_university_etc)} (${fmtPct(r.share_A_pct, 1)})</td>
