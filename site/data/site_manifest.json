@@ -11,12 +11,12 @@
       "bytes": 2025285
     },
     "site/index.html": {
-      "sha256": "204cdcb080ea11b40d2979893634f4d344e02ce671394b6344689c6be8c33665",
-      "bytes": 9663
+      "sha256": "673e7aa49130f86109de06fcfa0848a485794f6f51699c0b67461a37b5718fa4",
+      "bytes": 9915
     },
     "site/styles.css": {
-      "sha256": "3d63d0bba7f6e44438e538b610d19c5469e94fb99b2d1927305c2a2b1d4a4d18",
-      "bytes": 15949
+      "sha256": "47b67a50c5f5027ce7e1873fef17a12bc411d3fcaadb83d5ebe3bd21d8b645cd",
+      "bytes": 16494
     }
   }
 }
