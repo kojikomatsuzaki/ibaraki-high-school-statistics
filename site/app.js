@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* ==========================================================================
    Ibaraki High School Enrollment Dynamics & Graduate Destination Database
    Pure Vanilla JS Static Explorer (No external CDN dependencies)
@@ -1580,7 +1581,7 @@
       <div class="section-header">
         <h2>出典・来歴・原資料不一致・権利および再現手順</h2>
         <p class="section-lead">
-          全観測値から一次資料まで遡れる情報源台帳（35件）、原資料間の不一致・既知エラーの透明な保持記録、および権利・ライセンス候補を提示します。
+          全観測値から一次資料まで遡れる情報源台帳（35件）、原資料間の不一致・既知エラーの透明な保持記録、および権利・ライセンスを提示します。
         </p>
       </div>
 
@@ -1645,11 +1646,12 @@
 
       <div class="two-col">
         <div class="card" style="margin-bottom:0;">
-          <h3>3. 権利・ライセンス候補（未確定・オーナー判断待ち）</h3>
+          <h3>3. 権利・ライセンス</h3>
           <ul style="padding-left:20px; font-size:0.88rem; margin:8px 0;">
-            <li><strong>原資料ファイル（<code>sources/raw/</code>）：</strong>茨城県・県教委サイトの再配布条件が未明示／制限的のため、リポジトリ・ZIPへ同梱せず <code>.gitignore</code> で除外し、取得ガイドとSHA-256で追跡。</li>
-            <li><strong>構造化データ（YAML正本・派生CSV/JSON）候補：</strong>事実・数値統計の再構造化データとして <strong>CC BY 4.0</strong>（出典明記）を第一候補。ただし茨城県統計の権利条件確認後にオーナーが最終決定。</li>
-            <li><strong>プログラムコード（Python生成・検証スクリプト、静的Web UI）候補：</strong><strong>MIT License</strong> または <strong>Apache License 2.0</strong>。データと個別管理。</li>
+            <li><strong>構造化データ：</strong>YAML正本・生成CSV/JSONなどのうち本プロジェクトが権利を持つ部分は <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> です。出典・ライセンス・変更の有無を明記してください。</li>
+            <li><strong>Webページのソースコード：</strong>HTML・CSS・JavaScriptは <a href="https://github.com/kojikomatsuzaki/ibaraki-high-school-statistics/blob/main/LICENSES/GPL-3.0-only.txt">GPL-3.0-only</a> です。生成・検証用Pythonスクリプト等は対象外で、利用条件は未指定です。</li>
+            <li><strong>原資料：</strong>原資料ファイルは同梱せず、各提供元のWebサイトへのリンクを掲載しています。第三者が権利を持つ部分には各提供元の利用条件が適用されます。</li>
+            <li><strong>お問い合わせ：</strong>どなたも同じ利用条件で、事前連絡は不要です。ご利用報告や情報交換も歓迎します。</li>
           </ul>
         </div>
 
@@ -1908,8 +1910,26 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
     });
   }
 
+  // 公開版の更新日と、各統計の基準日・資料確認日は別に扱う。
+  async function showSiteLastUpdated() {
+    const element = document.getElementById("site-last-updated");
+    if (!element) return;
+    try {
+      const response = await fetch("./last-updated.json", { cache: "no-store" });
+      if (!response.ok) throw new Error("更新日を取得できません");
+      const metadata = await response.json();
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(metadata.last_updated)) throw new Error("更新日の形式が不正です");
+      element.dateTime = metadata.last_updated;
+      const [year, month, day] = metadata.last_updated.split("-");
+      element.textContent = `${year}年${Number(month)}月${Number(day)}日`;
+    } catch (_) {
+      element.textContent = "未確認";
+    }
+  }
+
   async function init() {
     setupTabsAndModal();
+    showSiteLastUpdated();
     try {
       const res = await fetch("./data/bundle.json", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);

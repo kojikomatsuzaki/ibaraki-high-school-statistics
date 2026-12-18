@@ -8,7 +8,7 @@ Ibaraki High School Enrollment Dynamics and Graduate Destination Database
 
 2026年12月18日の第二次独立監査で、指摘された3件の修正が確認され、入試・在籍・進路・中退の一部について一次資料との抽出照合が行われました。Excel原本の未照合部分や実機でのアクセシビリティ確認などは残課題です。全データの正確性を保証するものではありません。
 
-オーナーの承認に基づいて公開準備を進めています。データとコードの利用条件は確認中です。監査の範囲と残課題は `docs/project_audit_roadmap_20261218.md` を参照してください。
+監査の範囲と残課題は `docs/project_audit_roadmap_20261218.md` を参照してください。
 
 ## バージョン管理
 
@@ -113,7 +113,11 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site
 ## 権利・ライセンスと原資料の取扱い
 
 - `sources/raw/` 配下の一次資料ファイルは `.gitignore` で除外し、リポジトリおよび配布ZIPに含めません（取得先URLとSHA-256は `sources/RAW_SOURCES_ACQUISITION_GUIDE.md` と `sources/source_registry.yaml` に記録）。
-- YAML正本・導出データおよびプログラムコードのライセンスは未確定です。候補（データ：CC BY 4.0候補、コード：MIT License候補）と留意点を `docs/02_collectability_and_coverage.md` に整理しており、決定後に明記します。
+- YAML正本・生成／導出CSV・JSON・サイト表示用データ、および情報源台帳のうち本プロジェクトが権利を持つ部分は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。利用者の所属や営利・非営利を問わず同じ条件で、事前連絡は不要です。
+- Webページのソースコード（`site/index.html`・`site/styles.css`・`site/app.js`）は [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) です。Web表示用データ（`site/data/`）は含みません。
+- 生成・検証用Pythonスクリプト（`scripts/`）、スキーマや文書等の利用条件はこの決定の対象外で、別途指定するまで未設定です。
+- 原資料および第三者の権利がある部分には各提供元の利用条件が適用されます。出典、ライセンス、変更の有無を明記してください。利用報告や情報交換は歓迎しますが、条件ではありません。
+- 詳細とクレジットの記載例は [LICENSE.md](LICENSE.md) を参照してください。サイト最終更新日は、GitHub Pagesで公開したコミットの日時を日本時間の日付に換算して表示します。資料の確認日・基準日とは別です。
 
 ## 体制
 

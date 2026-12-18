@@ -63,6 +63,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: 公開版の更新日を記録（日本時間）
+        env:
+          TZ: Asia/Tokyo
+        run: |
+          published_date="$(date -d "$(git show -s --format=%cI HEAD)" +%F)"
+          printf '{"last_updated":"%s"}\n' "$published_date" > site/last-updated.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
