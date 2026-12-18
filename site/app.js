@@ -1691,8 +1691,70 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
   // -------------------------------------------------------------------------
   // 表の列見出しによる並べ替え
   // -------------------------------------------------------------------------
+  // 表示中の行・列をそのままCSVにする。先頭にBOMを付けExcelでも文字化けしにくくする。
+  function csvField(value) {
+    let text = String(value ?? "").replace(/\r\n?/g, "\n");
+    // 表計算ソフトで数式として解釈される文字列は、文字列として扱う。
+    if (/^\s*[=+@-]/.test(text) && !/^\s*[+-]?\d[\d,]*(?:\.\d+)?(?:%|人)?\s*$/.test(text)) {
+      text = "'" + text;
+    }
+    return '"' + text.replace(/"/g, '""') + '"';
+  }
+
+  function exportVisibleTable(table) {
+    const headers = Array.from(table.tHead?.rows[0]?.cells || []);
+    const body = table.tBodies[0];
+    if (!headers.length || !body) return;
+    const cleanText = (cell) => {
+      const copy = cell.cloneNode(true);
+      copy.querySelectorAll(".sort-indicator, .open-school-btn").forEach((item) => item.remove());
+      copy.querySelectorAll("br").forEach((item) => item.replaceWith(document.createTextNode("\n")));
+      // 一次資料などのリンク先も、ダウンロード後にたどれる形で残す。
+      copy.querySelectorAll("a[href]").forEach((item) => {
+        const href = item.getAttribute("href");
+        if (/^https?:\/\//i.test(href) && item.textContent.trim() !== href) {
+          item.append(document.createTextNode(` (${href})`));
+        }
+      });
+      return copy.textContent.replace(/\s*\n\s*/g, "\n").trim();
+    };
+    // 「詳細を見る」は操作ボタンなのでデータ列から除く。
+    const indices = headers.map((cell, index) => ({ index, label: cleanText(cell) }))
+      .filter(({ label }) => label && label !== "詳細").map(({ index }) => index);
+    const rows = Array.from(body.rows)
+      .filter((row) => row.cells.length === headers.length && Array.from(row.cells).every((cell) => cell.colSpan === 1 && cell.rowSpan === 1));
+    const csvRows = [indices.map((i) => cleanText(headers[i])),
+      ...rows.map((row) => indices.map((i) => cleanText(row.cells[i])))];
+    const csv = "\uFEFF" + csvRows.map((row) => row.map(csvField).join(",")).join("\r\n") + "\r\n";
+    const name = (table.caption?.textContent.trim() || "表データ").replace(/[\\\\/:*?"<>|\x00-\x1f]/g, "_").slice(0, 80);
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `${name}.csv`;
+    link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    announce(`${name}の表示中の表をCSVで保存します`);
+  }
+
+  function addTableDownload(table) {
+    if (table.dataset.downloadReady || !table.tHead || !table.tBodies[0]) return;
+    const wrap = table.closest(".table-wrap");
+    if (!wrap || !wrap.parentNode) return;
+    const button = document.createElement("button");
+    const caption = table.caption?.textContent.trim() || "この表";
+    button.type = "button";
+    button.className = "btn-secondary table-download-btn";
+    button.textContent = "表示中の表をCSVダウンロード";
+    button.setAttribute("aria-label", `${caption}をCSVダウンロード`);
+    button.addEventListener("click", () => exportVisibleTable(table));
+    table.dataset.downloadReady = "true";
+    wrap.parentNode.insertBefore(button, wrap);
+  }
+
   function enhanceTableSorting() {
     document.querySelectorAll(".view-panel table, #school-modal table").forEach((table) => {
+      addTableDownload(table);
       const headers = table.querySelectorAll("thead tr");
       const body = table.tBodies[0];
       if (headers.length !== 1 || !body || table.dataset.sortReady) return;

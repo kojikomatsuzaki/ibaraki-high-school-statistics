@@ -568,7 +568,8 @@ tr.source-row-exact th {
 /* Tables */
 .table-wrap {
   width: 100%;
-  overflow-x: auto;
+  max-height: min(65vh, 650px);
+  overflow: auto;
   border: 1px solid var(--border-color);
   border-radius: 6px;
   background: #FFFFFF;
@@ -597,6 +598,10 @@ th, td {
   vertical-align: top;
 }
 
+.table-download-btn {
+  margin: 0 0 8px;
+}
+
 /* 表の見出しはボタンとして操作でき、矢印とaria-sortで順序を示す。 */
 .table-sort-button {
   padding: 4px 2px;
@@ -620,6 +625,9 @@ th, td {
 }
 
 thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
   background: #F1F5F9;
   color: var(--text-primary);
   font-weight: 700;
@@ -904,6 +912,9 @@ a:hover {
 }
 
 @media print {
+  .table-wrap { max-height: none; overflow: visible; }
+  thead th { position: static; }
+  .table-download-btn { display: none; }
   .status-ribbon, .primary-nav, .controls-bar, .modal-backdrop {
     display: none !important;
   }
