@@ -13,6 +13,7 @@
     overviewYear: 2026,
     // Schools filter
     schoolQuery: "",
+    schoolAdmissionsYear: 2026,
     schoolScheme: "pref_5region",
     schoolRegion: "ALL",
     schoolStatus: "ALL",
@@ -340,7 +341,7 @@
       const r8ft = s.r8_enrollment_may1 && s.r8_enrollment_may1.full_time ? s.r8_enrollment_may1.full_time.students : null;
       const r8pt = s.r8_enrollment_may1 && s.r8_enrollment_may1.part_time ? s.r8_enrollment_may1.part_time.students : null;
       const r8d2 = s.r8_enrollment_may1 && s.r8_enrollment_may1.secondary_education ? s.r8_enrollment_may1.secondary_education.upper_students : null;
-      const fy26ft = (s.admissions_r04_r08_by_year_course || []).find((x) => x.fiscal_year === 2026 && x.course === "full_time");
+      const selectedAdmissions = (s.admissions_r04_r08_by_year_course || []).find((x) => x.fiscal_year === STATE.schoolAdmissionsYear && x.course === "full_time");
       const statusBadge = s.status_fy2026 === "closed"
         ? `<span class="badge badge-abolished">過去の学校コード</span>`
         : s.school_type_code === "D2"
@@ -356,11 +357,11 @@
             <div>${statusBadge}${reorgBadge}</div>
           </th>
           <td>${esc(s.municipality_name)}<br><small style="color:var(--text-muted);">${esc(s.regions[STATE.schoolScheme])}</small></td>
-          <td>${esc((s.courses_fy2026 || []).map((c) => c === "full_time" ? "全日制" : c === "part_time" ? "定時制" : c === "correspondence" ? "通信制" : c).join("・") || "—")}</td>
+          <td>${esc((s.courses_fy2026 || []).map((c) => c === "full_time" ? "全日制" : c === "part_time" ? "定時制" : c === "correspondence" ? "通信制" : c === "secondary_education" ? "中等教育学校" : c === "advanced_course" ? "専攻科" : c).join("・") || "—")}</td>
           <td class="num">${r8ft !== null ? fmtInt(r8ft) : (r8d2 !== null ? `${fmtInt(r8d2)} (後期)` : "—")}</td>
           <td class="num">${r8pt !== null ? fmtInt(r8pt) : "—"}</td>
-          <td class="num">${fy26ft ? `${fmtInt(fy26ft.actual_entrants)} / ${fmtInt(fy26ft.recruitment_capacity)}` : "—"}</td>
-          <td class="num">${fy26ft ? fmtPct(fy26ft.fulfillment_rate_pct, 1) : "—"}</td>
+          <td class="num">${selectedAdmissions ? `${fmtInt(selectedAdmissions.actual_entrants)} / ${fmtInt(selectedAdmissions.recruitment_capacity)}` : "—"}</td>
+          <td class="num">${selectedAdmissions ? fmtPct(selectedAdmissions.fulfillment_rate_pct, 1) : "—"}</td>
           <td>
             <button type="button" class="btn-secondary btn-sm open-school-btn" data-school-code="${esc(s.school_code)}">
               詳細を見る
@@ -376,7 +377,8 @@
         <p class="section-lead">
           令和4〜8年度に存在した茨城県立高校（D1）および県立中等教育学校（D2）の全102コード（市町村立0校確認済み）を検索・確認できます。
           過去の学校コードには統合・改編・移行などの履歴を含みます。詳しくは学校詳細をご覧ください。<br>
-          非序列原則に基づき、並び順は学校コード順または五十音順のみとしています。
+          入学者選抜は選択年度の値です。課程と在籍者数、学校コードの状態は令和8年度時点で、過年度の学校別在籍者数は未収録です。
+          学校別の数値は序列化を避け、学校名や地域などで並べ替えられます。
         </p>
       </div>
 
@@ -398,6 +400,12 @@
           <select id="school-region-select">
             <option value="ALL">すべて</option>
             ${regionsForScheme.map((r) => `<option value="${esc(r)}" ${STATE.schoolRegion === r ? "selected" : ""}>${esc(r)}</option>`).join("")}
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="school-admissions-year">入学者選抜の年度</label>
+          <select id="school-admissions-year">
+            ${[2026, 2025, 2024, 2023, 2022].map((y) => `<option value="${y}" ${STATE.schoolAdmissionsYear === y ? "selected" : ""}>令和${y - 2018}年度（${y}）</option>`).join("")}
           </select>
         </div>
         <div class="control-group">
@@ -435,7 +443,7 @@
 
       <div class="table-wrap" tabindex="0" role="region" aria-label="県立高校一覧表">
         <table>
-          <caption>県立高校・中等教育学校一覧（令和8年5月1日在籍・令和8年度全日制入学者選抜）</caption>
+          <caption>県立高校・中等教育学校一覧（令和8年5月1日在籍・令和${STATE.schoolAdmissionsYear - 2018}年度全日制入学者選抜）</caption>
           <thead>
             <tr>
               <th scope="col">文科省コード</th>
@@ -444,8 +452,8 @@
               <th scope="col">課程（R8）</th>
               <th scope="col" class="num">R8全日制在籍</th>
               <th scope="col" class="num">R8定時制在籍</th>
-              <th scope="col" class="num">R8全日制実入学/定員</th>
-              <th scope="col" class="num">R8充足率</th>
+              <th scope="col" class="num">令和${STATE.schoolAdmissionsYear - 2018}年度 全日制実入学/定員</th>
+              <th scope="col" class="num">令和${STATE.schoolAdmissionsYear - 2018}年度 充足率</th>
               <th scope="col">詳細</th>
             </tr>
           </thead>
@@ -475,6 +483,12 @@
     document.getElementById("school-region-select").addEventListener("change", (e) => {
       STATE.schoolRegion = e.target.value;
       renderSchools();
+    });
+    document.getElementById("school-admissions-year").addEventListener("change", (e) => {
+      STATE.schoolAdmissionsYear = Number(e.target.value);
+      renderSchools();
+      document.getElementById("school-admissions-year").focus();
+      announce(`令和${STATE.schoolAdmissionsYear - 2018}年度の入学者選抜を表示しています`);
     });
     document.getElementById("school-status-select").addEventListener("change", (e) => {
       STATE.schoolStatus = e.target.value;
@@ -1670,6 +1684,76 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
   }
 
   // -------------------------------------------------------------------------
+  // 表の列見出しによる並べ替え
+  // -------------------------------------------------------------------------
+  function enhanceTableSorting() {
+    document.querySelectorAll(".view-panel table, #school-modal table").forEach((table) => {
+      const headers = table.querySelectorAll("thead tr");
+      const body = table.tBodies[0];
+      if (headers.length !== 1 || !body || table.dataset.sortReady) return;
+      const cells = Array.from(headers[0].cells);
+      if (cells.some((cell) => cell.colSpan !== 1 || cell.rowSpan !== 1)) return;
+      table.dataset.sortReady = "true";
+
+      cells.forEach((header, index) => {
+        if (header.tagName !== "TH" || header.textContent.trim() === "詳細") return;
+        const schoolTable = !!table.closest("#panel-schools");
+        if (schoolTable && header.classList.contains("num")) return;
+        const label = header.textContent.trim();
+        if (!label) return;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "table-sort-button";
+        button.textContent = label;
+        button.setAttribute("aria-label", `${label}で昇順に並べ替え`);
+        const indicator = document.createElement("span");
+        indicator.className = "sort-indicator";
+        indicator.setAttribute("aria-hidden", "true");
+        indicator.textContent = " ↕";
+        button.append(indicator);
+        header.replaceChildren(button);
+
+        button.addEventListener("click", () => {
+          const rows = Array.from(body.rows);
+          // 見出しをまとめた表や「該当なし」の表示は並べ替えない。
+          if (rows.some((row) => row.cells.length !== cells.length || Array.from(row.cells).some((c) => c.colSpan !== 1 || c.rowSpan !== 1))) return;
+          const direction = header.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+          cells.forEach((h) => {
+            h.removeAttribute("aria-sort");
+            const b = h.querySelector(".table-sort-button");
+            if (b) {
+              b.setAttribute("aria-label", `${b.firstChild.textContent}で昇順に並べ替え`);
+              b.querySelector(".sort-indicator").textContent = " ↕";
+            }
+          });
+          header.setAttribute("aria-sort", direction);
+          button.setAttribute("aria-label", `${label}で${direction === "ascending" ? "降順" : "昇順"}に並べ替え`);
+          indicator.textContent = direction === "ascending" ? " ↑" : " ↓";
+
+          const numeric = header.classList.contains("num");
+          const getValue = (row) => {
+            const text = row.cells[index].textContent.trim();
+            if (!text || /^[—–―-]+$/.test(text)) return null;
+            if (!numeric) return text;
+            const match = text.replace(/,/g, "").replace(/−/g, "-").match(/^\s*[-+]?\d+(?:\.\d+)?/);
+            return match ? Number(match[0]) : null;
+          };
+          const collator = new Intl.Collator("ja", { numeric: true });
+          rows.map((row, order) => ({ row, order, value: getValue(row) }))
+            .sort((a, b) => {
+              if (a.value === null && b.value === null) return a.order - b.order;
+              if (a.value === null) return 1;
+              if (b.value === null) return -1;
+              const cmp = numeric ? a.value - b.value : collator.compare(a.value, b.value);
+              return (direction === "ascending" ? cmp : -cmp) || a.order - b.order;
+            }).forEach(({ row }) => body.append(row));
+          announce(`${label}を${direction === "ascending" ? "昇順" : "降順"}に並べ替えました`);
+        });
+      });
+    });
+  }
+
+  // -------------------------------------------------------------------------
   // Tab Navigation & Keyboard Support (WAI-ARIA Tabs Pattern)
   // -------------------------------------------------------------------------
   const RENDERERS = {
@@ -1711,6 +1795,8 @@ python3 -m http.server --bind 127.0.0.1 8000 --directory site</code></pre>
   }
 
   function setupTabsAndModal() {
+    const tableObserver = new MutationObserver(enhanceTableSorting);
+    tableObserver.observe(document.body, { childList: true, subtree: true });
     const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
     tabs.forEach((tab, idx) => {
       tab.addEventListener("click", () => {

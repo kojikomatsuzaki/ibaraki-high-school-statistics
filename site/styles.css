@@ -597,6 +597,28 @@ th, td {
   vertical-align: top;
 }
 
+/* 表の見出しはボタンとして操作でき、矢印とaria-sortで順序を示す。 */
+.table-sort-button {
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.table-sort-button:hover {
+  color: #164E87;
+}
+
+.sort-indicator {
+  display: inline-block;
+  text-decoration: none;
+}
+
 thead th {
   background: #F1F5F9;
   color: var(--text-primary);
