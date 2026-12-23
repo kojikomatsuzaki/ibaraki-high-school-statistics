@@ -3,8 +3,8 @@
   "generator": "scripts/generate_outputs.py",
   "yaml_masters": {
     "sources/source_registry.yaml": {
-      "sha256": "372990547b62ecebfdee6de7153aa2283f5cdcd5c0b8e26c9a9c64f5d8ae4c1b",
-      "bytes": 51352
+      "sha256": "859af2a3fd54d599731376ec48ea9bf5404245964d03999ee2ea1479a576267a",
+      "bytes": 51825
     },
     "data/master/classifications.yaml": {
       "sha256": "466be91dac4dc3459dfbf3079e93673c414758f5302be5cf59b22fb0e622d123",
@@ -81,8 +81,8 @@
       "bytes": 136561
     },
     "data/generated/json/source_registry.json": {
-      "sha256": "4517a95fcc3afc9b3914f633a735e9a5a609d328d86efa8bdddbdbdf963e251c",
-      "bytes": 58521
+      "sha256": "ec35b2305e851200d791684c8f8e57b40f5e05e1d2a9f28d230d4c7fb0c111a9",
+      "bytes": 58994
     }
   },
   "generated_csv": {
@@ -142,8 +142,8 @@
       "rows": 102
     },
     "data/generated/csv/source_registry.csv": {
-      "sha256": "8230dced19772eaee575feb8db02137f8c54b1ce2886707823630984a228f887",
-      "bytes": 27508,
+      "sha256": "483e64300954296c8fbc7f79c200076ba509b41b06c0a49f2380255b9e5e970a",
+      "bytes": 27729,
       "rows": 35
     }
   }

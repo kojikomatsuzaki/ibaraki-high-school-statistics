@@ -50,7 +50,7 @@
 | `SRC-IBK-STAT-KIHON-R07-ERRATA` | 令和7年度年次統計正誤表（p.175 就職者数 43→4,086） | 2025 | 2026-07-15公表 | https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/nenji-260715.pdf |
 | `SRC-IBK-STAT-KIHON-R07-ERRATA-AUG` | 令和7年度「茨城の学校統計」正誤表（全16頁／私立幼保連携型認定こども園1園のみ、高校統計への影響なし確認済） | 2025 | 2026-08-24公表 | https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2025/documents/r7seigohyou.pdf |
 | `SRC-IBK-STAT-KIHON-R08-CONFIRMED` | 令和8年度学校基本調査確報（HTML表4・表5、2026-12-16公表） | 2026（2026年3月卒） | 2026-05-01 | https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/kyoiku/gakucho2026k/index.html |
-| `SRC-MEXT-KIHON-R08-ESTAT` | 令和8年度学校基本調査確報（文科省・e-Stat 都道府県別・設置者別統計表、市町村別内訳なし、2026-12-16公表） | 2026 | 2026-05-01 | https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400001&tstat=000001011528&cycle=0&tclass1=000001251601 |
+| `SRC-MEXT-KIHON-R08-ESTAT` | 令和8年度学校基本調査確報（文科省・e-Stat 都道府県別・設置者別・市町村別統計表、2026-12-16公表。卒業後進路の茨城県44市町村別原Excelは2026-12-22追加確認） | 2026 | 2026-05-01 | https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400001&tstat=000001011528&cycle=0&tclass1=000001251601 |
 
 ## 4. 文部科学省 児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査（e-Stat、5件）
 
